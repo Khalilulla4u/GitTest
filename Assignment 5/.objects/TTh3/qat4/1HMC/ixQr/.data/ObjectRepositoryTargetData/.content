@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="s5vbOiYt-0KciaawKgX9Qg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/detail/1/35" DesignTimeRectangle="962, 688, 96, 17" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl id='home_product_detail' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='B' /&gt;" FuzzySelectorArgument="&lt;webctrl id='home_product_detail' tag='TABLE' /&gt;&lt;webctrl type='' tag='B' class='' /&gt;" Guid="b82b219b-b18a-415c-be04-473e79db29e9" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Product Detail | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="933035945f7be2aee536f383b5e2c9cf.png" xmlns="">0-nReQx68DU6W0H2YHvuF4w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

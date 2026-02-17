@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="e2MwTiW9k0usvNUribCQ6Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com" DesignTimeRectangle="306, 159, 30, 30" DesignTimeScaleFactor="1.2499949932098389" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl tag='svg' type='' class='' aaname='' check:text='Search Icon' /&gt;" Guid="7745fc30-8ff6-448d-af04-932e5045ea71" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Shopping India Mobile, Cameras, Lifestyle &amp;amp; more Online @ Flipkart.com' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2868a9e71ac534ca617e1997782a3405.png" xmlns="">0n_erLh44YkS44IX2ceElxw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

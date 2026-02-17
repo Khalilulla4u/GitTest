@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MozfYsxkP02W7708o_sTYw" Reference="Ase-LA-cgEahQcu8hef8kg/5ZNdA3qoGUi9ujp-O0qwGg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" DesignTimeRectangle="291, 516, 740, 85" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl type='' tag='SPAN' class='T286Pc' aaname=' Currently partly sunny with a temperature of , humidity at 58%, and a northwest wind of 5 mph. The high for the day is expected to be 17°C and the low 4°C.' /&gt;" Guid="17f49d11-cb37-4bfc-a59d-c4c8ea4fd20f" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in {&amp;quot;Delhi&amp;quot;,&amp;quot;London&amp;quot;,&amp;quot;Tokyo&amp;quot;,&amp;quot;Miami&amp;quot;,&amp;quot;Singapore&amp;quot;} - Google Search' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a55eaa5a67ba3feb159379a36b129325.png" xmlns="">0MNkpI-4IOEmVDAZaJBNrdA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

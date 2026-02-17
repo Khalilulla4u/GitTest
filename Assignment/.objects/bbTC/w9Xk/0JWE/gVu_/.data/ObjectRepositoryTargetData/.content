@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="d963EVaJ5U2beRZW7qzOtQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/customers" DesignTimeRectangle="1472, 172, 50, 33" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='user_information_account' tag='DIV' /&gt;" Guid="ce59fb18-8caa-4e8d-9616-b2e169124571" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customers | OpenSpan Training' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d7873dc928e79ec18a30f0760f3b7209.png" xmlns="">0e22-h_0JVUm0F9TkX18Q6A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Hover</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

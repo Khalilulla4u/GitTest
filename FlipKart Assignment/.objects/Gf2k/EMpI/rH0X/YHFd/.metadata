@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Operating System",
+  "Type": "Element",
+  "Id": "YHFdMuCMWEu-g8cvnXrmBA",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/YHFdMuCMWEu-g8cvnXrmBA",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/rH0XGF_kYUaMnDQ4MpuIqA",
+  "Created": "2026-01-18T10:39:02.1111122Z",
+  "Updated": "2026-01-18T10:39:02.1111122Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

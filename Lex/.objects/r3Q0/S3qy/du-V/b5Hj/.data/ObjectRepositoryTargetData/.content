@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Lv3lGThghUqhvJDo7A4Q6A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" DesignTimeRectangle="266, 514, 790, 480" DesignTimeScaleFactor="1.2499949932098389" ElementType="List" FuzzySelectorArgument="&lt;webctrl type='' tag='UL' class='KsbFXc U6u95' aaname='' /&gt;" Guid="4c4e7b9a-2a47-4edf-9087-78962f13a12a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in {&amp;quot;Delhi&amp;quot;,&amp;quot;London&amp;quot;,&amp;quot;Tokyo&amp;quot;,&amp;quot;Miami&amp;quot;,&amp;quot;Singapore&amp;quot;} - Google Search' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2d0b665e789c2209c5ae555667dae491.png" xmlns="">0K9RiEixRqEu4Al0h4wtcNw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">VerifyTypeIntoExecution</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

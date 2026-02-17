@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hun_6KZxK0OACqde7OC22w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/KONMY:OTCMKTS" DesignTimeRectangle="335, 91, 815, 731" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl id='c121' tag='SPAN' type='' class='w4txWc oJeWuf' aaname='' check:innerText='Quarterly&amp;#xA;Annual&amp;#xA;0&amp;#xA;50bn&amp;#xA;100bn&amp;#xA;Sept 2025&amp;#xA;Jun 2025&amp;#xA;Mar 2025&amp;#xA;Dec 2024&amp;#xA;Sept 2024&amp;#xA;Revenue&amp;#xA;Net income&amp;#xA;' /&gt;" Guid="9b823997-55bb-4db9-99f8-e030caf5826a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='KONMY $67.28 (▲0.19%) Konami Group ADR | Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="03e33d00f555faf01a16b576351bcd33.png" xmlns="">0QiUe__LoXUmA3Gyh_XWspg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

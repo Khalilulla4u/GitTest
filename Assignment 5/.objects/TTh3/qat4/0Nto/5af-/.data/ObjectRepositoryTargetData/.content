@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0HF9VHFWF0KKlnjo1Fz9kw" Reference="carBMYLIrk2eDpU0hcn68g/5af-sQ2Gj02gFNoUsfI_vg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/detail/1/1" CVScreenId="8cbd7463-e506-4bb1-aee4-c23bcefa982a" CvTextArea="509, 738, 185, 18" CvTextArgument="Chang's long life herbal tea." CvType="Text" DesignTimeRectangle="510, 738, 184, 18" DesignTimeScaleFactor="1.5" ElementType="Text" Guid="958feaf8-09e2-43c2-82a2-80bcdd364af2" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Product Detail | Pega Studio Training Web Application' /&gt;" SearchSteps="CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="512, 463, 250, 250" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl id='home_product_detail' tag='TABLE' /&gt;&lt;webctrl type='' tag='IMG' class='' aaname='' /&gt;" Guid="a33825c3-ec1e-4da8-b929-708f8dae81b1" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a7ec036e52d41f8ffdd4cb6b80b1fec8.png" xmlns="">0Tzus2_BJAUSb7AytkISYVA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_YlDNqeDg0qR6poVkQi7Aw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" DesignTimeRectangle="291, 636, 747, 55" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl type='' class='T286Pc' tag='SPAN' aaname=' The weather is sunny with a high of approximately 16°C (61°F). Wind speeds are around 13 mph from the southwest, and there is a low UV index.' /&gt;" Guid="9b15db61-0775-4eee-813a-f8a3484305bb" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather report in {&amp;quot;Delhi&amp;quot;,&amp;quot;London&amp;quot;,&amp;quot;Tokyo&amp;quot;,&amp;quot;Miami&amp;quot;,&amp;quot;Singapore&amp;quot;} - Google Search' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="53462415ac66e1efc59eaf7c3cf74126.png" xmlns="">0xzUk7NzXEUe2FP9-BAY8QA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

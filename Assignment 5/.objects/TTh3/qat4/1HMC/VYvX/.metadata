@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Chang",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "VYvXKYRUPUCVJF4kFW-6rQ",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/VYvXKYRUPUCVJF4kFW-6rQ",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/1HMCjLt_2Ue9wdrhyELrGw",
+  "Created": "2026-01-26T16:01:16.0370419Z",
+  "Updated": "2026-01-26T16:01:16.0370419Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

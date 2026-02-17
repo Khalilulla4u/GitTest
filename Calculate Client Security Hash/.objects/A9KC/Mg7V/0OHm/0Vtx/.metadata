@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Enter your string",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "0VtxKYQWtkqPYYkf2bitig",
+  "Reference": "KnSwSwa1NkOX6PhGZIHGeA/0VtxKYQWtkqPYYkf2bitig",
+  "ParentRef": "KnSwSwa1NkOX6PhGZIHGeA/0OHmoP4h9k-O--Ad36Ib3g",
+  "Created": "2026-02-10T17:07:26.3206292Z",
+  "Updated": "2026-02-10T17:07:26.3206292Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

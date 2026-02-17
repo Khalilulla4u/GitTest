@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4oKodPzVuUeI4UvvsImAKg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com" CVScreenId="11d4c3c9-822a-4c14-8886-f09ff073c15e" CvElementArea="286, 207, 947, 54" CvType="InputBox" DesignTimeRectangle="346, 211, 887, 50" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='lNPl8b' placeholder='Search for Products, Brands and More' aaname='Search for Products, Brands and More' /&gt;" Guid="c302bec2-da39-4eb5-bfe2-dac169f2c335" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Shopping India Mobile, Cameras, Lifestyle &amp;amp; more Online @ Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="291, 211, 55, 50" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='kV1UjG' aaname='Search for Products, Brands and More' check:text='Search Icon' /&gt;" Guid="ab5d3be0-f1fd-46b6-bed9-ab63d25ce558" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d6a25565413068eb91c0e7f23db008eb.png" xmlns="">0iDM71hl9JUWLV4ZjpiScfQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

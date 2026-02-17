@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CRM Account(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "6L1SQzBtdUujOGIk6tXinA",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/6L1SQzBtdUujOGIk6tXinA",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/GzxXqn0X_U6Wh2P4mCHLQg",
+  "Created": "2026-01-21T04:38:11.2946468Z",
+  "Updated": "2026-01-21T04:38:11.2946468Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

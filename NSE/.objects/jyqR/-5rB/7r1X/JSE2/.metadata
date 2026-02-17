@@ -1,0 +1,13 @@
+﻿{
+  "Name": "8,098,019.95",
+  "Type": "Element",
+  "Id": "JSE2HDW730i3g54_MAY_GQ",
+  "Reference": "pWctpvuqEkeK_SggkQWDug/JSE2HDW730i3g54_MAY_GQ",
+  "ParentRef": "pWctpvuqEkeK_SggkQWDug/7r1XnKuL3UmrqFge0JoFzg",
+  "Created": "2026-01-25T12:15:15.9827092Z",
+  "Updated": "2026-01-25T12:15:15.9827092Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

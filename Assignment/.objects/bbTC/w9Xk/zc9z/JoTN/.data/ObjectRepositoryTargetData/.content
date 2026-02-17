@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uh5_q883BkmamQSqqqD8_w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/invoice" CVScreenId="9991d293-9fa0-4d42-94a4-90275339295d" CvElementArea="1102, 528, 331, 47" CvType="InputBox" DesignTimeRectangle="1105, 531, 326, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='invoice_amount' tag='INPUT' type='text' class='input_long_size' aaname='Amount' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c39ed941-8645-43ed-9a89-b58f2ef127fb" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Invoice | OpenSpan Training' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9991d293-9fa0-4d42-94a4-90275339295d" CvTextArea="1101, 510, 55, 15" CvTextArgument="Amount" CvType="Text" DesignTimeRectangle="1104, 510, 325, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Amount' parentid='form1' tag='SPAN' /&gt;" Guid="a2037a01-34fe-4912-ae56-1df10562c227" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2004a199aee5fcdcd4efa3e1bc1fb3e3.png" xmlns="">0qOdY_12JSUmoVRBVrPrK4A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

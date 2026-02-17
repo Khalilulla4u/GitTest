@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EYQQLfPNrUmgqThDBBK3OQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/108831458" CVScreenId="eb1b04b4-3637-42df-b94a-9a7d9ecd1c58" CvTextArea="936, 573, 180, 19" CvType="AnyWordGroup" DesignTimeRectangle="936, 573, 180, 19" DesignTimeScaleFactor="1.5" ElementType="Text" Guid="9ab14f6b-b207-49ba-b265-b9696b8cbc45" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="eb1b04b4-3637-42df-b94a-9a7d9ecd1c58" CvTextArea="887, 573, 46, 19" CvTextArgument="Type:" CvType="Text" DesignTimeRectangle="889, 573, 45, 20" FuzzySelectorArgument="&lt;webctrl type='' tag='B' class='' aaname='Type:' check:innerText='Type:' /&gt;" Guid="b9296bcf-02f7-4b6d-ace5-27173faabee6" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9a6638727d381e2d1f501a8c32b68149.png" xmlns="">0zuZJaJPzhEOO6rZG1m-kCg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dfTjEPVL00G66vvwcMGGzg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com" CVScreenId="08a04b00-ef4c-4c7a-8f73-b6c52250a426" CvElementArea="284, 147, 950, 54" CvType="InputBox" DesignTimeRectangle="285, 147, 947, 53" DesignTimeScaleFactor="1.5" ElementType="InputBox" Guid="5eca4712-d505-42ed-8db6-11e5b3c26173" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Shopping India Mobile, Cameras, Lifestyle &amp;amp; more Online @ Flipkart.com' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="95c188a3-7533-4357-bd05-2565a90bc462" CvTextArea="344, 164, 387, 24" CvTextArgument="Search for Products, Brands and More" CvType="Text" DesignTimeRectangle="344, 163, 387, 24" ElementType="Text" Guid="3c1f365d-4109-4fed-874c-aeb6f11f49ec" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7a9e69cb600da4588bdeef517d11504f.png" xmlns="">0an9Sy9lhxEyIXUhWrGFbfw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

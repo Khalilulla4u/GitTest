@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lOAYWInS40C40wKTzFhVmg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" CVScreenId="cbffbcd6-ae10-49d4-ae01-28a00e1599ee" CvElementArea="38, 854, 22, 22" CvType="CheckBox" DesignTimeRectangle="41, 848, 16, 17" DesignTimeScaleFactor="1.2499949932098389" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl class='UXWKAE' tag='INPUT' type='checkbox' aaname='' /&gt;" Guid="9583731a-7277-47cf-9655-0f4b7c601c3a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Laptops- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="cbffbcd6-ae10-49d4-ae01-28a00e1599ee" CvElementArea="38, 854, 22, 22" CvTextArea="69, 855, 93, 16" CvTextArgument="Windows 11" CvType="CheckBox" DesignTimeRectangle="41, 848, 298, 32" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' tag='LABEL' class='BMOCJ3 StZidb' aaname='' check:innerText='Windows 11' /&gt;" Guid="f03763c2-d750-42cc-8567-57eab0751dc7" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f9182e815cb6f66e27465dbb4c789b7c.png" xmlns="">0W7uV7JALWU2s960dP_i-mA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

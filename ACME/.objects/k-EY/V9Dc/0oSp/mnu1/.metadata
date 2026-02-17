@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Download PDF Invoice",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "mnu1vD5VL0O5XCCpDgEqng",
+  "Reference": "UBaS5MUs4UGDCXGEM8Oxww/mnu1vD5VL0O5XCCpDgEqng",
+  "ParentRef": "UBaS5MUs4UGDCXGEM8Oxww/0oSpP0_t8kK9ukULClu2rw",
+  "Created": "2026-02-08T12:06:21.0803643Z",
+  "Updated": "2026-02-08T12:06:21.0803643Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Dolo 650 Tablet(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "3NlM8hJR5ECVO17M-0fOIw",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/3NlM8hJR5ECVO17M-0fOIw",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-27T15:26:13.8706932Z",
+  "Updated": "2026-01-27T15:26:13.8706932Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

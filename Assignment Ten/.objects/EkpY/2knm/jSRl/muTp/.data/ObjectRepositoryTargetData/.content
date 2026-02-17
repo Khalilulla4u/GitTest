@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="P42G_Z9760a-vlb_IkBWHg" Reference="o_cUNwRF20ivaznhW4vkaA/muTpxvyE30-jm7qaEenx-w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/login" CVScreenId="e0450631-50e6-46db-9ea6-7fd5bdf4f110" CvTextArea="257, 246, 111, 48" CvType="AnyWordGroup" DesignTimeRectangle="258, 243, 1426, 62" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='page-header' /&gt;" Guid="e5db9dcd-a539-4861-87da-d356e192b051" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e0450631-50e6-46db-9ea6-7fd5bdf4f110" CvElementArea="253, 328, 1430, 47" CvType="InputBox" DesignTimeRectangle="277, 342, 47, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Home' href='https://acme-test.uipath.com/home' tag='A' type='' class='' check:innerText='Home' /&gt;" Guid="2822aa98-bd85-4133-8462-e06c2c4c5dbb" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e363c97e63ee16825ebe485a1340eb62.png" xmlns="">0OHrh5Jf06EedtIjiAksYwQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "ZIP Code",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "Ey7l_Us3WkGZdujgsQpMGg",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/Ey7l_Us3WkGZdujgsQpMGg",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/GzxXqn0X_U6Wh2P4mCHLQg",
+  "Created": "2026-01-21T04:35:52.3610023Z",
+  "Updated": "2026-01-21T04:35:52.3610023Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

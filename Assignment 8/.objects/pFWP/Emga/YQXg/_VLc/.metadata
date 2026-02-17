@@ -1,0 +1,13 @@
+﻿{
+  "Name": "17°8°",
+  "Type": "Element",
+  "Id": "_VLcWTtBPUuyNllRZRx7zA",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/_VLcWTtBPUuyNllRZRx7zA",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/YQXg_HxH5kucRsNodPJcXw",
+  "Created": "2026-01-23T06:15:03.7531723Z",
+  "Updated": "2026-01-23T06:15:03.7531723Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

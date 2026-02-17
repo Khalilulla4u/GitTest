@@ -1,0 +1,10 @@
+Name: Intel Corporation		Stock price:45.55
+Name: Opendoor Technologies Inc.		Stock price:7.28
+Name: NVIDIA Corporation		Stock price:184.82
+Name: Ondas Holdings Inc.		Stock price:13.69
+Name: Plug Power Inc.		Stock price:2.19
+Name: Applied Digital Corporation		Stock price:37.68
+Name: Rocket Companies, Inc.		Stock price:23.29
+Name: BigBear.ai Holdings, Inc.		Stock price:6.20
+Name: Ford Motor Company		Stock price:14.20
+Name: Tesla, Inc.		Stock price:445.01

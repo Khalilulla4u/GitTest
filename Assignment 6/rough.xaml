@@ -1,0 +1,233 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="rough" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="rough_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="rough" sap:VirtualizedContainerService.HintSize="579.9999999999999,1041.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="484,1061.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_4">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Cryptocurrency – Google Finance" sap:VirtualizedContainerService.HintSize="450,1001.3333333333334" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="f31bd576-b14d-4569-b95d-7fa511e82399" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,719.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:String" Name="Test" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,292.6666666666667" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="f31bd576-b14d-4569-b95d-7fa511e82399" Text="[&quot;Bitcoin INR&quot;+ &quot;[k(Enter)]&quot;]" Version="V4">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="google.com/finance/markets/cryptocurrencies" ContentHash="_gb-hZ9QMkepSm-gIRY_KQ" DesignTimeRectangle="629, 142, 670, 57" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='Ax4B8 ZAGvjd' aaname='' /&gt;" Guid="1f9defbf-6360-4b48-8ada-ec062edfb566" InformativeScreenshot="220e018d1c4ea630d8f37f734be2a53c.png" Reference="phkfAf-E20OZYyXqLSlneQ/k42dFUT3uka-ne2f6UKX3Q" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Cryptocurrency – Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive" />
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NGetText DisplayName="Get Text '8,195,125.80'" sap:VirtualizedContainerService.HintSize="382,191.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="f31bd576-b14d-4569-b95d-7fa511e82399" TextString="[Test]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="google.com/finance/quote/BTC-INR" ContentHash="-5jYvtrh-02lJrfbxt9Z_w" DesignTimeRectangle="591, 528, 112, 40" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl aria-label='Down by 0.035%' tag='SPAN' type='' class='NydbP VOXKNe tnNmPe' aaname='' check:innerText='0.035%' /&gt;" Guid="62461171-aaa9-4589-9fe2-b6db17a38406" InformativeScreenshot="ee171837f7fbeb75f456139feef8dd07.png" Reference="phkfAf-E20OZYyXqLSlneQ/ybo21Fx3Ik6bb2Vz_M1a0Q" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BTC/INR 8,196,045.93 (▼0.035%) | Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="320, 427, 1279, 76" FuzzySelectorArgument="&lt;webctrl type='' tag='DIV' class='Q2JMWd' aaname='' check:innerText='HOME&amp;#xA;BTC / INR • CRYPTOCURRENCY&amp;#xA;Bitcoin to Indian Rupee&amp;#xA;Follow&amp;#xA;Share' /&gt;" Guid="5e148c13-f0d6-4a87-8010-1f2548b72b2f" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NGetText.Target>
+                  </uix:NGetText>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,172.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[Test]" />
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="cIhsh4QMXEKw09ZVr03Rng" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAKBSURBVFhH7ZbPa9NgGMcrtDmoTN3BQ1KLiCdhpzUdDBShm1Nk82CynQaePAt5YztEzFAn/gd689hksIu7CGl1Dqvz58mzMBDzptvUwy4u8sqT7W3TJ+ma/aiX9Qtf2r7vk+fzTd43aRKJrvYgxtgh2Ry/kCspKnfWUsdGn988jGs7ItlSi9nSdYYtm0oV13ZEsqnMYfhWAA/XdkTdAAcnwN9yknjllBU0jP2XAMxOnt+wkyzKV6yrCxi+7wG8sqBiMPe12ctLGL7/ASrCOAYfsAAvhQkMjhsgo62ek3RXjTLmtNReApw1Vnskjb4VNYdhY07CHZZnann5j5uXWcO5H+tGZhqD4wYAQQhRc761DRCGb3ptom8hCPXs1FPPTi1vFyBrKou8r6hTguGRATC4HkDte1MPUBGmoZZVe3o9OzkfGcBUFi9a6lGoS+v0NgbvPkBZuB+sh5eRkdnRW3C565e+pLxuwN0ihkqEfuF7ItjLFwY3BagID6Fma1PZku7e4MfBG1G2pHyXTeXVpReTR2BMIu5UCK7Rz2njdy/fmEG2LwzmXhnrn4J5vKMlQp/1G8x/9RqcmzzZgDt3MFwk9BPAOQt6BdCbwmBwLS/7a+7DCa2GGztf4V7nPSRC74ZqNPoxU/x1ogkWJQxfGRrw1xyfecjEWYclEQm9F5qLCwc1w3MPYKwtfDsT58Np4+dxzGmpeoBheQZ+t4JLhD6RNGcZjzfXOO93BAf58KGBR/C9FTxNqAHzsKEk4szjeR+uOUtnCmvHcP+2quVzj+GzHZwLngMiobpI6EbgzN/tCs4VFx6UWKCDsCRwXOTttRNF/X2eKtARXIfFHzB4vKs4+ge8BOaKK67rFQAAAABJRU5ErkJggg==" InformativeScreenshot="5ceeaca54a39790c182f0ec9c728acc9.jpg" Reference="phkfAf-E20OZYyXqLSlneQ/_H9zPqWiwEeG_PswTNcPNw" Selector="&lt;html app='msedge.exe' title='Cryptocurrency – Google Finance' /&gt;" Title="Cryptocurrency – Google Finance" Url="https://www.google.com/finance/markets/cryptocurrencies" Version="V1" />
+            </uix:NApplicationCard.TargetApp>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Edge: Cryptocurrency – Google Finance" sap:VirtualizedContainerService.HintSize="450,961.3333333333334" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" ScopeGuid="9cd38612-2575-44ec-b88f-07a49cf284a4" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,719.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_5">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="Test" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="382,292.6666666666667" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="DebuggerApi" ScopeIdentifier="9cd38612-2575-44ec-b88f-07a49cf284a4" Text="[&quot;litecoin INR&quot; +&quot;[k(Enter)]&quot;]" Version="V4">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="google.com/finance/markets/cryptocurrencies" CVScreenId="d2b5bfc4-fdd1-46f4-bf8b-c1d0bff8c3d1" ContentHash="kJpJAOQEAEKS-2FE9keULw" DesignTimeRectangle="629, 209, 670, 57" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='INPUT' type='text' /&gt;" Guid="d0e7861b-3b3c-4ddf-82d8-02babba705a4" InformativeScreenshot="1922f86b9249b84603b24eceba5878f9.png" Reference="phkfAf-E20OZYyXqLSlneQ/tp9m43el70aRJ8oj53j3-A" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Cryptocurrency – Google Finance' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="569, 213, 50, 50" ElementType="Icon" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;button&amp;gt;svg' idx='3' tag='svg' /&gt;" Guid="4212b224-8cd3-432a-a67b-b0b05bf7fd6d" SearchSteps="Selector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NGetText DisplayName="Get Text ''Bitcoin to Indian Rupee''" sap:VirtualizedContainerService.HintSize="382,191.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_4" ScopeIdentifier="9cd38612-2575-44ec-b88f-07a49cf284a4" TextString="[Test]" Version="V4">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="google.com/finance/quote/BTC-INR" ContentHash="cA_nNnWHlkCPxJLn77g6aQ" DesignTimeRectangle="568, 461, 94, 40" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl aria-label='Down by 0.13%' type='' tag='SPAN' class='NydbP VOXKNe tnNmPe' aaname='' /&gt;" Guid="3fb76399-0242-4302-8872-aa3718ce918c" InformativeScreenshot="e715fcc230aca582e289002b94d5cf4d.png" Reference="phkfAf-E20OZYyXqLSlneQ/SHfHaeaBW02tpxtP6Lft9A" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BTC/INR 8,188,261.86 (▼0.13%) | Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="320, 382, 309, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' type='' aaname='Bitcoin to Indian Rupee' check:innerText='Bitcoin to Indian Rupee' /&gt;" Guid="93c5cda1-062c-44e4-ade3-afb1012aa6fa" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,172.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[Test]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="JhZzkRRTOUq7AAq1joV8pg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAKBSURBVFhH7ZbPa9NgGMcrtDmoTN3BQ1KLiCdhpzUdDBShm1Nk82CynQaePAt5YztEzFAn/gd689hksIu7CGl1Dqvz58mzMBDzptvUwy4u8sqT7W3TJ+ma/aiX9Qtf2r7vk+fzTd43aRKJrvYgxtgh2Ry/kCspKnfWUsdGn988jGs7ItlSi9nSdYYtm0oV13ZEsqnMYfhWAA/XdkTdAAcnwN9yknjllBU0jP2XAMxOnt+wkyzKV6yrCxi+7wG8sqBiMPe12ctLGL7/ASrCOAYfsAAvhQkMjhsgo62ek3RXjTLmtNReApw1Vnskjb4VNYdhY07CHZZnann5j5uXWcO5H+tGZhqD4wYAQQhRc761DRCGb3ptom8hCPXs1FPPTi1vFyBrKou8r6hTguGRATC4HkDte1MPUBGmoZZVe3o9OzkfGcBUFi9a6lGoS+v0NgbvPkBZuB+sh5eRkdnRW3C565e+pLxuwN0ihkqEfuF7ItjLFwY3BagID6Fma1PZku7e4MfBG1G2pHyXTeXVpReTR2BMIu5UCK7Rz2njdy/fmEG2LwzmXhnrn4J5vKMlQp/1G8x/9RqcmzzZgDt3MFwk9BPAOQt6BdCbwmBwLS/7a+7DCa2GGztf4V7nPSRC74ZqNPoxU/x1ogkWJQxfGRrw1xyfecjEWYclEQm9F5qLCwc1w3MPYKwtfDsT58Np4+dxzGmpeoBheQZ+t4JLhD6RNGcZjzfXOO93BAf58KGBR/C9FTxNqAHzsKEk4szjeR+uOUtnCmvHcP+2quVzj+GzHZwLngMiobpI6EbgzN/tCs4VFx6UWKCDsCRwXOTttRNF/X2eKtARXIfFHzB4vKs4+ge8BOaKK67rFQAAAABJRU5ErkJggg==" InformativeScreenshot="249e40790219c5bab85cbc9db64cf404.jpg" Reference="phkfAf-E20OZYyXqLSlneQ/oDHCb8HODkGUR2vH3ZZdQA" Selector="&lt;html app='msedge.exe' title='Cryptocurrency – Google Finance' /&gt;" Title="Cryptocurrency – Google Finance" Url="https://www.google.com/finance/markets/cryptocurrencies" Version="V1" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

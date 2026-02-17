@@ -1,0 +1,13 @@
+﻿{
+  "Name": "BestsellerDolo 650 Tabl…",
+  "Type": "Element",
+  "Id": "kFQKzIKy90e_5q5in1GNdg",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/kFQKzIKy90e_5q5in1GNdg",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/qZqnlAghZUurCUnOacj_9g",
+  "Created": "2026-01-31T11:17:53.6665427Z",
+  "Updated": "2026-01-31T11:17:53.6665427Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

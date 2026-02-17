@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xEy1v6QxWkecv_gTr3-qow" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.flipkart.com/search?q=Laptops&amp;otracker=AS_Query_HistoryAutoSuggest_3_0&amp;otracker1=AS_Query_HistoryAutoSuggest_3_0&amp;marketplace=FLIPKART&amp;as-show=on&amp;as=off&amp;as-pos=3&amp;as-type=HISTORY&amp;p%5B%5D=facets.rating%255B%255D%3D4%25E2%2598%2585%2B%2526%2Babove" DesignTimeRectangle="11, 132, 1897, 9901" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl parentid='container' tag='DIV' /&gt;" Guid="94b490cb-a3de-4077-930d-5a98511981cc" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Laptops- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1746445688cda20c1912d1b246531dd8.png" xmlns="">0y9ynz1jAV0qPwidxA7BVYg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='New column 0'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataNextLink' /&gt;
+&lt;/Table&gt;</p:InArgument>
+    <TargetAnchorable x:Key="NextLinkTarget" BrowserURL="flipkart.com/search" CVScreenId="f048280b-2a7c-40a2-bbf9-f585281e2bcb" CvTextArea="681, 524, 634, 24" CvTextArgument="Acer Aspire 3 AMD Ryzen 3 Quad Core 7330U - (8 GB/512 GB" CvType="Text" DesignTimeRectangle="681, 525, 635, 23" DesignTimeScaleFactor="1.5" ElementType="Text" Guid="8a751c25-a1f5-41a0-b468-3f284de2b57f" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Laptops- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

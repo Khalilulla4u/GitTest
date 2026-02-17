@@ -1,0 +1,6 @@
+{
+  "Name": "ACME",
+  "ProjectType": "Process",
+  "Description": "ACME Assignment 10",
+  "MainFile": "Main.xaml"
+}

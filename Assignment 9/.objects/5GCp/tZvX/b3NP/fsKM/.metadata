@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Dolo 650 Tablet helps r…",
+  "Type": "Element",
+  "Id": "fsKMdcVtEkyc5ty2SqjvYw",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/fsKMdcVtEkyc5ty2SqjvYw",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-27T15:31:20.8362742Z",
+  "Updated": "2026-01-27T15:31:20.8362742Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

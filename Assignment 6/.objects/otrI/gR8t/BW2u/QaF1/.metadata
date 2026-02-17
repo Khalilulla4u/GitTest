@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Tesla IncTSLA  NASDAQ …",
+  "Type": "Element",
+  "Id": "QaF1_1thj0SZPYYFJbZnXA",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/QaF1_1thj0SZPYYFJbZnXA",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/BW2uTDK9eEmElFnXfgHj4w",
+  "Created": "2026-01-23T17:05:00.9216576Z",
+  "Updated": "2026-01-23T17:05:00.9216576Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

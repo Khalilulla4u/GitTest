@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="we7fBMzK8ES56v-yVffNOA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.google.com/search?q=Weather+in+Chennai+today&amp;sca_esv=07973ddbbf4d42d1&amp;sxsrf=ANbL-n511LXGAA1Rp7nkbe16e8ZGBevhMw%3A1768471888745&amp;ei=UL1oaeONLZGOseMPo9iQqQ4&amp;biw=1536&amp;bih=710&amp;aic=0&amp;ved=0ahUKEwjj9eSVp42SAxURR2wGHSMsJOUQ4dUDCBE&amp;uact=5&amp;oq=Weather+in+Chennai+today&amp;gs_lp=Egxnd3Mtd2l6LXNlcnAiGFdlYXRoZXIgaW4gQ2hlbm5haSB0b2RheTILEAAYgAQYigUYkQIyBhAAGAcYHjIGEAAYBxgeMgYQABgHGB4yBRAAGIAEMgYQABgHGB4yBhAAGAcYHjIGEAAYBxgeMgUQABiABDIGEAAYBxgeSJUqUOAYWPYncAR4AZABAJgBjAOgAfsIqgEFMi0zLjG4AQPIAQD4AQGYAgigAusJwgIKEAAYRxjWBBiwA5gDAIgGAZAGCJIHCTQuMC4yLjEuMaAHjheyBwcyLTIuMS4xuAfLCcIHBzItMy40LjHIB1iACAE&amp;sclient=gws-wiz-serp" DesignTimeRectangle="272, 379, 815, 2890" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl id='rso' tag='DIV' /&gt;" Guid="a2ffd94c-29f8-49a9-826d-dda58cd9c647" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in Chennai today - Google Search' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9eacf916a27f953573f64b17e6e7c7bd.png" xmlns="">0erTq0k_dYU2p5MNx8W9blw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='New column 1'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataNextLink' /&gt;
+&lt;/Table&gt;</p:InArgument>
+    <TargetAnchorable x:Key="NextLinkTarget" BrowserURL="google.com/search" DesignTimeRectangle="272, 379, 815, 501" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl id='wob_wc' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl id='wob_wc' tag='DIV' type='' class='nawv0d' aaname='' check:innerText='28°C°F&amp;#xA;Precipitation: 10%&amp;#xA;Humidity: 75%&amp;#xA;Wind: 13 km/h&amp;#xA;Weather&amp;#xA;Thursday&amp;#xA;Sunny' /&gt;" Guid="ca6b6fdb-b6a8-44b4-8c0f-258c2c0c03ec" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in Chennai today - Google Search' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

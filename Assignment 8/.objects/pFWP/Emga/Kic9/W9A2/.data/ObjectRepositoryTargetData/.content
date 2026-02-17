@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IwfhA7QWMkm0mFXxv7bLbQ" Reference="obaPjFl3_kiZzZutx3NJ5Q/W9A2ht_pAEG3k_5bDNtA5g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" CVScreenId="b7f3bd59-603d-4576-8c68-9c58ca02c47a" DesignTimeRectangle="706, 146, 520, 60" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='headerSearch_LocationSearch_input' tag='INPUT' /&gt;" Guid="5fb68908-f207-4975-ba80-24f1659453a0" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="14036da60c397cc0832abe6636c5ea51.png" xmlns="">0mgqwgLDzgEuigqfByqC-uw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

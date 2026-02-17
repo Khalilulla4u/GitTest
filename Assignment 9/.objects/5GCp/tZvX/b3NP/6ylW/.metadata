@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT search-medicine",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "6ylW_Dz4NkS82-uTkS7q4A",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/6ylW_Dz4NkS82-uTkS7q4A",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-27T14:54:21.0727839Z",
+  "Updated": "2026-01-27T14:54:21.0727839Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

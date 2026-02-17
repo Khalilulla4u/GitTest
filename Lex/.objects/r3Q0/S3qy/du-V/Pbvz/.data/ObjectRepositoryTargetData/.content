@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="U5ScXIAP7kCcEg4BkdEglg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.google.com/search?q=Weather+in+%7B%22Delhi%22%2C%22London%22%2C%22Tokyo%22%2C%22Miami%22%2C%22Singapore%22%7D%0D%0A&amp;sca_esv=4e0afa210c5a2f47&amp;source=hp&amp;ei=Y_BlacrhII_V1e8PxNmp6A8&amp;iflsig=AFdpzrgAAAAAaWX-c7aowRkHoHNXRY5xwnNG0HiTu7qL&amp;ved=0ahUKEwiKn6u6-4eSAxWPavUHHcRsCv0Q4dUDCBY&amp;uact=5&amp;oq=Weather+in+%7B%22Delhi%22%2C%22London%22%2C%22Tokyo%22%2C%22Miami%22%2C%22Singapore%22%7D%0D%0A&amp;gs_lp=Egdnd3Mtd2l6IjpXZWF0aGVyIGluIHsiRGVsaGkiLCJMb25kb24iLCJUb2t5byIsIk1pYW1pIiwiU2luZ2Fwb3JlIn0KMgsQABiABBiKBRiSAzILEAAYgAQYigUYkgMyERAAGIAEGIoFGJECGLEDGIMBMgsQABiABBiKBRiRAjIKEAAYgAQYigUYQzILEAAYgAQYigUYkQIyCxAAGIAEGIoFGJECMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDSMIjUABYgBdwAHgAkAEBmAHqBaABtCaqAQsyLTMuMi4xLjQuMbgBA8gBAPgBAfgBApgCCqACsiHCAhAQABiABBiKBRhDGLEDGIMBwgINEAAYgAQYigUYQxixA8ICDhAuGIAEGIoFGLEDGIMBwgIOEAAYgAQYigUYsQMYgwHCAhEQLhiABBixAxiDARjHARjRA8ICCBAAGIAEGLEDwgITEAAYgAQYigUYQxixAxiDARjJA8ICCBAAGIAEGJIDwgIFEAAYgASYAwCSBwkyLTMuMi40LjGgB4xAsgcJMi0zLjIuNC4xuAeyIcIHBTItNC42yAdOgAgB&amp;sclient=gws-wiz" DesignTimeRectangle="266, 434, 790, 599" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl class='pWvJNd' tag='DIV' /&gt;" Guid="a230f262-c6bd-4510-89bc-dc9dcd2fe78a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in {&amp;quot;Delhi&amp;quot;,&amp;quot;London&amp;quot;,&amp;quot;Tokyo&amp;quot;,&amp;quot;Miami&amp;quot;,&amp;quot;Singapore&amp;quot;} - Google Search' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a2d38adf336e41750ca4f57ca2256aef.png" xmlns="">0bS8rzLLU4EekSnofPJmqeQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Delhi'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+&lt;/Table&gt;</p:InArgument>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

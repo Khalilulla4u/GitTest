@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Email",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "PqqtluSXTUqq4tnJiJmhMQ",
+  "Reference": "o_cUNwRF20ivaznhW4vkaA/PqqtluSXTUqq4tnJiJmhMQ",
+  "ParentRef": "o_cUNwRF20ivaznhW4vkaA/ZKg2PTctsk-CQSxoGo0XGA",
+  "Created": "2026-01-29T07:18:35.7261302Z",
+  "Updated": "2026-01-29T07:18:35.7261302Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1uJICo_TNk2751QlRLVl2w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" CVScreenId="afd9fc5a-68c9-465e-9bcd-629e635bb068" CvElementArea="37, 626, 23, 23" CvType="CheckBox" DesignTimeRectangle="41, 621, 16, 17" DesignTimeScaleFactor="1.2499949932098389" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl class='UXWKAE' aaname='' tag='INPUT' type='checkbox' /&gt;" Guid="04b2ff80-b134-4e92-b35f-ec80ad2e04a5" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mobile Phones- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="afd9fc5a-68c9-465e-9bcd-629e635bb068" CvTextArea="71, 629, 97, 16" CvTextArgument="4 &amp; above" CvType="Text" DesignTimeRectangle="41, 621, 298, 32" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' class='BMOCJ3 StZidb' tag='LABEL' aaname='' check:innerText='4★ &amp;amp; above' /&gt;" Guid="cc125db0-780b-46cf-a5cd-ce29e7bb8266" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="430e2ce3880dc9866fa2461054a76dc9.png" xmlns="">0cP0ehyULck6Bm8qCmTX6NQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

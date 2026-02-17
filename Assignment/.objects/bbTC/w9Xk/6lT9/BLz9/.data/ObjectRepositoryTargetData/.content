@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8BGHrRmkG0W72_GgKXJ7Ow" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/login" CVScreenId="bf9371b4-c5eb-4026-9e9f-59739d6ec13e" DesignTimeRectangle="724, 554, 466, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='login_section' tag='TABLE' /&gt;&lt;webctrl id='user_name' tableRow='1' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='login_section' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl id='user_name' type='text' tag='INPUT' class='input_text' placeholder='User Name' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="5b3071d8-0c5f-4bba-b62d-974e02bede8f" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sign In OpenSpan Training Finance Web Application' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="6" Y="-4" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="442ee4e1c9465ab42826aa2d495c5a7e.png" xmlns="">0nJIRGTdjb0aT86VqReFfmg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

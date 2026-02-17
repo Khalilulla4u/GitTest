@@ -1,0 +1,5 @@
+Company Name: INFY  Stock Value:  19.35
+Company Name: TSLA  Stock Value:  439.20
+Company Name: BHEL.NS  Stock Value:  267.25
+Company Name: MRNA  Stock Value:  40.58
+Company Name: QCOM  Stock Value:  164.54

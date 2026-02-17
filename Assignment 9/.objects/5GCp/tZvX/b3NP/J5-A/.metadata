@@ -1,0 +1,14 @@
+﻿{
+  "Name": "In Treatment of FeverDo…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "J5-Aj6GAm0uJDqqXeSJTzw",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/J5-Aj6GAm0uJDqqXeSJTzw",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-27T15:40:27.1214072Z",
+  "Updated": "2026-01-27T15:40:27.1214072Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

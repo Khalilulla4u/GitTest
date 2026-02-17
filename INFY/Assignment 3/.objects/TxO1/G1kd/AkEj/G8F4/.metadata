@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sign in to Pega Robotic…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "G8F4Aq0Iu0SJ8-6OYrJz0A",
+  "Reference": "YBQJyWl-V0S6AYlNgtZ-cg/G8F4Aq0Iu0SJ8-6OYrJz0A",
+  "ParentRef": "YBQJyWl-V0S6AYlNgtZ-cg/AkEjjTSh-UWvceVNTUmdyA",
+  "Created": "2026-02-07T11:41:35.6690057Z",
+  "Updated": "2026-02-07T11:41:35.6690057Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

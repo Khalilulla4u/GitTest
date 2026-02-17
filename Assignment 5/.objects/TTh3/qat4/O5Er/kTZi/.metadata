@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Element 'Beverages'",
+  "Type": "Element",
+  "Id": "kTZi6GCsWk-ilmOt2d3OWQ",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/kTZi6GCsWk-ilmOt2d3OWQ",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/O5ErW0Q76UutqeGiTLfRdQ",
+  "Created": "2026-01-21T07:58:36.8542837Z",
+  "Updated": "2026-01-21T07:58:36.8542837Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

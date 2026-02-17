@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Customer",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "F8edZbY5hkKn7quHMPkVOA",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/F8edZbY5hkKn7quHMPkVOA",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/zc9zJgur-E6-lvgw-85qgw",
+  "Created": "2026-01-19T16:54:49.800926Z",
+  "Updated": "2026-01-19T16:54:49.800926Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

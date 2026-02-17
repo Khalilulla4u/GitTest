@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="juVnj9UXlEyuIo5KTW8vfQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" DesignTimeRectangle="418, 11, 384, 62" ElementType="TabPage" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;ctrl name='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medic*' role='pane' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Tab bar' role='page tab list' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl role='page tab' automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="da2c5e70-c6d5-4150-b1f8-1231f8492c98" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medic*' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="59, 11, 384, 62" ElementType="TabPage" FuzzySelectorArgument="&lt;ctrl name='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medic*' role='pane' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Tab bar' role='page tab list' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medic*' role='page tab' automationid='' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" Guid="6b3b15c5-48fe-43f3-8a1a-bd5950ac3f74" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2a02d633fb952a1593a1186fc3a32fba.png" xmlns="">0smrVsa_iYU6IQEmohF40_A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

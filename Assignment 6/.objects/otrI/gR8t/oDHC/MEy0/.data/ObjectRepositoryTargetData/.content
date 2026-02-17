@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7PoeTaP2OE2r2WytvOCNYw" Reference="phkfAf-E20OZYyXqLSlneQ/MEy0mnEdmUauQ4pQ5e2Piw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/NIFTY_50:INDEXNSE" CVScreenId="ba2663a0-c355-48db-b750-23a6380a9523" DesignTimeRectangle="530, 528, 95, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='* by *.*%' css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span' tag='SPAN' /&gt;" Guid="1a993ee1-a405-4d91-994f-42619e4890dc" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,175.40 (▲0.51%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ba2663a0-c355-48db-b750-23a6380a9523" DesignTimeRectangle="320, 449, 197, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' type='' aaname='NIFTY 50' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='NIFTY 50' /&gt;" Guid="b22d2132-aeac-4e22-9746-93725504ae8d" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="69df3e6266d9479238a6cb4170aab224.png" xmlns="">0XBEy7SgvA0ireuHxaaX5Pw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

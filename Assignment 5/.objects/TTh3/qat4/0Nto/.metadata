@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Beverages  Pega Studio Training Web Appl",
+  "Type": "Screen",
+  "Id": "0NtoOH5p9kaesJ_n_ehs3w",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/0NtoOH5p9kaesJ_n_ehs3w",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/qat4UFSUbkauaTT_doFaYg",
+  "Created": "2026-01-21T11:58:04.8945547Z",
+  "Updated": "2026-01-21T11:58:04.8945547Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

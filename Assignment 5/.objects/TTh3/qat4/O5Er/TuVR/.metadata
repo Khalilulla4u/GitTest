@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Label 'ACME Product Search Sys…'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "TuVRBmcpGEq9a5n-PMM4tw",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/TuVRBmcpGEq9a5n-PMM4tw",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/O5ErW0Q76UutqeGiTLfRdQ",
+  "Created": "2026-01-21T07:01:15.9193289Z",
+  "Updated": "2026-01-21T07:01:15.9193289Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

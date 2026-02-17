@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eL_kT9-CTEmeBJmoH4JuxQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance" CVScreenId="1a181080-3744-4b1f-9b7e-59f09d56d5ca" DesignTimeRectangle="683, 358, 620, 75" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" FullSelectorArgument="&lt;webctrl aria-label='Search for stocks, ETFs and more' css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;input' tag='INPUT' type='text' /&gt;" Guid="4a09eb31-e5bd-4140-bf35-3eddf17d38ea" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Google Finance – Stock-market prices, real-time quotes and business news' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="100f3553f19a8b78c86af5651efa30ab.png" xmlns="">0WvRXJtmVnUyzxjnZ3nxVjg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "New application",
+  "Type": "Screen",
+  "Id": "vy8-HDOa_kiziTEW8v258Q",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/vy8-HDOa_kiziTEW8v258Q",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/EMpIrhGda06exuveuAOrgw",
+  "Created": "2026-01-19T04:06:29.0160628Z",
+  "Updated": "2026-01-19T04:06:29.0160628Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

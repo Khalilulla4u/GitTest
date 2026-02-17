@@ -1,0 +1,14 @@
+﻿{
+  "Name": "16 GB",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "vaiEg1V8bkKSLWHvsE1Pyg",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/vaiEg1V8bkKSLWHvsE1Pyg",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/rH0XGF_kYUaMnDQ4MpuIqA",
+  "Created": "2026-01-18T05:26:39.6896247Z",
+  "Updated": "2026-01-18T05:26:39.6896247Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

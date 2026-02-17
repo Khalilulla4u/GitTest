@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="StCS2v2f2E-bJDwq3-sAPg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/invoice" CVScreenId="ad676784-ee23-4030-9e8f-d868aa7ee518" CvElementArea="746, 605, 89, 40" CvTextArea="771, 615, 40, 16" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="748, 606, 87, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='login_button' tag='INPUT' /&gt;" Guid="137464dc-5867-42df-afdf-7f57166baeea" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Invoice | OpenSpan Training' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9f7a89cad27b78476dd87ff2873faac8.png" xmlns="">0aq0TJ4kp8kSDFqEjJ-tsOg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

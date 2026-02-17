@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Element 'Customer Ratings4★ & ab…'",
+  "Type": "Element",
+  "Id": "XLWREPulGUG_TALUt3vxWQ",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/XLWREPulGUG_TALUt3vxWQ",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/2i0WgTUksk-Ph7Blspg4rA",
+  "Created": "2026-01-18T05:58:03.5722089Z",
+  "Updated": "2026-01-18T05:58:03.5722089Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

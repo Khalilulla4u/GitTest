@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Verification target",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "AmLHo6_ZvkunW3bEKaFTCQ",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/AmLHo6_ZvkunW3bEKaFTCQ",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/O-W8-q-OS02kd1uoLcStBg",
+  "Created": "2026-01-18T08:58:35.2323317Z",
+  "Updated": "2026-01-18T08:58:35.2323317Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

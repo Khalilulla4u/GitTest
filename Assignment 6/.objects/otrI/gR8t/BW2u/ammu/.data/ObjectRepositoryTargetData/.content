@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0NIQdTTDQEyp-1BFqOSksg" Reference="phkfAf-E20OZYyXqLSlneQ/ammuFxur9EuTjmNp2krU1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/INFY:NSE" CVScreenId="7df5199a-275b-4e5a-b752-7d9d15e84736" DesignTimeRectangle="320, 382, 258, 43" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzyAccuracy="0.9" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' type='' /&gt;" Guid="4683e758-c7c4-480c-8bef-49e72139d1c3" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='INFY ₹1,672.00 (▲0.51%) Infosys Ltd | Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7df5199a-275b-4e5a-b752-7d9d15e84736" DesignTimeRectangle="320, 360, 258, 22" FullSelectorArgument="&lt;webctrl aria-role='heading' class='PdOqHc' tag='DIV' /&gt;" Guid="e1ec15be-31ff-4891-ac26-354b95f01c9b" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1cd20a93a811ff50e7174d612631f592.png" xmlns="">0aGs2tbIZ5UywIGLFroKp5A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

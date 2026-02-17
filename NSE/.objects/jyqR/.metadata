@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge BTCINR 8,096,770.97 (▼0.79%)  Google Finance",
+  "Type": "App",
+  "Id": "jyqRyfSGrkSa_KhZJYX-WA",
+  "Reference": "pWctpvuqEkeK_SggkQWDug/jyqRyfSGrkSa_KhZJYX-WA",
+  "Created": "2026-01-25T12:14:21.2765658Z",
+  "Updated": "2026-01-25T12:14:21.2765658Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "47%",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "FCWPStxqdU2SE_aEWzIzUw",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/FCWPStxqdU2SE_aEWzIzUw",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/xCS5bdGMMUSreXv25awyMg",
+  "Created": "2026-01-21T09:30:43.7619145Z",
+  "Updated": "2026-01-21T09:30:43.7619145Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

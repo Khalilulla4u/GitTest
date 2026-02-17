@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xglszy8XDECh34xWbVKmQQ" Reference="phkfAf-E20OZYyXqLSlneQ/qA330Xgrp0Gc99V_141XoA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/BNB-INR" DesignTimeRectangle="592, 466, 76, 30" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,048.65 (▼0.95%) NIFTY 50 | Google Finance' /&gt;&lt;webctrl aria-label='Down by 0.95%' css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='DIV' type='' class='JwB6zf' /&gt;" Guid="357b4d52-6e91-4e09-8b15-25b4c5f096ff" ImageBase64="" IsNativeTextCaseSensitive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BNB/INR 79,952.6439 (▲0.91%) | Google Finance' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="320, 382, 393, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' type='' aaname='Binance Coin to Indian Rupee' check:innerText='Binance Coin to Indian Rupee' /&gt;" Guid="3c76e9a4-0d02-47e4-8a82-8118221bc602" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4064949f5b814cc9d60070506ef9b353.png" xmlns="">0rdYnYzUYwku18aF-rizT_w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

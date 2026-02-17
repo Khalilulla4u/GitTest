@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Yahoo Finance - Stock Market Live, Quote",
+  "Type": "Screen",
+  "Id": "IMm7xQNGFkmSfuMJs4on7w",
+  "Reference": "MNK2QdPPK0K6YXwZdTuPfA/IMm7xQNGFkmSfuMJs4on7w",
+  "ParentRef": "MNK2QdPPK0K6YXwZdTuPfA/GLyDezI3t0qYnbQBPK5Bjw",
+  "Created": "2026-02-07T07:05:31.6491545Z",
+  "Updated": "2026-02-07T07:05:31.6491545Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

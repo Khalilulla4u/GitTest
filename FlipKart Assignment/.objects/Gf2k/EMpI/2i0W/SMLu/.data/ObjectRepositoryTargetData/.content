@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DfJv8LiB60WI5GCpt5-fow" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" DesignTimeRectangle="21, 419, 337, 167" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl type='' class='XC54e7 vRd1kF' tag='SECTION' aaname='' check:innerText='PRICE&amp;#xA;CLEAR&amp;#xA;......&amp;#xA;Min&amp;#xA;₹10000&amp;#xA;₹15000&amp;#xA;₹20000&amp;#xA;₹30000&amp;#xA;to&amp;#xA;₹20000&amp;#xA;₹30000&amp;#xA;₹30000+' /&gt;" Guid="72ea1376-6b76-47a2-8e67-c34481781730" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mobiles- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="249b0cbd3f0538369cacec19fd1e1d65.png" xmlns="">0ZXLZxUxukUqgrjhF8HnRdg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

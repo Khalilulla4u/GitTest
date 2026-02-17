@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Bitcoin to Indian Rupee",
+  "Type": "Element",
+  "TaxonomyType": "None",
+  "Id": "SHfHaeaBW02tpxtP6Lft9A",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/SHfHaeaBW02tpxtP6Lft9A",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/oDHCb8HODkGUR2vH3ZZdQA",
+  "Created": "2026-01-24T14:22:37.7375299Z",
+  "Updated": "2026-01-24T14:22:37.7375299Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

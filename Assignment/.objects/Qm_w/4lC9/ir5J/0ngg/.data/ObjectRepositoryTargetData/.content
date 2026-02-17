@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2RluuS8NikKpIxqwSAhGzg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/login" CVScreenId="e68ea381-d964-48ea-a770-ef1cde7ce761" CvElementArea="722, 622, 470, 45" CvType="InputBox" DesignTimeRectangle="724, 623, 466, 42" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='login_section' tag='TABLE' /&gt;&lt;webctrl id='user_pass' tableRow='2' tag='INPUT' /&gt;" Guid="5fe7f65f-938f-44f9-af51-a26b1119b34d" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sign In OpenSpan Training Finance Web Application' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="19164fd685b6842e0cc1dfb02744951c.png" xmlns="">0gvxmmv0UB0W2zLmXaiPZ0Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

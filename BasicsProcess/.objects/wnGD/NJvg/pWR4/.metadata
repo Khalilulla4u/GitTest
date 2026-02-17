@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge IMD Mausam - India Meteorological Depart",
+  "Type": "Screen",
+  "Id": "pWR4uDkwAEasDcfiMzUiWA",
+  "Reference": "O2ZY4TO2HUaKJeE7OJoAZg/pWR4uDkwAEasDcfiMzUiWA",
+  "ParentRef": "O2ZY4TO2HUaKJeE7OJoAZg/NJvgL41t_kulggA8cgI6_g",
+  "Created": "2026-01-12T13:36:25.4596411Z",
+  "Updated": "2026-01-12T13:36:25.4596411Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

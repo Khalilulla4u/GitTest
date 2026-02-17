@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="x0p-I3hTyUq856N8fvNqOQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" Selector="&lt;html app='msedge.exe' title='Laptops- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" Url="flipkart.com/search" />
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

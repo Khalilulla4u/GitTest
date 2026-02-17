@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Murj1XJxx0uMDeCd_bN3ug" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" CVScreenId="0fbd6d58-8845-42ff-9bd4-232cfb8e2dad" CvElementArea="320, 398, 28, 27" CvTextArea="39, 404, 123, 15" CvTextArgument="RAM CAPACITY" CvType="ArrowButton" DesignTimeRectangle="21, 382, 337, 62" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl type='' class='iCspr8 AF1m2F' parentid='container' tag='DIV' aaname='' check:innerText='RAM CAPACITY' /&gt;" Guid="117b46ba-dbc8-40a3-8b76-d4e5179197a3" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Laptops- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="0fbd6d58-8845-42ff-9bd4-232cfb8e2dad" CvTextArea="39, 404, 123, 15" CvTextArgument="RAM CAPACITY" CvType="Text" DesignTimeRectangle="39, 404, 125, 15" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='RAM Capacity' parentid='container' tag='DIV' type='' class='_6odwB UHMz4K' check:innerText='RAM CAPACITY' /&gt;" Guid="b328a101-af1e-4ddc-8044-17c3bad6cead" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e3dedde6c2c10c40766ff86152fc6c52.png" xmlns="">0JQumAgzO8UaHz3wEtTQnmw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

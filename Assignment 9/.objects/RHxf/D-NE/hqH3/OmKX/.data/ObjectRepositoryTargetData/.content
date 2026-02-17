@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iXrxNM8mnEuFjFefN_iWlg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="academy.uipath.com/learning-plans/automation-developer-associate-training" DesignTimeRectangle="426, 355, 439, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" Guid="bff4b1ef-a47d-4eaa-a41c-9f20bc76c7c3" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ca3d1e52ae77f0ece03f0864b6480678.png" xmlns="">0RurQR9Y_b02vdgpg9siaJg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

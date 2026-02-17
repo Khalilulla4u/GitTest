@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Online Pharmacy India  Buy Medicines fro(1)",
+  "Type": "Screen",
+  "Id": "wAXMbEJlIU6lzpfdNTL3qw",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/wAXMbEJlIU6lzpfdNTL3qw",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/tZvX5lS7vUWTyx8SU9iKtQ",
+  "Created": "2026-01-30T11:22:29.6736132Z",
+  "Updated": "2026-01-30T11:22:29.6736132Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

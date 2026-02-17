@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6nzoDuUcXE2VPz0y-I8hUw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="finance.yahoo.com/markets/stocks/most-active" CVScreenId="bfd6e5fd-69e9-4ba9-b80b-d8fc83d9b266" CvElementArea="240, 585, 700, 52" CvType="InputBox" DesignTimeRectangle="244, 585, 701, 51" DesignTimeScaleFactor="1.5" ElementType="InputBox" Guid="924f3136-d96b-4250-a9e6-22512cd6f2b5" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Most Active Stocks: US stocks with the highest trading volume today - Yahoo Finance' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bfd6e5fd-69e9-4ba9-b80b-d8fc83d9b266" CvTextArea="272, 602, 344, 23" CvTextArgument="Search for news, tickers or companies" CvType="Text" DesignTimeRectangle="243, 587, 787, 50" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='ybar-sbq' tag='INPUT' type='text' class='_yb_d7nywr _yb_owcm9n _yb_ikgg1k finsrch-inpt ' placeholder='Search for news, tickers or companies' aaname='Search query' /&gt;" Guid="65bb31b4-8128-4d5c-8907-75ece88d3f12" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ee54dd77993a95b88655fb13500c90d9.png" xmlns="">0Y2dCwofQ3Eiv2XC0QckGsQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

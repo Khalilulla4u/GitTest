@@ -1,0 +1,6 @@
+{
+  "Name": "Open Weather API",
+  "ProjectType": "Process",
+  "Description": "Open Weather API",
+  "MainFile": "Main.xaml"
+}

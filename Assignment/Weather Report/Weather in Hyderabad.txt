@@ -1,0 +1,9 @@
+City Name: Hyderabad, Telangana
+
+Temperature: 2781°C°C°F    °F
+
+Precipitation: 0%
+
+Humidity: 40%
+
+Wind: 11 km/h

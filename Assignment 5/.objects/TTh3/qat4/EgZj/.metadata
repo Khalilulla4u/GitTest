@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Home  Pega Studio Training Web Applicati(1)",
+  "Type": "Screen",
+  "Id": "EgZje-MxmEKpE-vmckTJhw",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/EgZje-MxmEKpE-vmckTJhw",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/qat4UFSUbkauaTT_doFaYg",
+  "Created": "2026-01-22T14:08:08.6607853Z",
+  "Updated": "2026-01-22T14:08:08.6607853Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

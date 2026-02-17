@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Search Icon",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "-Egss7rE7kWOX_CtTvSiDw",
+  "Reference": "5JW1LlohLk-zf_nB8sMxiQ/-Egss7rE7kWOX_CtTvSiDw",
+  "ParentRef": "5JW1LlohLk-zf_nB8sMxiQ/dZzTASbKm0CJyiNU50Zohw",
+  "Created": "2026-01-15T14:28:51.3192009Z",
+  "Updated": "2026-01-15T14:28:51.3192009Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

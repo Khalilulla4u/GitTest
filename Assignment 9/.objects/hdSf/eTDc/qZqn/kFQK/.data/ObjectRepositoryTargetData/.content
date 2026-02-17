@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3GOuqmQ2c0OtZtw_8fWE6g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com/search/all" DesignTimeRectangle="429, 319, 268, 445" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;a&amp;gt;div' parentid='app' tag='DIV' /&gt;" Guid="8efc9985-12c2-4c3c-b3a9-392172844726" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="54ac198a94ac2497df33aa51adc613ef.png" xmlns="">0wD4pizBj2E-8k0YrlZlOEQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

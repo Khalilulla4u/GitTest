@@ -1,0 +1,9 @@
+CityName: Singapore 
+
+Temperature: 2679°C°C°F 
+
+Precipitation: 15% 
+
+Humidity: 88% 
+
+Wind Speed: 8 km/h 5 mph

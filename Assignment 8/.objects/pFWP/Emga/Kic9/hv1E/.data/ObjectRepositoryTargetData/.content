@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-3oTwbD2QUeDzvFALx4h8Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" DesignTimeRectangle="431, 560, 197, 38" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='CurrentConditions--location--yub4l' /&gt;" Guid="cf1868d6-68eb-4a3d-8f01-09ef412511d2" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4b27e7c5125d102331f93b76b17e8569.png" xmlns="">0UU_A8S0PmkCjbm0LphMt1g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

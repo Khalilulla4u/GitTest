@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Rpa Challenge",
+  "Type": "Screen",
+  "Id": "u73mi_F0OEi5hNEIw_7Hpw",
+  "Reference": "O2ZY4TO2HUaKJeE7OJoAZg/u73mi_F0OEi5hNEIw_7Hpw",
+  "ParentRef": "O2ZY4TO2HUaKJeE7OJoAZg/3KAHRnIQOkmv-a-ci5FOew",
+  "Created": "2026-01-12T07:44:38.30887Z",
+  "Updated": "2026-01-12T07:44:38.30887Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

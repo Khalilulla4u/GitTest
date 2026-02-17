@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="O6pmIP0yz0a2vHQB6P1iMA" Reference="UgB3gFa0b0mhAaCWyqTgmQ/IJw1j74EhkCq7CTumpgWAA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.flipkart.com/search?q=Mobile+Phone&amp;otracker=AS_Query_HistoryAutoSuggest_4_0&amp;otracker1=AS_Query_HistoryAutoSuggest_4_0&amp;marketplace=FLIPKART&amp;as-show=off&amp;as=off&amp;as-pos=4&amp;as-type=HISTORY" ContentHash="Ot_-NUiyjUay_sxjg8zs3w" DesignTimeRectangle="17, 204, 1885, 10901" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl parentid='container' tag='DIV' /&gt;" Guid="e3ccd495-f231-474b-a4b8-c7e52d1e3015" Reference="UgB3gFa0b0mhAaCWyqTgmQ/IJw1j74EhkCq7CTumpgWAA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mobile Phone- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ce84bc83e1d3ec7b92d6e8f8cce1300f.png" xmlns="">0pySl8i6iAkiiy8uGzZQp-w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Mobile'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='Price'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+&lt;/Table&gt;</p:InArgument>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

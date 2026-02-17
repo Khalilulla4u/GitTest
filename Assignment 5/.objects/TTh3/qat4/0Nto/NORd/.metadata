@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Chang's long life herba…",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "NORdwDwLE0q_lhLcMknlyQ",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/NORdwDwLE0q_lhLcMknlyQ",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/0NtoOH5p9kaesJ_n_ehs3w",
+  "Created": "2026-01-24T06:31:06.2359555Z",
+  "Updated": "2026-01-24T06:31:06.2359555Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

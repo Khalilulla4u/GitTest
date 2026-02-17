@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XgdmK4e0YkeHaFDni44WLQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/customers" CVScreenId="d8e98a9a-08be-4a3c-8736-bcbdec4332ac" CvElementArea="746, 446, 328, 45" CvType="InputBox" DesignTimeRectangle="748, 448, 326, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='first_name' tag='INPUT' type='text' class='input_long_size' aaname='First Name' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="38283c92-26d7-4b4c-b985-f115791ebf29" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customers | OpenSpan Training' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d8e98a9a-08be-4a3c-8736-bcbdec4332ac" CvTextArea="746, 431, 75, 15" CvTextArgument="First Name" CvType="Text" DesignTimeRectangle="748, 431, 325, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='form1' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='form1' tag='SPAN' type='' class='' aaname='First Name' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='First Name' /&gt;" Guid="2b60d8d2-d4f7-498b-88a7-11dca7aeb73f" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bd232e147de58116ab5373d200b363a6.png" xmlns="">0BpdPjZIqFUa2Uq12xz-_zg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

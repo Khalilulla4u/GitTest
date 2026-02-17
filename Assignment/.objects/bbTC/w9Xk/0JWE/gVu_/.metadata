@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Dashboard Del Chgs Sign…",
+  "Type": "Element",
+  "Id": "gVu_HCOy-kWcFE5yhbxiHQ",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/gVu_HCOy-kWcFE5yhbxiHQ",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/0JWEALl9wkuqff9Xk0GPFA",
+  "Created": "2026-01-21T10:37:20.1976563Z",
+  "Updated": "2026-01-21T10:37:20.1976563Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

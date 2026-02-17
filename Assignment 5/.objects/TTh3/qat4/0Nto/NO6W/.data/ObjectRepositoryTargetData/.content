@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0MH5y9zlo02vXk8SmQaiWg" Reference="carBMYLIrk2eDpU0hcn68g/NO6Wi4DbqkSilKz-HnFY-w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/beverages" CVScreenId="6ae4a06e-8d62-44d2-978e-1d34eb41a972" DesignTimeRectangle="497, 463, 315, 42" DesignTimeScaleFactor="1.2499949932098389" FuzzyAccuracy="0.7" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl id='shopping_seasoning_products' tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='product' aaname='{0}' check:innerText='Chai  (open in a new window)' /&gt;&quot;, varProduct)]" Guid="bb942390-69a5-407b-9251-7d0160179fb3" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Beverages | Pega Studio Training Web Application' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a9ff9bdd3f1b362f2ac1a90ce5208df7.png" xmlns="">0kEtm8-aTvE2p4YFy32PIrw</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="*" Name="varProduct" />
+    </scg:List>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

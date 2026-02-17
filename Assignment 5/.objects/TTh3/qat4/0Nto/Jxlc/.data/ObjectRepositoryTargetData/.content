@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sLbVTURUW02cy13Aa381tg" Reference="carBMYLIrk2eDpU0hcn68g/JxlcWLwDhEaRxh-vOvIelg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/detail/1/35" DesignTimeRectangle="512, 738, 419, 51" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='home_product_detail' tag='TABLE' /&gt;&lt;webctrl isleaf='1' type='' tag='P' class='' /&gt;" Guid="2675b32c-b48c-4dfd-81b4-597679912a6e" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Product Detail | Pega Studio Training Web Application' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="512, 463, 250, 250" ElementType="Icon" FullSelectorArgument="&lt;webctrl id='home_product_detail' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='IMG' /&gt;" Guid="7ea9d954-1eaf-4b73-aa90-e3a7363f8a97" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6485f17a0397bc5f7788c05ae0c43973.png" xmlns="">0QW9OcZmjxUGKtDEgdibrNw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

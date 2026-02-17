@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dasBHXbzyk-3i3Y7eLKHjA" Reference="Ase-LA-cgEahQcu8hef8kg/Y1LvpnyQ8U6504b0OfEV1Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="finance.yahoo.com/quote/INFY" CVScreenId="eeb75cdc-24e1-48dd-aa83-63152505394e" CvElementArea="245, 410, 702, 52" CvType="InputBox" DesignTimeRectangle="246, 411, 700, 51" DesignTimeScaleFactor="1.5" ElementType="InputBox" Guid="4edbbbc6-f26e-4b46-b276-1bbfb836886a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Infosys Limited (INFY) Stock Price, News, Quote &amp;amp; History - Yahoo Finance' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="eeb75cdc-24e1-48dd-aa83-63152505394e" CvTextArea="272, 428, 344, 22" CvTextArgument="Search for news, tickers or companies" CvType="Text" DesignTimeRectangle="243, 413, 787, 50" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='ybar-sbq' tag='INPUT' type='text' class='_yb_d7nywr _yb_owcm9n _yb_ikgg1k finsrch-inpt ' placeholder='Search for news, tickers or companies' aaname='Search query' /&gt;" Guid="c2c154f2-f901-4046-a384-13c08575cc32" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="29111d99acd21756133c9ef4bdc6ba08.png" xmlns="">0PW_MoqeqkEy0CWlC9v1ubQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

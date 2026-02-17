@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="92IQRAJ8Pk2h4JojzVI57g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="finance.yahoo.com/markets/stocks/most-active" CVScreenId="1ef84526-1afb-4917-8730-7245b027de06" CvElementArea="936, 378, 96, 56" CvType="Button" DesignTimeRectangle="975, 396, 20, 20" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='ybar-search' tag='svg' /&gt;" Guid="f3866379-8a1f-408e-954c-9363795e25db" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Most Active Stocks: US stocks with the highest trading volume today - Yahoo Finance' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1ef84526-1afb-4917-8730-7245b027de06" CvElementArea="936, 378, 96, 56" CvType="Button" DesignTimeRectangle="940, 381, 90, 50" ElementType="Button" FullSelectorArgument="&lt;webctrl id='ybar-search' tag='BUTTON' /&gt;" Guid="cb47d0e8-d445-4cee-b171-2a61cdaf7c09" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0215c794efa819a8b2e31d7d35d535d5.png" xmlns="">0HucGAV_sp0qSOCRTNTs1zA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

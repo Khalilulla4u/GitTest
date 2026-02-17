@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VP55_fFA7kWtnT8ZdvywqA" Reference="carBMYLIrk2eDpU0hcn68g/NORdwDwLE0q_lhLcMknlyQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/detail/1/2" CVScreenId="84b8656e-9923-4c5e-87a0-0e9a5aa8d134" CvTextArea="510, 327, 94, 33" CvType="AnyWordGroup" DesignTimeRectangle="512, 326, 591, 34" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='title_and_home_link' tag='TABLE' /&gt;&lt;webctrl type='' tag='H1' class='' /&gt;" Guid="7d8da7c6-4484-4cbc-9c41-32030125b3dd" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Product Detail | Pega Studio Training Web Application' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="84b8656e-9923-4c5e-87a0-0e9a5aa8d134" CvTextArea="510, 420, 57, 15" CvTextArgument="&lt;&lt; Back" CvType="Text" DesignTimeRectangle="512, 421, 55, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='home_product_detail' tag='TABLE' /&gt;&lt;webctrl id='back_link' type='' tag='A' class='' aaname='&amp;lt;&amp;lt; Back' check:innerText='&amp;lt;&amp;lt; Back' /&gt;" Guid="576ccd95-cc81-4fb1-96f8-bb64eb9b0f07" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a800a873322b7effa0616a0f566afe0f.png" xmlns="">063psDcJaVEmtdXTtk46Isg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

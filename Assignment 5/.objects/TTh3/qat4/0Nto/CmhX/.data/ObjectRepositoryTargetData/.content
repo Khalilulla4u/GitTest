@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3gM1X5fY0Uqe4wePZ-9Krw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/beverages" CVScreenId="1be95da9-b56f-450e-bf0d-79621c34a83b" CvTextArea="509, 912, 100, 18" CvTextArgument="Steeleye Stout" CvType="Text" DesignTimeRectangle="497, 900, 315, 42" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl id='shopping_seasoning_products' tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='product' aaname='' check:innerText='Steeleye Stout' /&gt;" Guid="8bf7ee04-9dd3-43f5-b26b-57ce0d372092" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Beverages | Pega Studio Training Web Application' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d200eac12d68dccf8d9305e5bd7414a5.png" xmlns="">0Ka5xQ9ETD0ypL5aeavBv7w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

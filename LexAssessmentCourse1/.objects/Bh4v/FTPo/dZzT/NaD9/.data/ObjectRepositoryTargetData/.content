@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zBX-TJ25qEqPX26SHBDSkw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.flipkart.com/search?q=Mobile+Phone&amp;otracker=AS_Query_HistoryAutoSuggest_3_0&amp;otracker1=AS_Query_HistoryAutoSuggest_3_0&amp;marketplace=FLIPKART&amp;as-show=on&amp;as=off&amp;as-pos=3&amp;as-type=HISTORY&amp;page=1" DesignTimeRectangle="11, 200, 1897, 10952" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl parentid='container' tag='DIV' /&gt;" Guid="b46194c5-c1b8-4b45-916e-ff52b85a89fc" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mobile Phone- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9eabf210ef5be752c518a37b886d30e6.png" xmlns="">0pWQwGkDGoEmMMYzqIuy1zg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='New column 0'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+&lt;/Table&gt;</p:InArgument>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Ketorol-DT Tablet",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "e8iGqICSRk-i9G1vNYQ9GA",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/e8iGqICSRk-i9G1vNYQ9GA",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-02-01T14:42:34.2023533Z",
+  "Updated": "2026-02-01T14:42:34.2023533Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GOdqJbT_zUKEPkyRDpC5Dw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" DesignTimeRectangle="706, 275, 520, 65" DesignTimeScaleFactor="1.2499949932098389" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-role='option' tag='BUTTON' type='button' class='Button--default--osTe5 ListItem--listItem--UuEqg SearchedLocations--ListboxOption--ZSbqb' aaname='Location Pin New DelhiDelhi   Favorite Star     Save Location' check:innerText='New Delhi&amp;#xA;Delhi' /&gt;" Guid="4556fa33-a473-4e66-becc-261b039ae3a5" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="33701a6e-7f28-4081-9fce-a30946a8affe" CvTextArea="759, 287, 97, 18" CvTextArgument="New Delhi" CvType="Text" DesignTimeRectangle="761, 283, 287, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='SearchedLocations--shortName--BBFCA' tag='SPAN' type='' aaname='New Delhi' check:innerText='New Delhi' /&gt;" Guid="2068298f-49e7-4501-bc17-059c37982dfc" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="66fe88158690ce6e3ae8ad07f93fe79c.png" xmlns="">03UZtrD1snkGmi5jo2xegJw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

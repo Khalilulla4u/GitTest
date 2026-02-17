@@ -1,0 +1,14 @@
+﻿{
+  "Name": "₹1,672.00(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "N9KSo9odXE29lORnlbFKtg",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/N9KSo9odXE29lORnlbFKtg",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/BW2uTDK9eEmElFnXfgHj4w",
+  "Created": "2026-01-24T06:53:09.5224933Z",
+  "Updated": "2026-01-24T06:53:09.5224933Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

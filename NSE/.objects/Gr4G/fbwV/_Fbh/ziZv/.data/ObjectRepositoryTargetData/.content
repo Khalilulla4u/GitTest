@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PDtmfsvAXU6_EqhelDkrtg" Reference="pWctpvuqEkeK_SggkQWDug/ziZvpckOkUOTfrYPbvm-VA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="nseindia.com" DesignTimeRectangle="1088, 355, 169, 21" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl class='index_value' parentid='main_menu' tag='DIV' type='' aaname='25,048.65' check:innerText='25,048.65' /&gt;" Guid="f8ec9faf-f7ec-4648-b9b2-0dc83fd268af" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News &amp;amp;amp; Updates, Quotes- Nseindia.com' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="974, 365, 100, 70" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl aria-label='Go to Nifty 50 Index Tracker' tag='IMG' type='' class='img-fluid nifty_logo' aaname='Go to Nifty 50 Index Tracker' /&gt;" Guid="33b39ebc-cd5e-49ba-b173-f715d27e5439" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b32688ed01776a0a6079d3c8b6476699.png" xmlns="">0uLQ6W7nyXEeMiYd4112gPQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

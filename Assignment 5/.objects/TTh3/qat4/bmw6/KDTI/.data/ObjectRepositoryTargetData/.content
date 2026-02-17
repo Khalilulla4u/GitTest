@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2fKf5lts9UW5m8CsxL3Y7Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/login" CVScreenId="fc0e4fbd-fe07-4359-b4b5-0144796ce010" CvElementArea="727, 680, 93, 42" CvTextArea="746, 690, 57, 19" CvTextArgument="Sign In" CvType="Button" DesignTimeRectangle="730, 682, 88, 37" DesignTimeScaleFactor="1.2499949932098389" ElementType="Button" FullSelectorArgument="&lt;webctrl id='login_section' tag='TABLE' /&gt;&lt;webctrl id='login_button' tableRow='3' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='login_section' tag='TABLE' /&gt;&lt;webctrl id='login_button' type='submit' tag='INPUT' class='' aaname='Sign In' check:text='Sign In' /&gt;" Guid="6a5cdfec-015e-45e2-9c74-4d301b9ef84a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sign In | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5f109b620d591eb66ecc401b3fbe7cd1.png" xmlns="">0a3VwX5vHC0G2rw7batqFag</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

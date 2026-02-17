@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tZLDnF4tU0m6zDWkAxk0Hw" Reference="5JW1LlohLk-zf_nB8sMxiQ/Bx3WbF6aPEWxwKn0nxDnvA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="finance.yahoo.com" CVScreenId="b463414a-acdc-47b2-8028-8fc7a4de1a77" CvElementArea="243, 518, 700, 51" CvType="InputBox" DesignTimeRectangle="242, 518, 703, 51" DesignTimeScaleFactor="1.5" ElementType="InputBox" Guid="15c918e4-f9c9-43ab-ad1f-55f6098461c9" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Yahoo Finance - Stock Market Live, Quotes, Business &amp;amp; Finance News' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4d075863c703d94276e6206c430be8d7.png" xmlns="">0irOwb8TakU-7d6kGGvmgXA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QHWgrRGB7E-hpw6V8QXdOw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/customers" CVScreenId="8f629e92-9ba4-4006-9957-19918af8bb21" CvElementArea="747, 658, 327, 36" CvType="InputBox" DesignTimeRectangle="748, 657, 326, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='crm_account' tag='INPUT' type='text' class='input_long_size' aaname='CRM Account' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="bc98b8d4-5746-46b4-916f-d7cb9a9182e9" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customers | OpenSpan Training' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8f629e92-9ba4-4006-9957-19918af8bb21" CvTextArea="746, 641, 94, 15" CvTextArgument="CRM Account" CvType="Text" DesignTimeRectangle="748, 640, 685, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='CRM Account' parentid='form1' tag='SPAN' /&gt;" Guid="edd3aab6-531d-4835-8725-42c6c574389b" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0b25bbef0ef565fe17d73c0461f8dbed.png" xmlns="">0AkTMAjOzzUOc8qQyGv-ZDQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

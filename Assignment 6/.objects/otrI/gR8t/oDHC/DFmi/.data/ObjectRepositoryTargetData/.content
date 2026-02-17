@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-yun9dfkqkqkzWzby1v-Zw" Reference="phkfAf-E20OZYyXqLSlneQ/DFmiVyfPZUS4U1ugHca8gg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/NIFTY_50:INDEXNSE" DesignTimeRectangle="646, 541, 59, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;button&amp;gt;span' idx='6' isleaf='1' tag='SPAN' /&gt;" Guid="ac7c449f-ad1b-4cd8-ae63-ba9b9afcb7fe" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,342.75 (▲0.66%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="20dc8744bdcc1d54442a6588c4fa0a66.png" xmlns="">0SDEgAYYMGUOxukksfrINOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JSC48TWLhkGokyu4Yn4MAw" Reference="FqGCRgIf7ECLWzVLh1H6lQ/P0A5mGcOwkOy1Xe9y9-oIA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com" CVScreenId="7e90e527-6b9b-46ea-9d2e-308c1190240f" CvTextArea="446, 425, 172, 18" CvTextArgument="Ketorol-D Tablet" CvType="Text" DesignTimeRectangle="447, 399, 738, 72" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;a&amp;gt;div' idx='11' parentid='app' tag='DIV' /&gt;" Guid="8c5b9e04-97db-4615-b2b5-af70bd07efb7" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7e90e527-6b9b-46ea-9d2e-308c1190240f" CvTextArea="458, 287, 163, 24" CvTextArgument="Ketorol-DT Tablet" CvType="Text" DesignTimeRectangle="449, 272, 689, 53" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' /&gt;" Guid="d2d57b79-0492-44fe-8ed2-2fdd71dc1399" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="deb76f9fe3a3b243efe8678bada1b1ee.png" xmlns="">0PGeM905TY0aP3MbIQPBTmw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

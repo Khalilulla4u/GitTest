@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yhYe5RBbDUiTKQG8goZpYw" Reference="Ase-LA-cgEahQcu8hef8kg/Rk-RJWWc1kebSm9otE1MvQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="finance.yahoo.com" CVScreenId="2d2d34d0-9f88-4b4b-bf94-06674f8fb14f" CvElementArea="242, 579, 702, 51" CvType="InputBox" DesignTimeRectangle="242, 579, 702, 51" DesignTimeScaleFactor="1.5" ElementType="InputBox" Guid="8ad96c9e-3b0e-4786-9994-d0eca03568d2" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Yahoo Finance - Stock Market Live, Quotes, Business &amp;amp; Finance News' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="3f40cc30-49db-4258-b9e5-e8b65fdefa2a" CvTextArea="272, 596, 344, 22" CvTextArgument="Search for news, tickers or companies" CvType="Text" DesignTimeRectangle="243, 581, 787, 50" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='ybar-sbq' tag='INPUT' type='text' class='_yb_d7nywr _yb_owcm9n _yb_ikgg1k finsrch-inpt ' placeholder='Search for news, tickers or companies' aaname='Search query' /&gt;" Guid="e0ae784a-4d3f-4eca-8e48-9500335855a7" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fe7270fa51708443082b42bc405c3cac.png" xmlns="">0llDyW8Q1CEOdlWNP-nJqYQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

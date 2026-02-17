@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Click 'Dolo 650 tablet'",
+  "Type": "Element",
+  "Id": "r1OjKcZIBE-A_Hct46xwzA",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/r1OjKcZIBE-A_Hct46xwzA",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-30T10:21:50.6858703Z",
+  "Updated": "2026-01-30T10:21:50.6858703Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="m0E5Xw8_sEudwe-7DBZ2OQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com" DesignTimeRectangle="449, 272, 689, 53" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' type='text' class='Search__searchInput__kTMfA' placeholder='Search for Medicines and Health Products' aaname='Search for Medicines and Health Products' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="cf1eec07-f4a8-456c-876b-0850b109f772" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1149, 286, 24, 25" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='app' src='https://assets.1mg.com/pwa-app/production/dweb/2.0.3/static/images/svgs/icons/search_18.svg' tag='IMG' /&gt;" Guid="ec49e39d-94ee-4623-8f90-11d1b3071bef" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="834ae909a8a13b9aad079de350ca181c.png" xmlns="">0Mfs2f4jKC0eg4BDMWmP97w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

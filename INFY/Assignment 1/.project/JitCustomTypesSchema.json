@@ -1,0 +1,67 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|uLElSp9saKlZWUnAy9ezsH82WkPAqsEMFlBGqdnQQ",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Symbol",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Price",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Change",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Change %",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "1D Chart",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Currency",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Market Time",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Volume",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Market Cap",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Day Range",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "52 Wk Range",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|kVOBZo0oBVR2MQQIc5jxaqh20Z0az0F6PoZEECcH54",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    }
+  ]
+}

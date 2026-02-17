@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3oaI_Ifh5UaeY4YNO9928w" Reference="carBMYLIrk2eDpU0hcn68g/FI9f9sLczkKCHRRVp_DmGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/beverages" DesignTimeRectangle="497, 610, 315, 42" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="[string.Format(&quot;&lt;webctrl id='shopping_seasoning_products' tag='TABLE' /&gt;&lt;webctrl aaname='{0}' colName='Product ▾' /&gt;&quot;, varProduct)]" Guid="d0a520ca-b40b-468a-aea9-38dbf9d50038" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Beverages | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4cecb7a272d41bce48cee5b4613f6039.png" xmlns="">0RJheMEfxSECh5javZ9iSvA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="varProduct" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

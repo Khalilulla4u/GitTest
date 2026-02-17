@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0HbHMHvsU0C9bL4sL8DhKw" Reference="UgB3gFa0b0mhAaCWyqTgmQ/nIp5nLvKBUqWxVmOBdZKVA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.flipkart.com/search?q=Laptops&amp;otracker=AS_Query_HistoryAutoSuggest_4_0&amp;otracker1=AS_Query_HistoryAutoSuggest_4_0&amp;marketplace=FLIPKART&amp;as-show=off&amp;as=off&amp;as-pos=4&amp;as-type=HISTORY&amp;p%5B%5D=facets.rating%255B%255D%3D4%25E2%2598%2585%2B%2526%2Babove&amp;p%5B%5D=facets.system_memory%255B%255D%3D16%2BGB&amp;p%5B%5D=facets.operating_system%255B%255D%3DWindows%2B11" ContentHash="3fZaSGbQ1kmuFhljRQXBMw" DesignTimeRectangle="11, 132, 1897, 9666" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl parentid='container' tag='DIV' /&gt;" Guid="028726c9-f34c-49fb-a3be-c048c99dc15d" Reference="UgB3gFa0b0mhAaCWyqTgmQ/nIp5nLvKBUqWxVmOBdZKVA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Laptops- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2ae71e3e4131a3739218397fdb9466df.png" xmlns="">0G4bQjKKJOU243HBz3XGyJg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ExtractData</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Laptop Name'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='Price'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+&lt;/Table&gt;</p:InArgument>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xH3uo-eb0EyYVQihFaywtw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/NIFTY_50:INDEXNSE" CVScreenId="1b93fb9b-6075-4763-961c-67f35560590e" DesignTimeRectangle="320, 382, 197, 43" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' type='' /&gt;" Guid="89fb2654-26ea-46d8-a1e1-488e39d12612" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,048.65 (▼0.95%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1b93fb9b-6075-4763-961c-67f35560590e" DesignTimeRectangle="320, 360, 197, 22" FullSelectorArgument="&lt;webctrl aria-role='heading' class='PdOqHc' tag='DIV' /&gt;" Guid="bd1b529f-7dca-4e1a-bd63-4a5d74f21ad9" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7021da95f5d319de62ed287f1caddeb4.png" xmlns="">09w5mM__MFUqUS6w0Mri3hQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

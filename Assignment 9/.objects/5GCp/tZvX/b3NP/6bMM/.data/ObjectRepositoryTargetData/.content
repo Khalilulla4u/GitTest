@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kGDAwbq60Emvjbu0O0q1Dw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" CVScreenId="e7aee4a6-e202-469e-8617-f91fae0a4aea" DesignTimeRectangle="424, 645, 883, 45" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='how_to_use' tag='H2' /&gt;" Guid="3ab2e173-6f8c-4d8b-89dd-7e1905f3bfe0" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="424, 801, 883, 45" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='how_drug_works' tag='H2' type='' class='DrugOverview__title___1OwgG' aaname='How Dolo 650 Tablet works' check:innerText='HOW DOLO 650 TABLET WORKS' /&gt;" Guid="4c4a706f-4a2c-4214-8d56-ca16878dfb81" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8e5a6d9f3b3eb383ed6ddf1812883b18.png" xmlns="">0ZmTFvt570kOJLuWYr1J2LQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScrollSearchedElement</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Most Active Stocks US stocks with the hi",
+  "Type": "Screen",
+  "Id": "Zhaxvl9hIUe1wJKAqkkjsQ",
+  "Reference": "5JW1LlohLk-zf_nB8sMxiQ/Zhaxvl9hIUe1wJKAqkkjsQ",
+  "ParentRef": "5JW1LlohLk-zf_nB8sMxiQ/TdfxODwLPk-Bh_G0voUuCw",
+  "Created": "2026-01-15T12:05:47.5122406Z",
+  "Updated": "2026-01-15T12:05:47.5122406Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

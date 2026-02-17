@@ -1,0 +1,6 @@
+{
+  "Name": "Vending Machine",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

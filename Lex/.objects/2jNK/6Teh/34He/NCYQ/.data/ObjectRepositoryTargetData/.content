@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="whnvjjyXCEGujWue3ErDWg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="finance.yahoo.com/quote/INFY" CVScreenId="0d526622-745a-421f-bb3e-42abda8ebfea" CvTextArea="240, 608, 310, 32" CvType="AnyWordGroup" DesignTimeRectangle="241, 604, 310, 37" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='main-content-wrapper' tag='H1' type='' class='yf-18s5v3y' /&gt;" Guid="c30e9afc-c190-4951-baa2-8b71a68de9cc" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Infosys Limited (INFY) Stock Price, News, Quote &amp;amp; History - Yahoo Finance' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9f59f3740e3c0ab3c804ad53d2edf221.png" xmlns="">0cEGEDmQwnUyPMn4dUUX9aw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

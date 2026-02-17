@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Type the selected Excel file into the AI Mode input box using selectedExcelFile variable",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "jY1EvLh4U0ObQultR4uxPA",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/jY1EvLh4U0ObQultR4uxPA",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/ghKjJIMi00SFj2FqCUlMVQ",
+  "Created": "2026-01-19T06:37:56.4975382Z",
+  "Updated": "2026-01-19T06:37:56.4975382Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="njb8IGGFdUCOvtwWc72TbQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="finance.yahoo.com/quote/INFY" CVScreenId="fa1a50fa-05ba-4370-9291-356f1c00d965" CvTextArea="239, 671, 99, 33" CvType="AnyWordGroup" DesignTimeRectangle="241, 661, 97, 50" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='main-content-wrapper' tag='SPAN' type='' class='yf-ipw1h0 base' /&gt;" Guid="8ae8de65-605a-4dd6-8285-d6978e919a1c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Infosys Limited (INFY) Stock Price, News, Quote &amp;amp; History - Yahoo Finance' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fa1a50fa-05ba-4370-9291-356f1c00d965" CvTextArea="44, 681, 118, 16" CvTextArgument="Conversations" CvType="Text" DesignTimeRectangle="46, 678, 116, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Conversations' parentid='nimbus-app' tag='SPAN' type='' class='ellipsis yf-1boupp5' check:innerText='Conversations' /&gt;" Guid="49001ac4-2a2a-41bb-879d-ee3a950baf2a" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="07d389ca48443376cfac9dc74a225b9e.png" xmlns="">0ZGmsbnZQz0Kk4z8ZOa9BgQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

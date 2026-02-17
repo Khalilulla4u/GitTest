@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SQOW0oSWqUSMjQeXoj_KZw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/login" CVScreenId="d2043e98-954b-411c-8911-2bb8ff98f969" CvElementArea="727, 612, 472, 45" CvType="InputBox" DesignTimeRectangle="730, 613, 466, 42" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBoxPassword" FuzzySelectorArgument="&lt;webctrl id='login_section' tag='TABLE' /&gt;&lt;webctrl id='user_pass' type='password' tag='INPUT' class='input_text' placeholder='Password' aaname='' /&gt;" Guid="a9b7b5d8-d496-44a0-951d-c3f7f1f28a04" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sign In | Pega Studio Training Web Application' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e55c6fc4ec59aa17a977e36ac84ee872.png" xmlns="">0rIOcslV8jk6BclOsmZJgIw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

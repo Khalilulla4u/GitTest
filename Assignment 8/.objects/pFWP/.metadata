@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Weather forecast and conditions for Rajpath Area, Central Secretariat, Delhi - The",
+  "Type": "App",
+  "Id": "pFWPEKlniUW4bHkAerHGKw",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/pFWPEKlniUW4bHkAerHGKw",
+  "Created": "2026-01-23T05:26:03.8010623Z",
+  "Updated": "2026-01-23T05:26:03.8010623Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

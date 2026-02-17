@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bqeC8EQXfU6P2p9ooHELmQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" CVScreenId="53499f95-638c-4b5e-bdf0-862426a4cb3b" CvElementArea="320, 584, 27, 26" CvTextArea="39, 587, 167, 16" CvTextArgument="CUSTOMER RATINGS" CvType="ArrowButton" DesignTimeRectangle="21, 566, 337, 63" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl type='' class='iCspr8 AF1m2F' parentid='container' tag='DIV' aaname='' check:innerText='CUSTOMER RATINGS' /&gt;" Guid="43b92413-f9b8-4759-be8f-3352a08945bb" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mobile Phones- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b0688517f51a98d645845c9d6b24c91f.png" xmlns="">0AOPFuBeJd06_NlLYz9l0Kw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

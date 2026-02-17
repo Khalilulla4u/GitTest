@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-LTUSFjxX0yWh3u1V_HMQw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpachallenge.com" CVScreenId="18d90dd4-6cac-4c36-aa88-07456fc46622" CvElementArea="917, 595, 318, 52" CvType="InputBox" DesignTimeRectangle="922, 590, 308, 57" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl name='Zt7BR' tag='INPUT' type='' class='ng-untouched ng-pristine ng-invalid' aaname='' /&gt;" Guid="f0f99abf-51ce-43d0-ad7c-abf12b32b3ee" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Rpa Challenge' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="18d90dd4-6cac-4c36-aa88-07456fc46622" CvTextArea="920, 569, 80, 15" CvTextArgument="Last Name" CvType="Text" DesignTimeRectangle="922, 566, 79, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Last Name' tag='LABEL' type='' class='' check:innerText='Last Name' /&gt;" Guid="e138154e-75ff-4232-8942-e5c2a436d195" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="18d90dd4-6cac-4c36-aa88-07456fc46622" CvElementArea="617, 707, 370, 52" CvType="InputBox" DesignTimeRectangle="624, 700, 357, 58" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='hdMAI' tag='INPUT' type='' class='ng-untouched ng-pristine ng-invalid' aaname='' /&gt;" Guid="61a80101-11c6-4eba-b375-8a4fa16654d5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e1e031cb02e46a017e29fd15ff4681a7.png" xmlns="">0jpc6zdTUIk-Ph77E6rP9mA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

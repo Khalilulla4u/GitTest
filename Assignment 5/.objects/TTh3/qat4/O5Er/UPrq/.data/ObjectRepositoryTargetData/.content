@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FXGJ8qKYOEWtwufkh_p7sA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/home" DesignTimeRectangle="946, 256, 76, 37" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='product_menu' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='product_menu' tag='A' type='' class='' aaname='Beverages' check:innerText='Beverages' /&gt;" Guid="c5b45650-c4b0-4adf-a5ca-9c646b7ae130" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Home | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="caaa8c2d3f7891eb93deae0b71cdcae9.png" xmlns="">098ddlQTaxkuzKAkXVMiTIw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

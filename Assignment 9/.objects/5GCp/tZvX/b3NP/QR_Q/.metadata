@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Pain reliefTreatment of…",
+  "Type": "Element",
+  "Id": "QR_QIqfEBkCagx9DJQMiPA",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/QR_QIqfEBkCagx9DJQMiPA",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-27T15:33:33.9794692Z",
+  "Updated": "2026-01-27T15:33:33.9794692Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

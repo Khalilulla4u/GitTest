@@ -1,0 +1,14 @@
+﻿{
+  "Name": "HomeNIFTY_50 • Index",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ob7S4GId5EW6n_00Qh9AZw",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/ob7S4GId5EW6n_00Qh9AZw",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/BW2uTDK9eEmElFnXfgHj4w",
+  "Created": "2026-01-23T15:31:57.3521349Z",
+  "Updated": "2026-01-23T15:31:57.3521349Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

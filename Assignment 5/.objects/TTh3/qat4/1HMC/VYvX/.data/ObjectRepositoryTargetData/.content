@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="l80OZYr6yU2slrHiIpb77g" Reference="carBMYLIrk2eDpU0hcn68g/VYvXKYRUPUCVJF4kFW-6rQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/beverages" DesignTimeRectangle="510, 750, 132, 17" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="[string.Format(&quot;&lt;webctrl id='shopping_seasoning_products' tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='product_detail_text' aaname='{0}' /&gt;&quot;, Test)]" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl id='shopping_seasoning_products' tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='product_detail_text' aaname='{0}' check:innerText='{0}' /&gt;&quot;, Test)]" Guid="0413fcec-4e46-4619-9f01-b94d2f39d60a" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Beverages | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="500, 432, 683, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='title_and_home_link' tag='TABLE' /&gt;&lt;webctrl type='' tag='H1' class='' aaname='Beverages' check:innerText='Beverages' /&gt;" Guid="13206de8-ac8c-4b8e-b0ff-9bd2cdd5a9b7" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="81a678448bd3aeb9a31e89fb52766756.png" xmlns="">0gzintayyk069XU2kSUQJag</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="Test" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

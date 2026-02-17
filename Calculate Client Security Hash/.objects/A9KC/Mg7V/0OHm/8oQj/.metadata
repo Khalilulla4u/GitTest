@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Your Hash 961a65e1b70b…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "8oQjhWPbYEOmj7YFj85fiw",
+  "Reference": "KnSwSwa1NkOX6PhGZIHGeA/8oQjhWPbYEOmj7YFj85fiw",
+  "ParentRef": "KnSwSwa1NkOX6PhGZIHGeA/0OHmoP4h9k-O--Ad36Ib3g",
+  "Created": "2026-02-10T17:10:45.9843494Z",
+  "Updated": "2026-02-10T17:10:45.9843494Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

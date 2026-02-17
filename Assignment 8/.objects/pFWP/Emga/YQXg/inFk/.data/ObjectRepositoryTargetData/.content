@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="e8jDkFvJeEuqaXyY5QigtQ" Reference="obaPjFl3_kiZzZutx3NJ5Q/inFkBLOwKUG1KZR7mbiNqw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/INXX0096:1:IN" DesignTimeRectangle="768, 595, 93, 30" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl aaname=' ' idx='2' parentid='todayDetails' tag='SPAN' /&gt;" Guid="5aebb561-623c-4be1-865b-972c57a9fcba" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for Rajpath Area, Central Secretariat, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="486, 595, 282, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Pressure' class='WeatherDetailsListItem--label--U+Wrx' parentid='todayDetails' tag='DIV' type='' check:innerText='Pressure' /&gt;" Guid="d683387e-1643-41f1-be10-54e2f47d9e86" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a5d895a5fc7244403fd294825ff2e584.png" xmlns="">0yGxziDlDjk-BFUdzXjAlyw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

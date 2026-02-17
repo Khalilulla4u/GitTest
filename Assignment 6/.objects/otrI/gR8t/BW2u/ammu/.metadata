@@ -1,0 +1,14 @@
+﻿{
+  "Name": "HomeINFY • NSE",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ammuFxur9EuTjmNp2krU1w",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/ammuFxur9EuTjmNp2krU1w",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/BW2uTDK9eEmElFnXfgHj4w",
+  "Created": "2026-01-23T16:08:18.254616Z",
+  "Updated": "2026-01-23T16:08:18.254616Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

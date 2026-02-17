@@ -1,0 +1,9 @@
+City Name: London, UK
+
+Temperature: 949°C°C°F    °F
+
+Precipitation: 65%
+
+Humidity: 87%
+
+Wind: 24 km/h

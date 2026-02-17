@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Marketer",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "C--za0stB0eHnUqXokWUeg",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/C--za0stB0eHnUqXokWUeg",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/qZqnlAghZUurCUnOacj_9g",
+  "Created": "2026-01-31T11:22:31.2790367Z",
+  "Updated": "2026-01-31T11:22:31.2790367Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

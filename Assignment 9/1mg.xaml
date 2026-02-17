@@ -1,0 +1,1546 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="_1mg" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="_1mg_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/word" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:upr="clr-namespace:UiPath.Platform.ResourceHandling;assembly=UiPath.Platform" xmlns:uuam="clr-namespace:UiPath.UIAutomationNext.Activities.Models;assembly=UiPath.UIAutomationNext.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Word</x:String>
+      <x:String>UiPath.Word.Activities</x:String>
+      <x:String>UiPath.Sdk.Activities</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection.Contracts</x:String>
+      <x:String>Microsoft.VisualBasic.CompilerServices</x:String>
+      <x:String>Microsoft</x:String>
+      <x:String>Microsoft.Win32.SafeHandles</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>System.Configuration.Assemblies</x:String>
+      <x:String>System.CodeDom.Compiler</x:String>
+      <x:String>System.Buffers</x:String>
+      <x:String>System.Buffers.Text</x:String>
+      <x:String>System.Buffers.Binary</x:String>
+      <x:String>System.Threading</x:String>
+      <x:String>System.Threading.Tasks</x:String>
+      <x:String>System.Threading.Tasks.Sources</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Text.Unicode</x:String>
+      <x:String>System.Security.Principal</x:String>
+      <x:String>System.Security.Permissions</x:String>
+      <x:String>System.Security.Cryptography</x:String>
+      <x:String>System.Runtime</x:String>
+      <x:String>System.Runtime.Remoting</x:String>
+      <x:String>System.Runtime.ExceptionServices</x:String>
+      <x:String>System.Runtime.ConstrainedExecution</x:String>
+      <x:String>System.Runtime.Versioning</x:String>
+      <x:String>System.Runtime.Loader</x:String>
+      <x:String>System.Runtime.Intrinsics</x:String>
+      <x:String>System.Runtime.Intrinsics.Wasm</x:String>
+      <x:String>System.Runtime.Intrinsics.Arm</x:String>
+      <x:String>System.Runtime.Intrinsics.X86</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Runtime.InteropServices.ObjectiveC</x:String>
+      <x:String>System.Runtime.InteropServices.Marshalling</x:String>
+      <x:String>System.Runtime.InteropServices.ComTypes</x:String>
+      <x:String>System.Runtime.CompilerServices</x:String>
+      <x:String>System.Resources</x:String>
+      <x:String>System.Reflection.Metadata</x:String>
+      <x:String>System.Reflection.Emit</x:String>
+      <x:String>System.IO.Enumeration</x:String>
+      <x:String>System.Diagnostics.SymbolStore</x:String>
+      <x:String>System.Diagnostics.Contracts</x:String>
+      <x:String>System.Diagnostics.CodeAnalysis</x:String>
+      <x:String>System.Diagnostics.Tracing</x:String>
+      <x:String>System.Collections.Concurrent</x:String>
+      <x:String>Internal</x:String>
+      <x:String>System.CodeDom</x:String>
+      <x:String>Microsoft.CSharp</x:String>
+      <x:String>System.Linq.Expressions.Interpreter</x:String>
+      <x:String>System.Dynamic</x:String>
+      <x:String>UiPath.Workflow.Runtime</x:String>
+      <x:String>System.Activities.Tracking</x:String>
+      <x:String>System.Activities.Statements.Tracking</x:String>
+      <x:String>System.Activities.Runtime</x:String>
+      <x:String>System.Activities.Runtime.DurableInstancing</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.Activities.ParallelTracking</x:String>
+      <x:String>System.Activities.Hosting</x:String>
+      <x:String>System.Activities.Persistence</x:String>
+      <x:String>System.Activities.DurableInstancing</x:String>
+      <x:String>System.ComponentModel.Design.Serialization</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>Microsoft.VisualBasic.FileIO</x:String>
+      <x:String>UiPath.UIAutomationNext</x:String>
+      <x:String>UiPath.Platform.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers.Scope</x:String>
+      <x:String>UiPath.Platform</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.Word</AssemblyReference>
+      <AssemblyReference>UiPath.Word.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Word.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualStudio.Validation</AssemblyReference>
+      <AssemblyReference>System.IO.Pipes</AssemblyReference>
+      <AssemblyReference>System.Security.Cryptography</AssemblyReference>
+      <AssemblyReference>System.Security.Principal.Windows</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.Process</AssemblyReference>
+      <AssemblyReference>System.IO.MemoryMappedFiles</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Registry</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>System.Threading.AccessControl</AssemblyReference>
+      <AssemblyReference>System.Threading</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>System.Threading.Tasks.Parallel</AssemblyReference>
+      <AssemblyReference>System.Text.Encoding.CodePages</AssemblyReference>
+      <AssemblyReference>System.Text.Encodings.Web</AssemblyReference>
+      <AssemblyReference>System.Security.Claims</AssemblyReference>
+      <AssemblyReference>System.Security.Cryptography.Pkcs</AssemblyReference>
+      <AssemblyReference>System.Security.Cryptography.ProtectedData</AssemblyReference>
+      <AssemblyReference>System.Windows.Forms.Design</AssemblyReference>
+      <AssemblyReference>System.Runtime.CompilerServices.VisualC</AssemblyReference>
+      <AssemblyReference>System.Windows.Forms</AssemblyReference>
+      <AssemblyReference>System.Resources.Writer</AssemblyReference>
+      <AssemblyReference>Microsoft.PowerShell.Commands.Diagnostics</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.FileVersionInfo</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.DiagnosticSource</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.TraceSource</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.EventLog</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.PerformanceCounter</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.TextWriterTraceListener</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.StackTrace</AssemblyReference>
+      <AssemblyReference>System.Collections.Concurrent</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>System.Private.Xml.Linq</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="_1mg" sap:VirtualizedContainerService.HintSize="1192,6541.333333333333" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:String x:Key="SourceIdRef">NGetText_8</x:String>
+            <x:String x:Key="SourcePropertyName">WordsInfo</x:String>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Variable>
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="756,6250.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_27">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="722,6158.666666666667" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+        <ueab:ExcelProcessScopeX.Body>
+          <ActivityAction x:TypeArguments="ui:IExcelProcess">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="688,6048.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="654,5988.666666666667" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="Input\Medicinelistfordocumentation1750964393607.xlsx">
+                <ueab:ExcelApplicationCard.Body>
+                  <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="620,5685.333333333333" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ueab:ExcelForEachRowX DisplayName="For Each Excel Row" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="586,5625.333333333333" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_1" Range="[Excel.Sheet(&quot;Medicine&quot;)]" SaveAfterEachRow="False">
+                        <ueab:ExcelForEachRowX.Body>
+                          <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                            <ActivityAction.Argument1>
+                              <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow" />
+                            </ActivityAction.Argument1>
+                            <ActivityAction.Argument2>
+                              <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                            </ActivityAction.Argument2>
+                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="552,5404.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Online Pharmacy India  Buy Medicines fro" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="518,5344.666666666667" sap2010:WorkflowViewState.IdRef="NApplicationCard_7" InteractionMode="DebuggerApi" ScopeGuid="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Version="V2" WindowResize="Maximize">
+                                <uix:NApplicationCard.Body>
+                                  <ActivityAction x:TypeArguments="x:Object">
+                                    <ActivityAction.Argument>
+                                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                    </ActivityAction.Argument>
+                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="484,5138" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                                      <Sequence.Variables>
+                                        <Variable x:TypeArguments="x:String" Name="MedicineList" />
+                                        <Variable x:TypeArguments="x:String" Name="Medicine" />
+                                        <Variable x:TypeArguments="x:String" Name="MedicineName" />
+                                        <Variable x:TypeArguments="ui:Image" Name="MedicineImage" />
+                                        <Variable x:TypeArguments="x:String" Name="ProductDesc" />
+                                        <Variable x:TypeArguments="x:String" Name="Uses" />
+                                        <Variable x:TypeArguments="x:String" Name="Benefit1" />
+                                        <Variable x:TypeArguments="x:String" Name="Benefit2" />
+                                        <Variable x:TypeArguments="x:String" Name="SideEffects" />
+                                        <Variable x:TypeArguments="x:String" Name="HowtoUse" />
+                                        <Variable x:TypeArguments="x:String" Name="QuickTips" />
+                                        <Variable x:TypeArguments="x:Object" Name="WordDocument" />
+                                        <Variable x:TypeArguments="upr:ILocalResource" Name="MedImage" />
+                                        <Variable x:TypeArguments="upr:ILocalResource" Name="MedImages" />
+                                      </Sequence.Variables>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <Assign sap:VirtualizedContainerService.HintSize="450,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_4">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:String">[MedicineList]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:String">[CurrentRow("Medicine Name")]</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT search-medicine'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,244" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Text="[MedicineList]" Version="V4">
+                                        <uix:NTypeInto.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com" CVScreenId="4df0ad8d-6dd7-401b-879a-b42942f2a45f" ContentHash="0p9wQON-CU6sDfj_IHycvQ" DesignTimeRectangle="449, 270, 689, 53" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' /&gt;" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' type='text' class='Search__searchInput__kTMfA' placeholder='Search for Medicines and Health Products' aaname='Search for Medicines and Health Products' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3b24cb2b-80aa-4ca6-bdc0-81279f3673fa" InformativeScreenshot="31199eef224f0ac4d1789e7fc8ac2068.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/6ylW_Dz4NkS82-uTkS7q4A" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target DesignTimeRectangle="1149, 284, 24, 25" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl parentid='app' src='https://assets.1mg.com/pwa-app/production/dweb/2.0.3/static/images/svgs/icons/search_18.svg' tag='IMG' type='' class='' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:src='fuzzy' fuzzylevel:src='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3a2cf777-bd4c-4a13-a693-6cef032c866f" SearchSteps="FuzzySelector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NTypeInto.Target>
+                                        <uix:NTypeInto.VerifyOptions>
+                                          <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                            <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                              <InArgument x:TypeArguments="x:Boolean" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          </uix:VerifyExecutionTypeIntoOptions>
+                                        </uix:NTypeInto.VerifyOptions>
+                                      </uix:NTypeInto>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Dolo 650 tablet'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,191.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_9" KeyModifiers="None" MouseButton="[UiPath.UIAutomationNext.Enums.NMouseButton.Left]" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Version="V4">
+                                        <uix:NClick.InteractionMode>
+                                          <InArgument x:TypeArguments="uix:NChildInteractionMode">
+                                            <Literal x:TypeArguments="uix:NChildInteractionMode" sap2010:WorkflowViewState.IdRef="Literal`1_4" Value="Simulate" />
+                                          </InArgument>
+                                        </uix:NClick.InteractionMode>
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com" CVScreenId="7e90e527-6b9b-46ea-9d2e-308c1190240f" ContentHash="JSC48TWLhkGokyu4Yn4MAw" CvTextArea="446, 425, 172, 18" CvTextArgument="Ketorol-D Tablet" CvType="Text" DesignTimeRectangle="447, 399, 738, 72" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;a&amp;gt;div' idx='11' parentid='app' tag='DIV' /&gt;" Guid="8c5b9e04-97db-4615-b2b5-af70bd07efb7" InformativeScreenshot="deb76f9fe3a3b243efe8678bada1b1ee.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/P0A5mGcOwkOy1Xe9y9-oIA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target CVScreenId="7e90e527-6b9b-46ea-9d2e-308c1190240f" CvTextArea="458, 287, 163, 24" CvTextArgument="Ketorol-DT Tablet" CvType="Text" DesignTimeRectangle="449, 272, 689, 53" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' /&gt;" Guid="d2d57b79-0492-44fe-8ed2-2fdd71dc1399" SearchSteps="Selector, CV" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NClick.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NClick>
+                                      <uix:NGetText DisplayName="Medicine Name" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,139.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_17" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[MedicineName]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="DveTxw2i7E24y8ZDR8clqA" DesignTimeRectangle="426, 422, 439, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='DrugHeader__title-content___2ZaPo' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="1f6dfbd1-ee92-40f4-a312-5674128e98ae" InformativeScreenshot="cf29ec15007dab800b2f60c5b6b81000.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/3NlM8hJR5ECVO17M-0fOIw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target DesignTimeRectangle="426, 542, 439, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Marketer' parentid='drug_header' tag='DIV' type='' class='DrugHeader__meta-title___22zXC' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='MARKETER' /&gt;" Guid="4c04b251-951a-486a-9150-822571e839a8" SearchSteps="FuzzySelector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <uix:NTakeScreenshot DisplayName="Take Screenshot 'Ketorol-DT Tablet'" FileName="[&quot;Medicine Images\&quot; &amp; CurrentRow(&quot;Medicine Name&quot;).StringValue]" FileNameMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,400.6666666666667" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_4" OutFile="[MedImages]" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Version="V5">
+                                        <uix:NTakeScreenshot.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="_1ooanUPZkCJcZWpQNkupA" DesignTimeRectangle="882, 421, 416, 242" ElementType="Icon" ElementVisibilityArgument="Interactive" FuzzyAccuracy="0.7" FuzzySelectorArgument="&lt;webctrl aaname='Dolo 650 Tablet' parentid='drug_header' tag='IMG' type='' class='style__image___Ny-Sa style__loaded___22epL' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="dff520c2-6bb0-490a-90c9-0385d9321d73" InformativeScreenshot="8f17605c970cb75d15655e2335fb3e5d.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/e8iGqICSRk-i9G1vNYQ9GA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="FuzzySelector" Version="V6">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target DesignTimeRectangle="426, 355, 439, 60" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='DrugHeader__title-content___2ZaPo' aaname='Dolo 650 Tablet' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="9ab96b8b-1371-4676-a13f-5d20e34a2718" SearchSteps="FuzzySelector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                            <uix:TargetAnchorable.WaitForReadyArgument>
+                                              <InArgument x:TypeArguments="uix:NWaitForReady">
+                                                <Literal x:TypeArguments="uix:NWaitForReady" sap2010:WorkflowViewState.IdRef="Literal`1_3" Value="Interactive" />
+                                              </InArgument>
+                                            </uix:TargetAnchorable.WaitForReadyArgument>
+                                          </uix:TargetAnchorable>
+                                        </uix:NTakeScreenshot.Target>
+                                      </uix:NTakeScreenshot>
+                                      <uix:NGetText DisplayName="Medicine Description" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_18" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[ProductDesc]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="PC8THT1lpEemppRF40MoTQ" DesignTimeRectangle="424, 256, 883, 480" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='overview' tag='DIV' /&gt;" Guid="0a29d84d-d9cd-4e92-aae4-1a2e44a27a94" ImageBase64="" InformativeScreenshot="4679f9063c1d36c5b520e253f497aa9f.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/fsKMdcVtEkyc5ty2SqjvYw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4">
+                                            <uix:TargetAnchorable.ElementVisibilityArgument>
+                                              <InArgument x:TypeArguments="uix:NElementVisibility">
+                                                <Literal x:TypeArguments="uix:NElementVisibility" sap2010:WorkflowViewState.IdRef="Literal`1_2" Value="Interactive" />
+                                              </InArgument>
+                                            </uix:TargetAnchorable.ElementVisibilityArgument>
+                                          </uix:TargetAnchorable>
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <uix:NGetText DisplayName="Medicine Uses" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_19" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[Uses]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="wIPoZfkk9EG5fkquYbmXnw" DesignTimeRectangle="424, 392, 883, 90" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' /&gt;" Guid="f6e92623-755a-4338-9c45-cb6f06fb8fdf" ImageBase64="" InformativeScreenshot="8c81e11e23297bd9a3c7a87140105fe5.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/QR_QIqfEBkCagx9DJQMiPA" SearchSteps="Selector" Version="V4">
+                                            <uix:TargetAnchorable.ElementVisibilityArgument>
+                                              <InArgument x:TypeArguments="uix:NElementVisibility">
+                                                <Literal x:TypeArguments="uix:NElementVisibility" sap2010:WorkflowViewState.IdRef="Literal`1_1" Value="Interactive" />
+                                              </InArgument>
+                                            </uix:TargetAnchorable.ElementVisibilityArgument>
+                                            <uix:TargetAnchorable.ScopeSelectorArgument>
+                                              <InArgument x:TypeArguments="x:String">
+                                                <Literal x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="Literal`1_1">&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;</Literal>
+                                              </InArgument>
+                                            </uix:TargetAnchorable.ScopeSelectorArgument>
+                                          </uix:TargetAnchorable>
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <uix:NGetText DisplayName="Benefit1" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_20" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[Benefit1]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="IqtlONcAx0KuRzE3e7598w" DesignTimeRectangle="424, 357, 883, 110" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' /&gt;" Guid="52d0d188-fd3f-4bc7-9c61-0520045c363f" ImageBase64="" InformativeScreenshot="3a7319256d52601d5134bca320f38bbf.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/EZAK2_IxDEGKRzKAXE4c6g" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <uix:NGetText ContinueOnError="True" DisplayName="Benefit2" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_21" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[Benefit2]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="1AAjHwYw0U-3kVsUaI3GxA" DesignTimeRectangle="424, 477, 883, 110" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' idx='2' /&gt;" Guid="b4ec0780-2f42-4c2b-9f3d-0d44d0cd60c2" ImageBase64="" InformativeScreenshot="f5d3987cec208bae6139819ec01d203b.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/J5-Aj6GAm0uJDqqXeSJTzw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, TextNative" Version="V4" />
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <uix:NGetText DisplayName="Side effects" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_22" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[SideEffects]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="ntFCLnclm0CLj4mqk4jSlQ" DesignTimeRectangle="394, 315, 943, 460" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='side_effects' tag='DIV' /&gt;" Guid="4c4e0b0b-70d7-4299-ad7e-7dd45d19094f" ImageBase64="" InformativeScreenshot="ae0f79d2cc3f9306cee1a97d234f8027.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/SgoCfZEZIESwkDG94mHSLw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NMouseScroll_3" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Version="V4">
+                                        <uix:NMouseScroll.SearchedElement>
+                                          <uix:SearchedElement>
+                                            <uix:SearchedElement.OutUiElement>
+                                              <OutArgument x:TypeArguments="ui:UiElement" />
+                                            </uix:SearchedElement.OutUiElement>
+                                            <uix:SearchedElement.Target>
+                                              <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" CVScreenId="e7aee4a6-e202-469e-8617-f91fae0a4aea" ContentHash="kGDAwbq60Emvjbu0O0q1Dw" DesignTimeRectangle="424, 645, 883, 45" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='how_to_use' tag='H2' /&gt;" Guid="3ab2e173-6f8c-4d8b-89dd-7e1905f3bfe0" InformativeScreenshot="8e5a6d9f3b3eb383ed6ddf1812883b18.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/6bMMpF7EFUmiWpayT6T0ng" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4">
+                                                <uix:TargetAnchorable.Anchors>
+                                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                    <uix:Target DesignTimeRectangle="424, 801, 883, 45" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='how_drug_works' tag='H2' type='' class='DrugOverview__title___1OwgG' aaname='How Dolo 650 Tablet works' check:innerText='HOW DOLO 650 TABLET WORKS' /&gt;" Guid="4c4a706f-4a2c-4214-8d56-ca16878dfb81" SearchSteps="FuzzySelector" />
+                                                  </scg:List>
+                                                </uix:TargetAnchorable.Anchors>
+                                              </uix:TargetAnchorable>
+                                            </uix:SearchedElement.Target>
+                                            <uix:SearchedElement.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:SearchedElement.Timeout>
+                                          </uix:SearchedElement>
+                                        </uix:NMouseScroll.SearchedElement>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NMouseScroll>
+                                      <uix:NGetText DisplayName="HowtoUse" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_23" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[HowtoUse]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="4ydcFVL4lU2QCpofNByWHg" DesignTimeRectangle="424, 581, 883, 80" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl isleaf='1' parentid='how_to_use' tag='DIV' /&gt;" Guid="f8b40c0d-57b8-4ce1-9160-688a525e173b" ImageBase64="" InformativeScreenshot="1f4f69ca0e5083d2d0cd7ac414598544.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/kETpCc5k-keTI_ezYtZ7uQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <uix:NGetText DisplayName="QuickTips" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_24" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[QuickTips]" Version="V4" WordsInfo="[wordsInfo]">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="zHIHp3VfWUm_vKQQjhEEow" DesignTimeRectangle="424, 308, 458, 504" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='2' parentid='expert_advice' tag='DIV' /&gt;" Guid="b5b71c74-5431-48a8-a319-39e44da9bb4f" ImageBase64="" InformativeScreenshot="2d03dbd95c79a9958e5347663bfb0c3d.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/GwTAE0orsUKzmuXz3YQEKg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[MedicineList]">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </ui:LogMessage>
+                                      <p:WordApplicationScope SensitivityLabel="{x:Null}" DisplayName="Word Application Scope" FilePath="[System.IO.Path.Combine(&quot;C:\Users\khali\OneDrive\Documents\UiPath\Assignment 9\Temp Documentation&quot;, MedicineList &amp; &quot;.docx&quot;)]" sap:VirtualizedContainerService.HintSize="450,3469.3333333333335" sap2010:WorkflowViewState.IdRef="WordApplicationScope_5" SensitivityOperation="None">
+                                        <p:WordApplicationScope.Body>
+                                          <ActivityAction x:TypeArguments="ui:WordDocument">
+                                            <ActivityAction.Argument>
+                                              <DelegateInArgument x:TypeArguments="ui:WordDocument" Name="WordDocumentScope" />
+                                            </ActivityAction.Argument>
+                                            <Sequence sap2010:Annotation.AnnotationText="" DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,3330.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                                              <Sequence.Variables>
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_1" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_2" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_1" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_3" />
+                                                <Variable x:TypeArguments="x:Object" Name="savedFilePath" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_4" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_2" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_5" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_3" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_6" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_4" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_7" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_5" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_8" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_6" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_9" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_10" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_7" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_11" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_12" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_13" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_14" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_15" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_8" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_16" />
+                                                <Variable x:TypeArguments="x:Object" Name="savedFilePath_1" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_17" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_9" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_18" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_10" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_19" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_11" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_20" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_12" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_21" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_13" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_22" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_23" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_14" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_24" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_25" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_26" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_27" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_28" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_15" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_29" />
+                                                <Variable x:TypeArguments="x:Object" Name="savedFilePath_2" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_30" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_16" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_31" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_17" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_32" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_18" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_33" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_19" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_34" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_20" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_35" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_36" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_21" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_37" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_38" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_39" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_22" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_40" />
+                                                <Variable x:TypeArguments="x:Object" Name="savedFilePath_3" />
+                                                <Variable x:TypeArguments="upr:ILocalResource" Name="savedFile" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_41" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_23" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_42" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_24" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_43" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_25" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_44" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_45" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_46" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_47" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_26" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_48" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_49" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_27" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_50" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_28" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_51" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_29" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_52" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_30" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_53" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_31" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_54" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputSearchedElement" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_55" />
+                                                <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_32" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_56" />
+                                                <Variable x:TypeArguments="ui:UiElement" Name="outputElement_57" />
+                                              </Sequence.Variables>
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <p:WordAppendText DisplayName="Append the medicine name heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_38" Text="[&quot;&lt;b&gt;&quot; &amp; MedicineName &amp; &quot;&lt;/b&gt;&quot;]" />
+                                              <p:WordAppendText DisplayName="Append the medicine name." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_39" Text="[MedicineName]" />
+                                              <p:WordAddImage Bookmark="{x:Null}" OccurrenceIndex="{x:Null}" Text="{x:Null}" DisplayName="Add the medicine image to the Word document." sap:VirtualizedContainerService.HintSize="382,228" sap2010:WorkflowViewState.IdRef="WordAddImage_6" ImagePath="[MedImages.LocalPath]" InsertRelativeTo="Document" Position="End" />
+                                              <p:WordAppendText DisplayName="Append the product description heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_40">
+                                                <p:WordAppendText.Text>
+                                                  <InArgument x:TypeArguments="x:String">
+                                                    <Literal x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="Literal`1_1">Product Description</Literal>
+                                                  </InArgument>
+                                                </p:WordAppendText.Text>
+                                              </p:WordAppendText>
+                                              <p:WordAppendText DisplayName="Append the product description." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_41" Text="[ProductDesc]" />
+                                              <p:WordAppendText DisplayName="Append the uses and benefits heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_42" Text="Uses and Benefits" />
+                                              <p:WordAppendText DisplayName="Append the uses and benefits." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_43" Text="[Uses]" />
+                                              <p:WordAppendText DisplayName="Append the side effects heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_44" Text="Side Effects" />
+                                              <p:WordAppendText DisplayName="Append the side effects." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_45" Text="[SideEffects]" />
+                                              <p:WordAppendText DisplayName="Append the &quot;How to Use&quot; heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_46" Text="How to Use" />
+                                              <p:WordAppendText DisplayName="Append how to use the medicine." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_47" Text="[HowtoUse]" />
+                                              <p:WordAppendText DisplayName="Append the &quot;Quick Tips&quot; heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_48" Text="Quick Tips" />
+                                              <p:WordAppendText DisplayName="Append the quick tips." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_49" Text="[QuickTips]" />
+                                              <p:WordAppendText DisplayName="Append Text" sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_50" Text="[QuickTips]" />
+                                              <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="382,124" sap2010:WorkflowViewState.IdRef="Delay_4" />
+                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="382,489.3333333333333" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" InScope="[WordDocumentScope]" InteractionMode="HardwareEvents" ScopeIdentifier="WordDocumentScope" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)][d(hk)][d(ctrl)]j[u(ctrl)][u(hk)]" Version="V5">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </uix:NKeyboardShortcuts>
+                                              <p:WordExportToPdf DisplayName="Save Document as PDF" FilePath="[System.IO.Path.Combine(&quot;C:\Users\khali\OneDrive\Documents\UiPath\Assignment 9\Temp Documentation&quot;, MedicineList &amp; &quot;.pdf&quot;)]" sap:VirtualizedContainerService.HintSize="382,162.66666666666666" sap2010:WorkflowViewState.IdRef="WordExportToPdf_4" />
+                                            </Sequence>
+                                          </ActivityAction>
+                                        </p:WordApplicationScope.Body>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </p:WordApplicationScope>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </uix:NApplicationCard.Body>
+                                <uix:NApplicationCard.OCREngine>
+                                  <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                                    <ActivityFunc.Argument>
+                                      <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                                    </ActivityFunc.Argument>
+                                  </ActivityFunc>
+                                </uix:NApplicationCard.OCREngine>
+                                <uix:NApplicationCard.TargetApp>
+                                  <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="wU6_MPC6oUeczCbrDFcs_Q" IconBase64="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" InformativeScreenshot="829a5fb11770fb58a2add776a5b9edc9.jpg" Reference="FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA" Selector="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" Url="https://www.1mg.com/" Version="V1">
+                                    <uix:TargetApp.Arguments>
+                                      <InArgument x:TypeArguments="x:String" />
+                                    </uix:TargetApp.Arguments>
+                                    <uix:TargetApp.WorkingDirectory>
+                                      <InArgument x:TypeArguments="x:String" />
+                                    </uix:TargetApp.WorkingDirectory>
+                                  </uix:TargetApp>
+                                </uix:NApplicationCard.TargetApp>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </uix:NApplicationCard>
+                            </Sequence>
+                          </ActivityAction>
+                        </ueab:ExcelForEachRowX.Body>
+                      </ueab:ExcelForEachRowX>
+                    </Sequence>
+                  </ActivityAction>
+                </ueab:ExcelApplicationCard.Body>
+              </ueab:ExcelApplicationCard>
+            </Sequence>
+          </ActivityAction>
+        </ueab:ExcelProcessScopeX.Body>
+      </ueab:ExcelProcessScopeX>
+    </Sequence>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="756,220" sap2010:WorkflowViewState.IdRef="CommentOut_6">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_26">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Online Pharmacy India  Buy Medicines fro" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" InteractionMode="DebuggerApi" ScopeGuid="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Version="V2" WindowResize="Maximize">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="484,4714" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:String" Name="MedicineList" />
+                    <Variable x:TypeArguments="x:String" Name="Medicine" />
+                    <Variable x:TypeArguments="x:String" Name="MedicineName" />
+                    <Variable x:TypeArguments="ui:Image" Name="MedicineImage" />
+                    <Variable x:TypeArguments="x:String" Name="ProductDesc" />
+                    <Variable x:TypeArguments="x:String" Name="Uses" />
+                    <Variable x:TypeArguments="x:String" Name="Benefit1" />
+                    <Variable x:TypeArguments="x:String" Name="Benefit2" />
+                    <Variable x:TypeArguments="x:String" Name="SideEffects" />
+                    <Variable x:TypeArguments="x:String" Name="HowtoUse" />
+                    <Variable x:TypeArguments="x:String" Name="QuickTips" />
+                    <Variable x:TypeArguments="x:Object" Name="WordDocument" />
+                    <Variable x:TypeArguments="upr:ILocalResource" Name="MedImage" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="450,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_1">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[MedicineList]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">Dolo 650 Tablet</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <Assign sap:VirtualizedContainerService.HintSize="450,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_2">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[Medicine]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">Dolo 650 Tablet</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT search-medicine'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,244" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Text="[MedicineList]" Version="V4">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com" CVScreenId="4df0ad8d-6dd7-401b-879a-b42942f2a45f" ContentHash="0p9wQON-CU6sDfj_IHycvQ" DesignTimeRectangle="449, 270, 689, 53" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' /&gt;" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' type='text' class='Search__searchInput__kTMfA' placeholder='Search for Medicines and Health Products' aaname='Search for Medicines and Health Products' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3b24cb2b-80aa-4ca6-bdc0-81279f3673fa" InformativeScreenshot="31199eef224f0ac4d1789e7fc8ac2068.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/6ylW_Dz4NkS82-uTkS7q4A" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="1149, 284, 24, 25" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl parentid='app' src='https://assets.1mg.com/pwa-app/production/dweb/2.0.3/static/images/svgs/icons/search_18.svg' tag='IMG' type='' class='' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:src='fuzzy' fuzzylevel:src='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3a2cf777-bd4c-4a13-a693-6cef032c866f" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Dolo 650 tablet'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,191.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="Simulate" KeyModifiers="None" MouseButton="[UiPath.UIAutomationNext.Enums.NMouseButton.Left]" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Version="V4">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com" ContentHash="owxhV9iBAkKJfa4P-IxtsA" DesignTimeRectangle="447, 401, 738, 72" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;a&amp;gt;div' idx='11' parentid='app' tag='DIV' /&gt;" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl type='' class='Search__dropdownItem__GzLJz gutter-only padding-16-0' parentid='app' tag='DIV' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="f3e518ea-251c-44fb-b60c-c4c3ba26b942" InformativeScreenshot="e4f371b649ff162f2cb6e1cad3b9c21f.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/P0A5mGcOwkOy1Xe9y9-oIA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="449, 274, 689, 53" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' /&gt;" Guid="eca21325-6188-46c8-9103-9ba62c7e793d" SearchSteps="Selector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NClick>
+                  <uix:NGetText DisplayName="Medicine Name" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,139.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[MedicineName]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="DveTxw2i7E24y8ZDR8clqA" DesignTimeRectangle="426, 422, 439, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='DrugHeader__title-content___2ZaPo' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="1f6dfbd1-ee92-40f4-a312-5674128e98ae" InformativeScreenshot="cf29ec15007dab800b2f60c5b6b81000.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/3NlM8hJR5ECVO17M-0fOIw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="426, 542, 439, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Marketer' parentid='drug_header' tag='DIV' type='' class='DrugHeader__meta-title___22zXC' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='MARKETER' /&gt;" Guid="4c04b251-951a-486a-9150-822571e839a8" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NTakeScreenshot ContinueOnError="True" DisplayName="Medicine Image" FileName="MedicineImage.png" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,348.6666666666667" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_1" OutFile="[MedImage]" OutImage="[MedicineImage]" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Version="V4">
+                    <uix:NTakeScreenshot.FileNameMode>
+                      <InArgument x:TypeArguments="uix:NFileNameMode">
+                        <Literal x:TypeArguments="uix:NFileNameMode" sap2010:WorkflowViewState.IdRef="Literal`1_2" />
+                      </InArgument>
+                    </uix:NTakeScreenshot.FileNameMode>
+                    <uix:NTakeScreenshot.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="KaBcROkc6UScedi79yo4Rg" DesignTimeRectangle="897, 401, 387, 225" DesignTimeScaleFactor="1.2499949932098389" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Dolo 650 Tablet' parentid='drug_header' tag='IMG' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Dolo 650 Tablet' parentid='drug_header' tag='IMG' type='' class='style__image___Ny-Sa style__loaded___22epL' /&gt;" Guid="7618db18-094b-41b6-bd6f-41daa77e7931" ImageBase64="" InformativeScreenshot="6bf4f83a9719729e6c899949bbb6d268.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/SGou0yfDP0uckLFJnAWSbw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="424, 341, 441, 55" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='DrugHeader__title-content___2ZaPo' aaname='Dolo 650 Tablet' check:innerText='Dolo 650 Tablet' /&gt;" Guid="f44d7d98-4bff-434d-992b-bc74a2162c7b" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTakeScreenshot.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NTakeScreenshot>
+                  <uix:NGetText DisplayName="Medicine Description" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[ProductDesc]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="PC8THT1lpEemppRF40MoTQ" DesignTimeRectangle="424, 256, 883, 480" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='overview' tag='DIV' /&gt;" Guid="0a29d84d-d9cd-4e92-aae4-1a2e44a27a94" ImageBase64="" InformativeScreenshot="4679f9063c1d36c5b520e253f497aa9f.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/fsKMdcVtEkyc5ty2SqjvYw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText DisplayName="Medicine Uses" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_3" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[Uses]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="wIPoZfkk9EG5fkquYbmXnw" DesignTimeRectangle="424, 392, 883, 90" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' /&gt;" Guid="f6e92623-755a-4338-9c45-cb6f06fb8fdf" ImageBase64="" InformativeScreenshot="8c81e11e23297bd9a3c7a87140105fe5.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/QR_QIqfEBkCagx9DJQMiPA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText DisplayName="Benefit1" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_4" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[Benefit1]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="IqtlONcAx0KuRzE3e7598w" DesignTimeRectangle="424, 357, 883, 110" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' /&gt;" Guid="52d0d188-fd3f-4bc7-9c61-0520045c363f" ImageBase64="" InformativeScreenshot="3a7319256d52601d5134bca320f38bbf.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/EZAK2_IxDEGKRzKAXE4c6g" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText ContinueOnError="True" DisplayName="Benefit2" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_5" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[Benefit2]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="1AAjHwYw0U-3kVsUaI3GxA" DesignTimeRectangle="424, 477, 883, 110" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' idx='2' /&gt;" Guid="b4ec0780-2f42-4c2b-9f3d-0d44d0cd60c2" ImageBase64="" InformativeScreenshot="f5d3987cec208bae6139819ec01d203b.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/J5-Aj6GAm0uJDqqXeSJTzw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, TextNative" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText DisplayName="Side effects" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_6" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[SideEffects]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="ntFCLnclm0CLj4mqk4jSlQ" DesignTimeRectangle="394, 315, 943, 460" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='side_effects' tag='DIV' /&gt;" Guid="4c4e0b0b-70d7-4299-ad7e-7dd45d19094f" ImageBase64="" InformativeScreenshot="ae0f79d2cc3f9306cee1a97d234f8027.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/SgoCfZEZIESwkDG94mHSLw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" Version="V4">
+                    <uix:NMouseScroll.SearchedElement>
+                      <uix:SearchedElement>
+                        <uix:SearchedElement.OutUiElement>
+                          <OutArgument x:TypeArguments="ui:UiElement" />
+                        </uix:SearchedElement.OutUiElement>
+                        <uix:SearchedElement.Target>
+                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" CVScreenId="e7aee4a6-e202-469e-8617-f91fae0a4aea" ContentHash="kGDAwbq60Emvjbu0O0q1Dw" DesignTimeRectangle="424, 645, 883, 45" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='how_to_use' tag='H2' /&gt;" Guid="3ab2e173-6f8c-4d8b-89dd-7e1905f3bfe0" InformativeScreenshot="8e5a6d9f3b3eb383ed6ddf1812883b18.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/6bMMpF7EFUmiWpayT6T0ng" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target DesignTimeRectangle="424, 801, 883, 45" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='how_drug_works' tag='H2' type='' class='DrugOverview__title___1OwgG' aaname='How Dolo 650 Tablet works' check:innerText='HOW DOLO 650 TABLET WORKS' /&gt;" Guid="4c4a706f-4a2c-4214-8d56-ca16878dfb81" SearchSteps="FuzzySelector" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:SearchedElement.Target>
+                        <uix:SearchedElement.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:SearchedElement.Timeout>
+                      </uix:SearchedElement>
+                    </uix:NMouseScroll.SearchedElement>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NMouseScroll>
+                  <uix:NGetText DisplayName="HowtoUse" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_7" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[HowtoUse]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="4ydcFVL4lU2QCpofNByWHg" DesignTimeRectangle="424, 581, 883, 80" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl isleaf='1' parentid='how_to_use' tag='DIV' /&gt;" Guid="f8b40c0d-57b8-4ce1-9160-688a525e173b" ImageBase64="" InformativeScreenshot="1f4f69ca0e5083d2d0cd7ac414598544.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/kETpCc5k-keTI_ezYtZ7uQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText DisplayName="QuickTips" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_8" ScopeIdentifier="bfd0ed4f-4edb-4f0d-9ec7-c4b2f9aa7d25" TextString="[QuickTips]" Version="V4" WordsInfo="[wordsInfo]">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="zHIHp3VfWUm_vKQQjhEEow" DesignTimeRectangle="424, 308, 458, 504" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='2' parentid='expert_advice' tag='DIV' /&gt;" Guid="b5b71c74-5431-48a8-a319-39e44da9bb4f" ImageBase64="" InformativeScreenshot="2d03dbd95c79a9958e5347663bfb0c3d.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/GwTAE0orsUKzmuXz3YQEKg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[MedicineList]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:LogMessage>
+                  <p:WordApplicationScope SensitivityLabel="{x:Null}" DisplayName="Word Application Scope" FilePath="[System.IO.Path.Combine(&quot;C:\Users\khali\OneDrive\Documents\UiPath\Assignment 9\Temp Documentation&quot;, MedicineList &amp; &quot;.docx&quot;)]" sap:VirtualizedContainerService.HintSize="450,2980" sap2010:WorkflowViewState.IdRef="WordApplicationScope_2" SensitivityOperation="None">
+                    <p:WordApplicationScope.Body>
+                      <ActivityAction x:TypeArguments="ui:WordDocument">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="ui:WordDocument" Name="WordDocumentScope" />
+                        </ActivityAction.Argument>
+                        <Sequence sap2010:Annotation.AnnotationText="" DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,2841.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                          <Sequence.Variables>
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_1" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_2" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_1" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_3" />
+                            <Variable x:TypeArguments="x:Object" Name="savedFilePath" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_4" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_2" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_5" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_3" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_6" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_4" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_7" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_5" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_8" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_6" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_9" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_10" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_7" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_11" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_12" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_13" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_14" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_15" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_8" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_16" />
+                            <Variable x:TypeArguments="x:Object" Name="savedFilePath_1" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_17" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_9" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_18" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_10" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_19" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_11" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_20" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_12" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_21" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_13" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_22" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_23" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_14" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_24" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_25" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_26" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_27" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_28" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_15" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_29" />
+                            <Variable x:TypeArguments="x:Object" Name="savedFilePath_2" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_30" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_16" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_31" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_17" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_32" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_18" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_33" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_19" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_34" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_20" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_35" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_36" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_21" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_37" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_38" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_39" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_22" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_40" />
+                            <Variable x:TypeArguments="x:Object" Name="savedFilePath_3" />
+                            <Variable x:TypeArguments="upr:ILocalResource" Name="savedFile" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_41" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_23" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_42" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_24" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_43" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_25" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_44" />
+                          </Sequence.Variables>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <p:WordAppendText DisplayName="Append the medicine name heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_10">
+                            <p:WordAppendText.Text>
+                              <InArgument x:TypeArguments="x:String">
+                                <Literal x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="Literal`1_1">Medicine Name</Literal>
+                              </InArgument>
+                            </p:WordAppendText.Text>
+                          </p:WordAppendText>
+                          <p:WordAppendText DisplayName="Append the medicine name." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_11" Text="[MedicineName]" />
+                          <p:WordAddImage Bookmark="{x:Null}" OccurrenceIndex="{x:Null}" Text="{x:Null}" DisplayName="Add Picture" sap:VirtualizedContainerService.HintSize="382,228" sap2010:WorkflowViewState.IdRef="WordAddImage_4" ImagePath="[MedImage.LocalPath]" InsertRelativeTo="Document" Position="Start" />
+                          <p:WordAppendText DisplayName="Append the product description heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_12" Text="Product Description" />
+                          <p:WordAppendText DisplayName="Append the product description." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_13" Text="[ProductDesc]" />
+                          <p:WordAppendText DisplayName="Append the uses and benefits heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_14" Text="Uses and Benefits" />
+                          <p:WordAppendText DisplayName="Append the uses and benefits." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_15" Text="[Uses]" />
+                          <p:WordAppendText DisplayName="Append the side effects heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_16" Text="Side Effects" />
+                          <p:WordAppendText DisplayName="Append the side effects." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_17" Text="[SideEffects]" />
+                          <p:WordAppendText DisplayName="Append the &quot;How to Use&quot; heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_18" Text="How to Use" />
+                          <p:WordAppendText DisplayName="Append how to use the medicine." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_19" Text="[HowtoUse]" />
+                          <p:WordAppendText DisplayName="Append the &quot;Quick Tips&quot; heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_20" Text="Quick Tips" />
+                          <p:WordAppendText DisplayName="Append the quick tips." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_21" Text="[QuickTips]" />
+                          <p:WordAppendText DisplayName="Append Text" sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_22" Text="[QuickTips]" />
+                          <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="382,124" sap2010:WorkflowViewState.IdRef="Delay_3" />
+                          <p:WordExportToPdf DisplayName="Save Document as PDF" FilePath="[System.IO.Path.Combine(&quot;C:\Users\khali\OneDrive\Documents\UiPath\Assignment 9\Temp Documentation&quot;, MedicineList &amp; &quot;.pdf&quot;)]" sap:VirtualizedContainerService.HintSize="382,162.66666666666666" sap2010:WorkflowViewState.IdRef="WordExportToPdf_2" />
+                        </Sequence>
+                      </ActivityAction>
+                    </p:WordApplicationScope.Body>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p:WordApplicationScope>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.OCREngine>
+              <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                <ActivityFunc.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                </ActivityFunc.Argument>
+              </ActivityFunc>
+            </uix:NApplicationCard.OCREngine>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="wU6_MPC6oUeczCbrDFcs_Q" IconBase64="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" InformativeScreenshot="829a5fb11770fb58a2add776a5b9edc9.jpg" Reference="FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA" Selector="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" Url="https://www.1mg.com/" Version="V1">
+                <uix:TargetApp.Arguments>
+                  <InArgument x:TypeArguments="x:String" />
+                </uix:TargetApp.Arguments>
+                <uix:TargetApp.WorkingDirectory>
+                  <InArgument x:TypeArguments="x:String" />
+                </uix:TargetApp.WorkingDirectory>
+              </uix:TargetApp>
+            </uix:NApplicationCard.TargetApp>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="756,48" sap2010:WorkflowViewState.IdRef="CommentOut_5">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_21">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Online Pharmacy India  Buy Medicines fro(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" ScopeGuid="091ddf25-4896-400d-b423-7bcbf40db37f" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="484,2356.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:String" Name="Medicine" />
+                    <Variable x:TypeArguments="x:String" Name="MedicineName" />
+                    <Variable x:TypeArguments="ui:Image" Name="MedicineImage" />
+                    <Variable x:TypeArguments="x:String" Name="ProductDesc" />
+                    <Variable x:TypeArguments="x:String" Name="Uses" />
+                    <Variable x:TypeArguments="x:String" Name="Benefit1" />
+                    <Variable x:TypeArguments="x:String" Name="Benefit2" />
+                    <Variable x:TypeArguments="x:String" Name="SideEffects" />
+                    <Variable x:TypeArguments="x:String" Name="HowtoUse" />
+                    <Variable x:TypeArguments="x:String" Name="QuickTips" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="450,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_3">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[Medicine]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">Cetrizine Tablet</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into ''INPUT search-medicine''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" Text="[Medicine+&quot;[k(enter)]&quot;]" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com" CVScreenId="5870a811-5f69-4e06-942a-fb7f5d382bfe" CvElementArea="435, 202, 758, 56" CvType="InputBox" DesignTimeRectangle="449, 272, 689, 53" DesignTimeScaleFactor="1.3499999046325684" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' type='text' class='Search__searchInput__kTMfA' placeholder='Search for Medicines and Health Products' aaname='Search for Medicines and Health Products' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3211a5e0-429a-4864-bc10-5941b25a7972" InformativeScreenshot="5daf62c3089a13005d9a7cfc0a4b1362.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="5870a811-5f69-4e06-942a-fb7f5d382bfe" CvTextArea="1098, 284, 73, 19" CvTextArgument="Supports" CvType="Text" DesignTimeRectangle="1149, 286, 24, 25" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='app' src='https://assets.1mg.com/pwa-app/production/dweb/2.0.3/static/images/svgs/icons/search_18.svg' tag='IMG' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='app' src='https://assets.1mg.com/pwa-app/production/dweb/2.0.3/static/images/svgs/icons/search_18.svg' tag='IMG' type='' class='' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:src='fuzzy' fuzzylevel:src='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="4f0c7ecb-796d-4ef7-b7d9-115500747c59" SearchSteps="Selector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NTypeInto>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Right-click ''BestsellerDolo 650 Tabl…''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Right" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/search/all" DesignTimeRectangle="429, 594, 268, 445" DesignTimeScaleFactor="1.3499999046325684" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;a&amp;gt;div' parentid='app' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='app' tag='DIV' class='flexColumn VerticalProductTile__container__etaGT' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Bestseller&amp;#xA;Dolo 650 Tablet&amp;#xA;strip of 15 tablets&amp;#xA;Discounted Price:&amp;#xA;₹29.3&amp;#xA;Original Price:&amp;#xA;₹32.13&amp;#xA;Discount Percentage:&amp;#xA;9% off&amp;#xA;Add to cart' /&gt;" Guid="5e95b61e-6a8a-4eaf-8f93-a0fd6ea8abed" InformativeScreenshot="0967c9de0b34906da0717e305c7da50a.png" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector" Version="V6">
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''Open link in new tab''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,191.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="" CVScreenId="774e8b10-ee81-4e81-8fd5-ccb3aea45a23" CvTextArea="102, 46, 193, 25" CvTextArgument="Open link in new tab" CvType="Text" DesignTimeRectangle="44, 32, 555, 48" DesignTimeScaleFactor="1.5" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Open link in new tab' role='menu item' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Open link in new tab' role='menu item' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Open link in new tab' /&gt;" Guid="8df7d06b-5907-4a44-9894-84ea944496ac" InformativeScreenshot="4abf93ee16fc64ae29b7714a94a2ca63.png" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' idx='*' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NClick>
+                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,416" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InteractionMode="HardwareEvents" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" Shortcuts="[d(hk)][d(ctrl)][k(Tab)][u(ctrl)][u(hk)]" Version="V5" />
+                  <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Cetzine Tablet View Uses, Side Effects," HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="450,306.6666666666667" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" InteractionMode="DebuggerApi" ScopeGuid="2958184f-46d7-446c-8e0c-ffc69d383294" Version="V2">
+                    <uix:NApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="x:Object">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </ActivityAction>
+                    </uix:NApplicationCard.Body>
+                    <uix:NApplicationCard.OCREngine>
+                      <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                        <ActivityFunc.Argument>
+                          <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                        </ActivityFunc.Argument>
+                      </ActivityFunc>
+                    </uix:NApplicationCard.OCREngine>
+                    <uix:NApplicationCard.TargetApp>
+                      <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="pLr0lIOFvkeKtgrH3Slgdg" IconBase64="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" InformativeScreenshot="940e43829b1c8dd2f1b24ff4509bc040.jpg" Reference="FqGCRgIf7ECLWzVLh1H6lQ/3905fpdllEGt_TM28NSAsA" Selector="&lt;html app='msedge.exe' title='Cetzine Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" Url="https://www.1mg.com/drugs/*" Version="V2">
+                        <uix:TargetApp.Arguments>
+                          <InArgument x:TypeArguments="x:String" />
+                        </uix:TargetApp.Arguments>
+                        <uix:TargetApp.WorkingDirectory>
+                          <InArgument x:TypeArguments="x:String" />
+                        </uix:TargetApp.WorkingDirectory>
+                      </uix:TargetApp>
+                    </uix:NApplicationCard.TargetApp>
+                  </uix:NApplicationCard>
+                  <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="450,124" sap2010:WorkflowViewState.IdRef="Delay_2">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Delay>
+                  <uix:NGetText DisplayName="Medicine Name" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,139.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_9" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" TextString="[MedicineName]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="Qyj3tj9YBU2J9KbOhG8Zzw" DesignTimeRectangle="426, 355, 439, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='DrugHeader__title-content___2ZaPo' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="2eaefc51-7581-4a1a-b5f4-a93e0cdfbf09" InformativeScreenshot="92ff0a8b5a587d3bbc812462e7435c6f.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/3NlM8hJR5ECVO17M-0fOIw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="25c75ed6-ef29-4b3c-9783-480f002d79dc" CvTextArea="425, 503, 97, 16" CvTextArgument="MARKETER" CvType="Text" DesignTimeRectangle="426, 498, 439, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Marketer' parentid='drug_header' tag='DIV' type='' class='DrugHeader__meta-title___22zXC' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='MARKETER' /&gt;" Guid="857b0bc2-506b-4ad8-879d-005f8a251868" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NTakeScreenshot ContinueOnError="True" DisplayName="Medicine Image" FileName="screenshot.png" FileNameMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_2" OutImage="[MedicineImage]" SaveScreenshotTo="Image" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" Version="V4">
+                    <uix:NTakeScreenshot.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="KaBcROkc6UScedi79yo4Rg" DesignTimeRectangle="897, 401, 387, 225" DesignTimeScaleFactor="1.2499949932098389" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Dolo 650 Tablet' parentid='drug_header' tag='IMG' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Dolo 650 Tablet' parentid='drug_header' tag='IMG' type='' class='style__image___Ny-Sa style__loaded___22epL' /&gt;" Guid="7618db18-094b-41b6-bd6f-41daa77e7931" ImageBase64="" InformativeScreenshot="6bf4f83a9719729e6c899949bbb6d268.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/SGou0yfDP0uckLFJnAWSbw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="424, 341, 441, 55" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='DrugHeader__title-content___2ZaPo' aaname='Dolo 650 Tablet' check:innerText='Dolo 650 Tablet' /&gt;" Guid="f44d7d98-4bff-434d-992b-bc74a2162c7b" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTakeScreenshot.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NTakeScreenshot>
+                  <uix:NGetText DisplayName="Medicine Description" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_10" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" TextString="[ProductDesc]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="PC8THT1lpEemppRF40MoTQ" DesignTimeRectangle="424, 256, 883, 480" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='overview' tag='DIV' /&gt;" Guid="0a29d84d-d9cd-4e92-aae4-1a2e44a27a94" ImageBase64="" InformativeScreenshot="4679f9063c1d36c5b520e253f497aa9f.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/fsKMdcVtEkyc5ty2SqjvYw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText DisplayName="Medicine Uses" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_11" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" TextString="[Uses]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="wIPoZfkk9EG5fkquYbmXnw" DesignTimeRectangle="424, 392, 883, 90" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' /&gt;" Guid="f6e92623-755a-4338-9c45-cb6f06fb8fdf" ImageBase64="" InformativeScreenshot="8c81e11e23297bd9a3c7a87140105fe5.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/QR_QIqfEBkCagx9DJQMiPA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText DisplayName="Benefit1" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_12" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" TextString="[Benefit1]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="IqtlONcAx0KuRzE3e7598w" DesignTimeRectangle="424, 357, 883, 110" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' /&gt;" Guid="52d0d188-fd3f-4bc7-9c61-0520045c363f" ImageBase64="" InformativeScreenshot="3a7319256d52601d5134bca320f38bbf.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/EZAK2_IxDEGKRzKAXE4c6g" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText ContinueOnError="True" DisplayName="Benefit2" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_13" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" TextString="[Benefit2]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="1AAjHwYw0U-3kVsUaI3GxA" DesignTimeRectangle="424, 477, 883, 110" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' idx='2' /&gt;" Guid="b4ec0780-2f42-4c2b-9f3d-0d44d0cd60c2" ImageBase64="" InformativeScreenshot="f5d3987cec208bae6139819ec01d203b.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/J5-Aj6GAm0uJDqqXeSJTzw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, TextNative" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText DisplayName="Side effects" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_14" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" TextString="[SideEffects]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="ntFCLnclm0CLj4mqk4jSlQ" DesignTimeRectangle="394, 315, 943, 460" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='side_effects' tag='DIV' /&gt;" Guid="4c4e0b0b-70d7-4299-ad7e-7dd45d19094f" ImageBase64="" InformativeScreenshot="ae0f79d2cc3f9306cee1a97d234f8027.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/SgoCfZEZIESwkDG94mHSLw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NMouseScroll_2" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" Version="V4">
+                    <uix:NMouseScroll.SearchedElement>
+                      <uix:SearchedElement>
+                        <uix:SearchedElement.OutUiElement>
+                          <OutArgument x:TypeArguments="ui:UiElement" />
+                        </uix:SearchedElement.OutUiElement>
+                        <uix:SearchedElement.Target>
+                          <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" CVScreenId="e7aee4a6-e202-469e-8617-f91fae0a4aea" ContentHash="kGDAwbq60Emvjbu0O0q1Dw" DesignTimeRectangle="424, 645, 883, 45" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='how_to_use' tag='H2' /&gt;" Guid="3ab2e173-6f8c-4d8b-89dd-7e1905f3bfe0" InformativeScreenshot="8e5a6d9f3b3eb383ed6ddf1812883b18.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/6bMMpF7EFUmiWpayT6T0ng" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target DesignTimeRectangle="424, 801, 883, 45" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='how_drug_works' tag='H2' type='' class='DrugOverview__title___1OwgG' aaname='How Dolo 650 Tablet works' check:innerText='HOW DOLO 650 TABLET WORKS' /&gt;" Guid="4c4a706f-4a2c-4214-8d56-ca16878dfb81" SearchSteps="FuzzySelector" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:SearchedElement.Target>
+                        <uix:SearchedElement.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:SearchedElement.Timeout>
+                      </uix:SearchedElement>
+                    </uix:NMouseScroll.SearchedElement>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NMouseScroll>
+                  <uix:NGetText DisplayName="HowtoUse" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_15" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" TextString="[HowtoUse]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="4ydcFVL4lU2QCpofNByWHg" DesignTimeRectangle="424, 581, 883, 80" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl isleaf='1' parentid='how_to_use' tag='DIV' /&gt;" Guid="f8b40c0d-57b8-4ce1-9160-688a525e173b" ImageBase64="" InformativeScreenshot="1f4f69ca0e5083d2d0cd7ac414598544.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/kETpCc5k-keTI_ezYtZ7uQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NGetText DisplayName="QuickTips" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_16" ScopeIdentifier="091ddf25-4896-400d-b423-7bcbf40db37f" TextString="[QuickTips]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" ContentHash="zHIHp3VfWUm_vKQQjhEEow" DesignTimeRectangle="424, 308, 458, 504" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='2' parentid='expert_advice' tag='DIV' /&gt;" Guid="b5b71c74-5431-48a8-a319-39e44da9bb4f" ImageBase64="" InformativeScreenshot="2d03dbd95c79a9958e5347663bfb0c3d.png" Reference="FqGCRgIf7ECLWzVLh1H6lQ/GwTAE0orsUKzmuXz3YQEKg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector" Version="V4" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[Medicine]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:LogMessage>
+                  <p:WordApplicationScope SensitivityLabel="{x:Null}" DisplayName="Word Application Scope" FilePath="C:\Users\khali\OneDrive\Documents\UiPath\Assignment 9\Temp Documentation\Tablet Medical document.docx" sap:VirtualizedContainerService.HintSize="450,194.66666666666666" sap2010:WorkflowViewState.IdRef="WordApplicationScope_3" SensitivityOperation="None">
+                    <p:WordApplicationScope.Body>
+                      <ActivityAction x:TypeArguments="ui:WordDocument">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="ui:WordDocument" Name="WordDocumentScope" />
+                        </ActivityAction.Argument>
+                        <Sequence sap2010:Annotation.AnnotationText="" DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,56" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                          <Sequence.Variables>
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_1" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_2" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_1" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_3" />
+                            <Variable x:TypeArguments="x:Object" Name="savedFilePath" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_4" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_2" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_5" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_3" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_6" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_4" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_7" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_5" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_8" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_6" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_9" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_10" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_7" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_11" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_12" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_13" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_14" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_15" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_8" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_16" />
+                            <Variable x:TypeArguments="x:Object" Name="savedFilePath_1" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_17" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_9" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_18" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_10" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_19" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_11" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_20" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_12" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_21" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_13" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_22" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_23" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_14" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_24" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_25" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_26" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_27" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_28" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_15" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_29" />
+                            <Variable x:TypeArguments="x:Object" Name="savedFilePath_2" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_30" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_16" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_31" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_17" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_32" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_18" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_33" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_19" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_34" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_20" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_35" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_36" />
+                            <Variable x:TypeArguments="scg:IEnumerable(uuam:NWordInfo)" Name="wordsInfo_21" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_37" />
+                            <Variable x:TypeArguments="ui:UiElement" Name="outputElement_38" />
+                          </Sequence.Variables>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <p:WordAppendText DisplayName="Append the medicine name heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_24" Text="Medicine Name" />
+                          <p:WordAddImage Bookmark="{x:Null}" OccurrenceIndex="{x:Null}" DisplayName="Add Picture" sap:VirtualizedContainerService.HintSize="382,332.6666666666667" sap2010:WorkflowViewState.IdRef="WordAddImage_2" ImagePath="[MedicineName]" InsertRelativeTo="Text" Position="After" Text="[MedicineImage.Base64]" />
+                          <p:WordAppendText DisplayName="Append the medicine name heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_25" Text="[MedicineImage.Base64]" />
+                          <p:WordAppendText DisplayName="Append the medicine name." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_26" Text="[MedicineName]" />
+                          <p:WordAppendText DisplayName="Append the product description heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_27" Text="Product Description" />
+                          <p:WordAppendText DisplayName="Append the product description." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_28" Text="[ProductDesc]" />
+                          <p:WordAppendText DisplayName="Append the uses and benefits heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_29" Text="Uses and Benefits" />
+                          <p:WordAppendText DisplayName="Append the uses and benefits." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_30" Text="[Uses]" />
+                          <p:WordAppendText DisplayName="Append the side effects heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_31" Text="Side Effects" />
+                          <p:WordAppendText DisplayName="Append the side effects." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_32" Text="[SideEffects]" />
+                          <p:WordAppendText DisplayName="Append the &quot;How to Use&quot; heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_33" Text="How to Use" />
+                          <p:WordAppendText DisplayName="Append how to use the medicine." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_34" Text="[HowtoUse]" />
+                          <p:WordAppendText DisplayName="Append the &quot;Quick Tips&quot; heading." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_35" Text="Quick Tips" />
+                          <p:WordAppendText DisplayName="Append the quick tips." sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_36" Text="[QuickTips]" />
+                          <p:WordAppendText DisplayName="Append Text" sap:VirtualizedContainerService.HintSize="382,172" sap2010:WorkflowViewState.IdRef="WordAppendText_37" Text="[QuickTips]" />
+                          <p:WordExportToPdf DisplayName="Save Document as PDF" FilePath="C:\Users\khali\OneDrive\Documents\UiPath\Assignment 9\Temp Documentation\Tablet Medical document.docx" sap:VirtualizedContainerService.HintSize="382,162.66666666666666" sap2010:WorkflowViewState.IdRef="WordExportToPdf_3" />
+                        </Sequence>
+                      </ActivityAction>
+                    </p:WordApplicationScope.Body>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p:WordApplicationScope>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.OCREngine>
+              <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                <ActivityFunc.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                </ActivityFunc.Argument>
+              </ActivityFunc>
+            </uix:NApplicationCard.OCREngine>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="ids0Rw-qpE25HxdXwjfXLA" IconBase64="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" InformativeScreenshot="4a9c2a1dd32f2bab7466bb5c7a09bc7e.jpg" Reference="FqGCRgIf7ECLWzVLh1H6lQ/wAXMbEJlIU6lzpfdNTL3qw" Selector="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" Url="https://www.1mg.com/" Version="V2">
+                <uix:TargetApp.Arguments>
+                  <InArgument x:TypeArguments="x:String" />
+                </uix:TargetApp.Arguments>
+                <uix:TargetApp.WorkingDirectory>
+                  <InArgument x:TypeArguments="x:String" />
+                </uix:TargetApp.WorkingDirectory>
+              </uix:TargetApp>
+            </uix:NApplicationCard.TargetApp>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+  </Sequence>
+</Activity>

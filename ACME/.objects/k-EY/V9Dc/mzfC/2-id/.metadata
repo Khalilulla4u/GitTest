@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Confirm Save As",
+  "Type": "Element",
+  "Id": "2-id0vPDtEexiJKTW2CDIQ",
+  "Reference": "UBaS5MUs4UGDCXGEM8Oxww/2-id0vPDtEexiJKTW2CDIQ",
+  "ParentRef": "UBaS5MUs4UGDCXGEM8Oxww/mzfCLgQ-P0SazKcK-D0Xug",
+  "Created": "2026-02-06T17:01:52.9466994Z",
+  "Updated": "2026-02-06T17:01:52.9466994Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="C4s7ShQo-0ezbM50PQA9hw" Reference="UgB3gFa0b0mhAaCWyqTgmQ/vaiEg1V8bkKSLWHvsE1Pyg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" CVScreenId="4b1ea7ea-6b6c-4e4a-abcf-d1a8d8aaa5c3" CvElementArea="37, 722, 23, 23" CvType="CheckBox" DesignTimeRectangle="41, 726, 17, 17" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl class='ybaCDx' type='' parentid='container' tag='DIV' aaname='' /&gt;" Guid="74cbb6f1-8ebe-4bbb-8c70-261508180289" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Laptops- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4b1ea7ea-6b6c-4e4a-abcf-d1a8d8aaa5c3" CvTextArea="71, 725, 46, 16" CvTextArgument="16 GB" CvType="Text" DesignTimeRectangle="58, 726, 267, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='16 GB' class='buvtMR' parentid='container' tag='DIV' type='' check:innerText='16 GB' /&gt;" Guid="aba48e4a-980e-4dff-b32f-c94db30ad6c5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="-2" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="953eda495242b198648ca44e6d9fbb46.png" xmlns="">0oiyeedfqwk6OPOXDlXO05A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

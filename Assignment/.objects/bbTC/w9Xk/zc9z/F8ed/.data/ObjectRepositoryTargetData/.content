@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-Ad2NeZQ3kKc5gQNWmhu6Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/invoice" CVScreenId="7024eaa3-bd9b-41e2-9b18-549af024c36a" CvElementArea="746, 450, 330, 46" CvType="InputBox" DesignTimeRectangle="748, 453, 325, 42" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='invoice_customer' tag='SELECT' type='' class='' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c179daee-fac1-4867-bec9-3cf52bc9b7c3" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Invoice | OpenSpan Training' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7024eaa3-bd9b-41e2-9b18-549af024c36a" CvTextArea="746, 432, 67, 16" CvTextArgument="Customer" CvType="Text" DesignTimeRectangle="748, 433, 325, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='form1' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='form1' tag='SPAN' type='' class='' aaname='Customer' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Customer' /&gt;" Guid="2362f474-d732-4bb6-90ca-53d7dcc312f3" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="91c14fe70ad7ae0295f894267304923f.png" xmlns="">0t0tHqBxehkKdJlMYz0qC8A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

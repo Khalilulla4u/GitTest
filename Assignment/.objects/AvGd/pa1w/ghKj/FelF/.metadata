@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Weather result 2984°C°C…",
+  "Type": "Element",
+  "Id": "FelFFhcoaU-LHFZyJCQMWQ",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/FelFFhcoaU-LHFZyJCQMWQ",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/ghKjJIMi00SFj2FqCUlMVQ",
+  "Created": "2026-01-18T07:34:30.1728545Z",
+  "Updated": "2026-01-18T07:34:30.1728545Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

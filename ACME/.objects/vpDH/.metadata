@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Problem Statement of Assignment 10 - Viewer Page  Lex",
+  "Type": "App",
+  "Id": "vpDHdSkx80-AVfmuYrZTxg",
+  "Reference": "UBaS5MUs4UGDCXGEM8Oxww/vpDHdSkx80-AVfmuYrZTxg",
+  "Created": "2026-02-08T14:41:51.3171505Z",
+  "Updated": "2026-02-08T14:41:51.3171505Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

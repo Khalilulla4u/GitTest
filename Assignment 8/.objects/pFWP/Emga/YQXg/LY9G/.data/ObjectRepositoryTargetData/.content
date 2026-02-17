@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="E6y-veKZTk6EyNwgPQfPMg" Reference="obaPjFl3_kiZzZutx3NJ5Q/LY9Gr1Wq-0uiaRkvktqEwQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" DesignTimeRectangle="411, 359, 985, 426" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;section' idx='2' tag='SECTION' /&gt;" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl type='' class='card Card--card--qJMOC Card--cardPadded--d1sUG Card--containerQuery--+S0OY' tag='SECTION' aaname='' /&gt;" Guid="ea2dc6ad-4a87-42df-a099-279e3b86d0c4" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="411, 815, 985, 50" ElementType="Container" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;section&amp;gt;header' tag='HEADER' /&gt;" Guid="7f9f0c05-e571-4614-b6c9-13500f1a4bbf" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6501e3533c01cfb0659fd2651b1b6bec.png" xmlns="">0YIJeWIYPSkqxiEgcSOf_Lw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

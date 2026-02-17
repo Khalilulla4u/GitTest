@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Daily Forecast --9°Cha…",
+  "Type": "Element",
+  "Id": "QFyFqBaZikq_3QbpOr9UaA",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/QFyFqBaZikq_3QbpOr9UaA",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/YQXg_HxH5kucRsNodPJcXw",
+  "Created": "2026-01-28T15:55:29.8668668Z",
+  "Updated": "2026-01-28T15:55:29.8668668Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

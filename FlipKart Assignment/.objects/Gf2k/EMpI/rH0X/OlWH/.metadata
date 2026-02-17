@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Windows 11",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "OlWHbhNCBUqTY-N4rnNtZg",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/OlWHbhNCBUqTY-N4rnNtZg",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/rH0XGF_kYUaMnDQ4MpuIqA",
+  "Created": "2026-01-18T05:27:26.4352836Z",
+  "Updated": "2026-01-18T05:27:26.4352836Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

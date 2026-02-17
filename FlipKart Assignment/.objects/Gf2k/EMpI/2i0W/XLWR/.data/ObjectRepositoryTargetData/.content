@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="M1h5yYC4REW5OR8SXJd4qQ" Reference="UgB3gFa0b0mhAaCWyqTgmQ/XLWREPulGUG_TALUt3vxWQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" CVScreenId="ab61686f-66d4-43b6-94b7-b5724ee6c3b7" CvElementArea="33, 532, 128, 34" CvType="InputBox" DesignTimeRectangle="36, 535, 124, 30" DesignTimeScaleFactor="1.2499949932098389" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl tag='SELECT' type='' class='hbnjE2' aaname='' /&gt;" Guid="15034dfa-4980-4edc-aa8e-c05a5b06ea94" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mobiles- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ab61686f-66d4-43b6-94b7-b5724ee6c3b7" CvElementArea="206, 532, 138, 34" CvType="InputBox" DesignTimeRectangle="208, 535, 135, 30" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl type='' tag='SELECT' class='hbnjE2' aaname='' /&gt;" Guid="12cb0729-58d4-4b3a-8744-8b335380ee47" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f85b3198a85069c11880ca0bc33902d7.png" xmlns="">0d8QWonDGbUC4XQmhRoQf7Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

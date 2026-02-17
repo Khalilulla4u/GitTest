@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4kItHvPPkk6cr6ZmVeikwg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/BTC-INR" DesignTimeRectangle="811, 496, 40, 30" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl parentid='maxTab' tag='SPAN' /&gt;" Guid="b31d0d3a-0133-4562-94f4-72cd919fad08" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BTC/INR 8,204,279.23 (▲0.065%) | Google Finance' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="811, 502, 40, 18" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='MAX' parentid='maxTab' tag='SPAN' /&gt;" Guid="d4ef4d65-15dc-44a2-ad62-c04549ed878f" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="70e66a54ee0441b78513a0166eae3d5f.png" xmlns="">0p9-PmE8UlUCf2mOnE1Fmow</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

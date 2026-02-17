@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xPoraXZkm0KgZB4bUdbeJA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/BTC-INR" DesignTimeRectangle="320, 523, 275, 55" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' tag='DIV' /&gt;" Guid="ec5b7022-b8f4-4749-9ae9-2cd2bbf20211" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BTC/INR 8,206,728.83 (▲0.095%) | Google Finance' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="320, 449, 309, 43" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' /&gt;" Guid="b81c9c8f-db34-4413-90a4-ab6351b48042" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ca9a84dada3cf534ba0aed54f2a4b8b7.png" xmlns="">0znuwHR7DmUKD2u_HUxBNnQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

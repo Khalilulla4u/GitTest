@@ -1,0 +1,13 @@
+﻿{
+  "Name": "1.0.0",
+  "Type": "AppVersion",
+  "Id": "7sHiy9cUBUKqC_acOnP7Hw",
+  "Reference": "O2ZY4TO2HUaKJeE7OJoAZg/7sHiy9cUBUKqC_acOnP7Hw",
+  "ParentRef": "O2ZY4TO2HUaKJeE7OJoAZg/KJTWBfcLLkiRO3vWA_4KNQ",
+  "Created": "2026-01-12T15:22:12.2957518Z",
+  "Updated": "2026-01-12T15:22:12.2957518Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

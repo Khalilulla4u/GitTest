@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xYxKXK_JK0OiyhbaLUm_1Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpachallenge.com" CVScreenId="164194e4-f4e2-405a-8f37-4aaf03ddba76" CvElementArea="607, 773, 151, 52" CvTextArea="645, 789, 72, 18" CvTextArgument="SUBMIT" CvType="Button" DesignTimeRectangle="610, 777, 145, 45" DesignTimeScaleFactor="1.2499949932098389" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='submit' class='btn uiColorButton' aaname='Submit' check:text='Submit' /&gt;" Guid="8eacba4c-728a-4146-9f39-779a716982a2" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Rpa Challenge' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8bc2b6363ada76749b994a14241966b2.png" xmlns="">0UDaneqhRUUqv-dM5wX82cw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

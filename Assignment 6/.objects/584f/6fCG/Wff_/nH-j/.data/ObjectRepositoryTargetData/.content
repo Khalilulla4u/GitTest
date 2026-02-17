@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Zep6f1j5SECFoTuxu4KtEA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/BNB-INR" CVScreenId="f3552d24-a639-4830-b5df-b887b5389ea7" DesignTimeRectangle="320, 456, 258, 55" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' tag='DIV' class='' aaname='' /&gt;" Guid="1cc9f138-4c69-4b69-98f7-08b5c2651b37" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BNB/INR 79,890.7341 (▲0.83%) | Google Finance' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f3552d24-a639-4830-b5df-b887b5389ea7" DesignTimeRectangle="320, 382, 393, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' type='' aaname='Binance Coin to Indian Rupee' check:innerText='Binance Coin to Indian Rupee' /&gt;" Guid="69c709ca-fc25-460d-bc90-d9606d645542" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2b7806f2deb434076cdee3430e441cd6.png" xmlns="">0KVXqIhFpck-2l84feLPWpQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

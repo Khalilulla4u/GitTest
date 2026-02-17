@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Sign In  Pega Studio Training Web Application",
+  "Type": "App",
+  "Id": "TTh3qKFroUWRz00-s9OS_Q",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/TTh3qKFroUWRz00-s9OS_Q",
+  "Created": "2026-01-21T06:56:31.3660217Z",
+  "Updated": "2026-01-21T06:56:31.3660217Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

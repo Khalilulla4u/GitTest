@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge SHA1 Hash Generator",
+  "Type": "App",
+  "Id": "A9KCWXYBmkSRRnpKCXHJtg",
+  "Reference": "KnSwSwa1NkOX6PhGZIHGeA/A9KCWXYBmkSRRnpKCXHJtg",
+  "Created": "2026-02-10T17:06:08.5184735Z",
+  "Updated": "2026-02-10T17:06:08.5184735Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

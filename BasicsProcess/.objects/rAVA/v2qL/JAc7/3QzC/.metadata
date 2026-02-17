@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Accept",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "3QzCHpjgQ0erTy9xl8Z1Tw",
+  "Reference": "O2ZY4TO2HUaKJeE7OJoAZg/3QzCHpjgQ0erTy9xl8Z1Tw",
+  "ParentRef": "O2ZY4TO2HUaKJeE7OJoAZg/JAc73WWOw022vl_Xj2_EsA",
+  "Created": "2026-01-12T16:05:05.1535739Z",
+  "Updated": "2026-01-12T16:05:05.1535739Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

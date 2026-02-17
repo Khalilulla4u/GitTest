@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Weather forecast and conditions for Rajp(1)",
+  "Type": "Screen",
+  "Id": "Kic9Fn2-vkagGi2OwIlydA",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/Kic9Fn2-vkagGi2OwIlydA",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/EmgaVmzQLkWnfQsN5AXJGw",
+  "Created": "2026-01-27T03:06:19.1797087Z",
+  "Updated": "2026-01-27T03:06:19.1797087Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

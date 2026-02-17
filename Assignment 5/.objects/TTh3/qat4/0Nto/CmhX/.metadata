@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Chai",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "CmhXdVokBEehra67Op24Ng",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/CmhXdVokBEehra67Op24Ng",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/0NtoOH5p9kaesJ_n_ehs3w",
+  "Created": "2026-01-21T11:58:49.1625863Z",
+  "Updated": "2026-01-21T11:58:49.1625863Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

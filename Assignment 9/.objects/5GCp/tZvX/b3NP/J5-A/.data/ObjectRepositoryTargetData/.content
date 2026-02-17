@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1AAjHwYw0U-3kVsUaI3GxA" Reference="FqGCRgIf7ECLWzVLh1H6lQ/J5-Aj6GAm0uJDqqXeSJTzw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" DesignTimeRectangle="424, 477, 883, 110" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='uses_and_benefits' tag='DIV' idx='2' /&gt;" Guid="b4ec0780-2f42-4c2b-9f3d-0d44d0cd60c2" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, TextNative" Version="V4">
+      <imageRef attrName="InformativeScreenshot" originalValue="f5d3987cec208bae6139819ec01d203b.png" xmlns="">0DPdwDKE3lUWsFCPgkFqGoQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

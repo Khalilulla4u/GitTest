@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JsJ8ByolFEizzevvbjBy2Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/home" CVScreenId="d1503c0b-42ba-4e57-a713-33b16eddbb4c" CvTextArea="509, 396, 436, 33" CvTextArgument="ACME Product Search System" CvType="Text" DesignTimeRectangle="512, 395, 911, 34" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl id='title_and_home_link' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl id='title_and_home_link' tag='TABLE' /&gt;&lt;webctrl type='' tag='H1' class='' aaname='ACME Product Search System' check:innerText='ACME Product Search System' /&gt;" Guid="9d54f4f6-dd35-402b-94f2-a6c01e0e0878" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Home | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="81de92de4725837afcbb2adfe465a463.png" xmlns="">0jdR_Hnr7uk2pqRp6awQocA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

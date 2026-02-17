@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Conversations",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "EwLljO1i-kCTeVBL_2aNbw",
+  "Reference": "Ase-LA-cgEahQcu8hef8kg/EwLljO1i-kCTeVBL_2aNbw",
+  "ParentRef": "Ase-LA-cgEahQcu8hef8kg/34Hez7mOlUCVHfKuqrQoGg",
+  "Created": "2026-01-13T04:58:52.9951241Z",
+  "Updated": "2026-01-13T04:58:52.9951241Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

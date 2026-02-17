@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qmgu7LqRekypn7dbQcA5Pw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/NIFTY_50:INDEXNSE" DesignTimeRectangle="541, 528, 98, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Down by 0.95%' css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Down by 0.95%' type='' tag='SPAN' class='NydbP VOXKNe tnNmPe' aaname='' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='0.95%' /&gt;" Guid="4439e8db-73ec-4a6e-a104-eceda5323ad0" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,048.65 (▼0.95%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="320, 449, 197, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='NIFTY 50' aria-role='heading' class='zzDege' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='NIFTY 50' /&gt;" Guid="844e2cfa-374f-45b1-8a9f-00b7538b97e5" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a219f950b79ce3a7492941a0daf5bbb0.png" xmlns="">08ChHdIBblEiwIx5nhYLzWQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

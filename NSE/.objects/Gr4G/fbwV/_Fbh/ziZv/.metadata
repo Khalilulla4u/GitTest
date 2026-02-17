@@ -1,0 +1,14 @@
+﻿{
+  "Name": "25,048.65",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "ziZvpckOkUOTfrYPbvm-VA",
+  "Reference": "pWctpvuqEkeK_SggkQWDug/ziZvpckOkUOTfrYPbvm-VA",
+  "ParentRef": "pWctpvuqEkeK_SggkQWDug/_FbhKF0AMkKdYwzsbwmojw",
+  "Created": "2026-01-25T12:01:21.3829484Z",
+  "Updated": "2026-01-25T12:01:21.3829484Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

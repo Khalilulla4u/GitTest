@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="ya8cl60940mCFdXmBPSfFw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" Selector="&lt;html app='msedge.exe' title='Product Detail | Pega Studio Training Web Application' /&gt;" Url="training.openspan.com/product/detail/1/1" />
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

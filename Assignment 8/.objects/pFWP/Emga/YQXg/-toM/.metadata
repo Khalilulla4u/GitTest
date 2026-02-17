@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Taptapuri",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "-toMzW5pdEmybcxIkxHOfA",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/-toMzW5pdEmybcxIkxHOfA",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/YQXg_HxH5kucRsNodPJcXw",
+  "Created": "2026-01-23T05:56:02.2789542Z",
+  "Updated": "2026-01-23T05:56:02.2789542Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

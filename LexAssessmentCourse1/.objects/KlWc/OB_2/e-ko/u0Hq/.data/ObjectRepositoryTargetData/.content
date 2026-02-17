@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="C3iFoOvFFEyxM53GP3x6ig" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="9d845be0-6fd3-4706-804a-7e92c2bd6edb" CvElementArea="248, 164, 986, 65" CvType="InputBox" DesignTimeRectangle="273, 165, 824, 63" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='APjFqb' tag='TEXTAREA' type='' class='gLFyf' aaname='' check:text='Weather in Chennai, Hyderabad today' /&gt;" Guid="37bf179f-bc39-45b5-96c7-29e933640dab" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in Chennai, Hyderabad today - Google Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="92aeb77c0a6b5122c680c9afcd4532ad.png" xmlns="">0p5oNuOCpHkmYOiWxdpqiGw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">VerifyTypeIntoExecution</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

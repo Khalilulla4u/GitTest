@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Products(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "UPrqeupq0kSnSMJOnjb_xg",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/UPrqeupq0kSnSMJOnjb_xg",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/O5ErW0Q76UutqeGiTLfRdQ",
+  "Created": "2026-01-21T07:57:33.8429936Z",
+  "Updated": "2026-01-21T07:57:33.8429936Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

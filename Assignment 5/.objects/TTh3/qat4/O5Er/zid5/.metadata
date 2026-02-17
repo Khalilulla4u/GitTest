@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sign In",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "zid5DtLsvUafIIXK8fIt8g",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/zid5DtLsvUafIIXK8fIt8g",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/O5ErW0Q76UutqeGiTLfRdQ",
+  "Created": "2026-01-21T07:00:27.153395Z",
+  "Updated": "2026-01-21T07:00:27.153395Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

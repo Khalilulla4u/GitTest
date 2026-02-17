@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Symbol Price Change Cha…",
+  "Type": "Element",
+  "Id": "3v-yFB5y5kGJeQ9JIOtAUA",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/3v-yFB5y5kGJeQ9JIOtAUA",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/R8uhCIPO1ECGO6bysVeRLg",
+  "Created": "2026-01-19T10:47:24.4064582Z",
+  "Updated": "2026-01-19T10:47:24.4064582Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

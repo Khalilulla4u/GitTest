@@ -1,0 +1,14 @@
+﻿{
+  "Name": "10% or more",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "97Lh-RsqM02XvqiDp6_fwQ",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/97Lh-RsqM02XvqiDp6_fwQ",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/2i0WgTUksk-Ph7Blspg4rA",
+  "Created": "2026-01-18T06:12:44.6442654Z",
+  "Updated": "2026-01-18T06:12:44.6442654Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

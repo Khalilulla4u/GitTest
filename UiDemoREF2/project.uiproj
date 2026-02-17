@@ -1,0 +1,6 @@
+{
+  "Name": "UiDemoREF2",
+  "ProjectType": "Process",
+  "Description": "UiDemoREF",
+  "MainFile": "Main.xaml"
+}

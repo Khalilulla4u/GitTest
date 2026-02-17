@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OHqbkj6sXEWcdUOmYNu__A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/a2d49e31992a3679724161c3a9029211ecefeda3e1da24489637a5685ded3fdf" DesignTimeRectangle="411, 428, 985, 50" DesignTimeScaleFactor="1.2499949932098389" ElementType="Container" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl type='' class='Card--cardHeader--AE3k1' tag='HEADER' aaname='' check:innerText='Daily Forecast' /&gt;" Guid="9eb776a5-af8c-4771-a619-22799d0b7b33" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for Tokyo, Tokyo Prefecture, Japan - The Weather Channel | weather.com' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1211, 310, 159, 51" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Next 48 Hours' href='/en-IN/weather/hourbyhour/l/a2d49e31992a3679724161c3a9029211ecefeda3e1da24489637a5685ded3fdf#detailIndex4' tag='A' type='' class='HourlyWeatherCard--forecastButton--Thzre Button--primary--I3yI4' check:innerText='Next 48 hours' /&gt;" Guid="277368c0-707f-49f1-a428-0cdfe01c3508" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="03c631e7bef10f2d258e016e1788cdc4.png" xmlns="">0qGt3bEgjXkyAIF7b8qM_Sg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScrollSearchedElement</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

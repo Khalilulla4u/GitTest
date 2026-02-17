@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Element 'Discount'",
+  "Type": "Element",
+  "Id": "MKGOiUU1iUyvo3aRwV66oQ",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/MKGOiUU1iUyvo3aRwV66oQ",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/2i0WgTUksk-Ph7Blspg4rA",
+  "Created": "2026-01-18T06:12:16.834156Z",
+  "Updated": "2026-01-18T06:12:16.834156Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

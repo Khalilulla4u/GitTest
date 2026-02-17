@@ -1,0 +1,6 @@
+{
+  "Name": "UiDemo-REF-Tabular",
+  "ProjectType": "Process",
+  "Description": "UiDemo-REF-Tabular",
+  "MainFile": "Main.xaml"
+}

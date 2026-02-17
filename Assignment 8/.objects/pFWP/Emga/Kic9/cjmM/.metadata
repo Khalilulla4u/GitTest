@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Location PinChennaiTami…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "cjmMdUNIhU2atQL-Gyr5pA",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/cjmMdUNIhU2atQL-Gyr5pA",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/Kic9Fn2-vkagGi2OwIlydA",
+  "Created": "2026-01-27T04:37:42.488336Z",
+  "Updated": "2026-01-27T04:37:42.488336Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

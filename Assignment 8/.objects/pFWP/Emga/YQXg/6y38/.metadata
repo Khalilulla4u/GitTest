@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT headerSearch_Loca…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "6y38njBxE0qoCDq-2y4YMg",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/6y38njBxE0qoCDq-2y4YMg",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/YQXg_HxH5kucRsNodPJcXw",
+  "Created": "2026-01-23T05:27:44.6542356Z",
+  "Updated": "2026-01-23T05:27:44.6542356Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

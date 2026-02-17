@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XeUBpYHHjkOD6DxrLstQhw" Reference="5JW1LlohLk-zf_nB8sMxiQ/-O_Xa_gYzEK7jBHDS0ECkA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" DesignTimeRectangle="272, 418, 408, 75" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl parentid='wob_wc' tag='DIV' type='' class='UQt4rd' aaname='' /&gt;" Guid="b423d53e-bf17-44b7-a0eb-44a74bccf685" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in Chennai today - Google Search' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f613046df61eb6188a1b6df9f0b4bf89.png" xmlns="">0Dc3gn_bUs02tfmrN3ACEnA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

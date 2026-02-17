@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="P9OcQ8uCh0OEojHudMuE2Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" DesignTimeRectangle="1227, 668, 51, 23" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl class='TwcSunChart--dateValue--TzXBr' tag='P' /&gt;" FuzzySelectorArgument="&lt;webctrl class='TwcSunChart--dateValue--TzXBr' tag='P' type='' /&gt;" Guid="6a0b529e-fc35-4e1d-a8a5-0a36c77157c6" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1197, 664, 30, 31" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl name='sunrise' tag='svg' type='' class='TwcSunChart--sunIcon--0mWQU Icon--icon--ySD-o' aaname='       ' check:text='Sunrise' /&gt;" Guid="ad397539-b8b8-4e8e-993d-f5f414b902b6" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="888178021fa7be8b0f35af11f1c7f65a.png" xmlns="">0zPqRnKZmFkSOrtVfVJP2vA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

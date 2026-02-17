@@ -1,0 +1,9 @@
+CityName: Delhi 
+
+Temperature: 2373°C°C°F 
+
+Precipitation: 0% 
+
+Humidity: 55% 
+
+Wind Speed: 11 km/h 7 mph

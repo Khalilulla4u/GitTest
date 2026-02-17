@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge BTCINR 8,096,770.97 (▼0.79%)  Google Fin",
+  "Type": "Screen",
+  "Id": "7r1XnKuL3UmrqFge0JoFzg",
+  "Reference": "pWctpvuqEkeK_SggkQWDug/7r1XnKuL3UmrqFge0JoFzg",
+  "ParentRef": "pWctpvuqEkeK_SggkQWDug/-5rBKgQOsUuHi08nAXcwDw",
+  "Created": "2026-01-25T12:14:21.3579595Z",
+  "Updated": "2026-01-25T12:14:21.3579595Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

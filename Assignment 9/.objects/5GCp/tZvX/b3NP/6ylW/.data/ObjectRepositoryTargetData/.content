@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0p9wQON-CU6sDfj_IHycvQ" Reference="FqGCRgIf7ECLWzVLh1H6lQ/6ylW_Dz4NkS82-uTkS7q4A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com" CVScreenId="4df0ad8d-6dd7-401b-879a-b42942f2a45f" DesignTimeRectangle="449, 270, 689, 53" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' /&gt;" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl id='search-medicine' tag='INPUT' type='text' class='Search__searchInput__kTMfA' placeholder='Search for Medicines and Health Products' aaname='Search for Medicines and Health Products' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3b24cb2b-80aa-4ca6-bdc0-81279f3673fa" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1149, 284, 24, 25" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl parentid='app' src='https://assets.1mg.com/pwa-app/production/dweb/2.0.3/static/images/svgs/icons/search_18.svg' tag='IMG' type='' class='' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:src='fuzzy' fuzzylevel:src='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3a2cf777-bd4c-4a13-a693-6cef032c866f" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="31199eef224f0ac4d1789e7fc8ac2068.png" xmlns="">0sZNHrLd6lUqfC77XS9H79A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

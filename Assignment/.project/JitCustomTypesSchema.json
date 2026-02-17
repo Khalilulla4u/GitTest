@@ -1,0 +1,63 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_3",
+        "hash": "NExtractDataGeneric`1_3|DataTable|fy9d361xs9Zq7w8mz7PZuafBcIYPbxKrJvBcFs4rv2Q",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Symbol",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Price",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Change",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Change %",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Currency",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Market Time",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Volume",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Market Cap",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Day Range",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "52 Wk Range",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_3|DataTable|BTh5eq5XhsEh2kauF7uGz7wsaDWIg7ZkoJP8QsjZ8w",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    }
+  ]
+}

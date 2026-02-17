@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Cryptocurrency – Google Finance",
+  "Type": "App",
+  "Id": "584fzB9GIEChmrrVTOzoMg",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/584fzB9GIEChmrrVTOzoMg",
+  "Created": "2026-01-24T13:12:43.1073692Z",
+  "Updated": "2026-01-24T13:12:43.1073692Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

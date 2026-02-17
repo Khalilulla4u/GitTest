@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Open link in new tab",
+  "Type": "Element",
+  "Id": "HwDMATuQh0KngyoffGo8pg",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/HwDMATuQh0KngyoffGo8pg",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-30T10:34:07.2171681Z",
+  "Updated": "2026-01-30T10:34:07.2171681Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

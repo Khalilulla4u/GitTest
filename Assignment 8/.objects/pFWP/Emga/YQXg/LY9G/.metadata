@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Morning14° Foggy Fog--A…",
+  "Type": "Element",
+  "Id": "LY9Gr1Wq-0uiaRkvktqEwQ",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/LY9Gr1Wq-0uiaRkvktqEwQ",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/YQXg_HxH5kucRsNodPJcXw",
+  "Created": "2026-01-28T15:56:36.0448387Z",
+  "Updated": "2026-01-28T15:56:36.0448387Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

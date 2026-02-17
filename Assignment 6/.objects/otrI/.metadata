@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Google Finance – Stock-market prices, real-time quotes and business news",
+  "Type": "App",
+  "Id": "otrIUIFj_E-zaVs_dw6PvQ",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/otrIUIFj_E-zaVs_dw6PvQ",
+  "Created": "2026-01-23T15:23:57.4488339Z",
+  "Updated": "2026-01-23T15:23:57.4488339Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

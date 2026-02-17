@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6EsC17TBvkav7WvW-SzAdQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com" CVScreenId="84285a9c-c578-4d45-894c-d5201f8e277b" CvElementArea="287, 207, 946, 53" CvType="InputBox" DesignTimeRectangle="346, 211, 887, 50" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='lNPl8b' placeholder='Search for Products, Brands and More' aaname='Search for Products, Brands and More' /&gt;" Guid="bfe0eb93-8339-49ed-8565-8db3452e7acc" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Shopping India Mobile, Cameras, Lifestyle &amp;amp; more Online @ Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0d40204f7e206aeb08ebd973ffcd9afa.png" xmlns="">0kHucb26m4kq1tlNQZQ34vA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

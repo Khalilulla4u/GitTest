@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Sign In OpenSpan Training Finance Web Application",
+  "Type": "App",
+  "Id": "x-nRUPNxvkypFLv1kFBGkA",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/x-nRUPNxvkypFLv1kFBGkA",
+  "Created": "2026-01-18T07:44:21.9856284Z",
+  "Updated": "2026-01-18T07:44:21.9856284Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

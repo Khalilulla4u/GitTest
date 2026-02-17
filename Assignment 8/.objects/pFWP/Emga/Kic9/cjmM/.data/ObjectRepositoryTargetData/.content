@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OGcmV_2CT0-J-APaWSfA4Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" DesignTimeRectangle="706, 206, 520, 65" DesignTimeScaleFactor="1.2499949932098389" ElementType="Button" FullSelectorArgument="&lt;webctrl aria-role='option' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-role='option' tag='BUTTON' type='button' class='Button--default--osTe5 ListItem--listItem--UuEqg SearchedLocations--ListboxOption--ZSbqb' aaname='Location Pin ChennaiTamil Nadu   Favorite Star     Save Location' check:innerText='Chennai&amp;#xA;Tamil Nadu' /&gt;" Guid="3fe75c29-a740-4b29-826a-64be96576680" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="761, 214, 287, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='SearchedLocations--shortName--BBFCA' tag='SPAN' type='' aaname='Chennai' check:innerText='Chennai' /&gt;" Guid="88aa22ff-c3d6-4183-9375-77cb5fc2d977" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="58b5861b7e68da4a1090d728e375924d.png" xmlns="">0BAf6gWMmpEOYU0tlNx646g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

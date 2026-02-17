@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Delhi",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "l9YQoZXLPEOrU1fZkWOm6A",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/l9YQoZXLPEOrU1fZkWOm6A",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/xCS5bdGMMUSreXv25awyMg",
+  "Created": "2026-01-21T05:55:45.8259692Z",
+  "Updated": "2026-01-21T05:55:45.8259692Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT ybar-sbq",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "GJWmnFvDBkG6ub_9J3AV_w",
+  "Reference": "MNK2QdPPK0K6YXwZdTuPfA/GJWmnFvDBkG6ub_9J3AV_w",
+  "ParentRef": "MNK2QdPPK0K6YXwZdTuPfA/IMm7xQNGFkmSfuMJs4on7w",
+  "Created": "2026-02-07T07:10:23.5917374Z",
+  "Updated": "2026-02-07T07:10:23.5917374Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

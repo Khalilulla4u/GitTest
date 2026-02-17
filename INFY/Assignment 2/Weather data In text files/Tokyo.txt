@@ -1,0 +1,9 @@
+CityName: Tokyo 
+
+Temperature: 236°C°C°F 
+
+Precipitation: 90% 
+
+Humidity: 83% 
+
+Wind Speed: 5 km/h 3 mph

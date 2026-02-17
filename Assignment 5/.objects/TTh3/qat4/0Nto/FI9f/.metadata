@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Steeleye Stout",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "FI9f9sLczkKCHRRVp_DmGw",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/FI9f9sLczkKCHRRVp_DmGw",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/0NtoOH5p9kaesJ_n_ehs3w",
+  "Created": "2026-01-21T13:02:52.647248Z",
+  "Updated": "2026-01-21T13:02:52.647248Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

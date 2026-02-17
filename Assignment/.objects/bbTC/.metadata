@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Customers  OpenSpan Training",
+  "Type": "App",
+  "Id": "bbTC8B9klkywGHH44mkHbQ",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/bbTC8B9klkywGHH44mkHbQ",
+  "Created": "2026-01-19T16:11:16.7535511Z",
+  "Updated": "2026-01-19T16:11:16.7535511Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

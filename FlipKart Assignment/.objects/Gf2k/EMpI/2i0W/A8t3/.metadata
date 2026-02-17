@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Element '10% or more'",
+  "Type": "Element",
+  "Id": "A8t3YEB_N0KKEb9wVntchA",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/A8t3YEB_N0KKEb9wVntchA",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/2i0WgTUksk-Ph7Blspg4rA",
+  "Created": "2026-01-19T04:28:02.4951934Z",
+  "Updated": "2026-01-19T04:28:02.4951934Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+CityName: Miami 
+
+Temperature: 1355°C°C°F 
+
+Precipitation: 0% 
+
+Humidity: 89% 
+
+Wind Speed: 18 km/h 11 mph

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Infosys Ltd",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "aVPArG0MrESj3igb_j6G1g",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/aVPArG0MrESj3igb_j6G1g",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/BW2uTDK9eEmElFnXfgHj4w",
+  "Created": "2026-01-23T16:43:07.2720248Z",
+  "Updated": "2026-01-23T16:43:07.2720248Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

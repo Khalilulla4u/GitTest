@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="j1jgK00cwkK4Rbxd7Q8MoA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/customers" CVScreenId="fd87af43-e81e-40d0-8554-53d7d88f60d8" CvElementArea="1102, 449, 330, 44" CvType="InputBox" DesignTimeRectangle="1105, 451, 326, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='street_address' tag='INPUT' type='text' class='input_long_size' aaname='Street Address' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="1fc5c31f-0588-447e-a7ae-45a24dab4e77" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customers | OpenSpan Training' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fd87af43-e81e-40d0-8554-53d7d88f60d8" CvTextArea="1103, 434, 100, 15" CvTextArgument="Street Address" CvType="Text" DesignTimeRectangle="1104, 434, 325, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Street Address' parentid='form1' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Street Address' parentid='form1' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Street Address' /&gt;" Guid="15a224ac-85f1-4e05-b032-6a61ab19934d" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6b334c4ea3aab54e7307cb7bdd6ebb7e.png" xmlns="">0koeOzPlcFky2A2x69V-3nQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

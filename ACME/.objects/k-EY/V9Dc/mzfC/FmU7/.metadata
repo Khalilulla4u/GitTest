@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Next",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "FmU7yrtfRkyNJxVBaBWY2g",
+  "Reference": "UBaS5MUs4UGDCXGEM8Oxww/FmU7yrtfRkyNJxVBaBWY2g",
+  "ParentRef": "UBaS5MUs4UGDCXGEM8Oxww/mzfCLgQ-P0SazKcK-D0Xug",
+  "Created": "2026-02-04T14:36:04.0407837Z",
+  "Updated": "2026-02-04T14:36:04.0407837Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

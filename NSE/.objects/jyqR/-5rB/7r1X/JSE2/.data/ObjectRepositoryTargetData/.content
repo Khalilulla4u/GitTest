@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tsgX1CoLCECJqaMlCjl52Q" Reference="pWctpvuqEkeK_SggkQWDug/JSE2HDW730i3g54_MAY_GQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/BTC-INR" CVScreenId="68035308-41cb-4889-bf6a-7581a9c850a8" CvElementArea="585, 525, 104, 45" CvTextArea="600, 537, 78, 19" CvTextArgument="J0.47%" CvType="Button" DesignTimeRectangle="589, 528, 99, 40" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl aria-label='Down by 0.47%' tag='SPAN' type='' class='NydbP VOXKNe tnNmPe' aaname='' check:innerText='0.47%' /&gt;" Guid="0df7cfae-9891-4c23-b80d-5aacb62e14bf" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BTC/INR 8,122,838.40 (▼0.47%) | Google Finance' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="20a8b594c488e1f3a85114ea931fdd79.png" xmlns="">0Wzg8K0_9UUq9sFuAb4m-mw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

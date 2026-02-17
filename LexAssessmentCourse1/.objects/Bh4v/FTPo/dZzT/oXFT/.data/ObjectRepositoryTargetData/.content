@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HFBqLIKSxEWYcMDhxivFhQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" CVScreenId="298810c1-90e1-4208-9247-6ea57ce9fb2d" CvElementArea="37, 958, 23, 23" CvType="CheckBox" DesignTimeRectangle="41, 953, 16, 16" DesignTimeScaleFactor="1.2499949932098389" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl class='UXWKAE' aaname='' tag='INPUT' type='checkbox' /&gt;" Guid="02f2c093-f481-4b98-9fcb-aef04ffa5690" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Spiritual Books- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="298810c1-90e1-4208-9247-6ea57ce9fb2d" CvTextArea="71, 960, 97, 16" CvTextArgument="4 &amp; above" CvType="Text" DesignTimeRectangle="41, 953, 298, 32" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' class='BMOCJ3 StZidb' tag='LABEL' aaname='' check:innerText='4★ &amp;amp; above' /&gt;" Guid="3c661459-dfd9-4b7b-baea-43dacd87a733" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="984d01a84968f6e179b7f130dc70485a.png" xmlns="">0FtZiim__-0aYogM2I3IDOg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

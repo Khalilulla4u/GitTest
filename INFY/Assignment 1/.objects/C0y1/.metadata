@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+  "Type": "App",
+  "Id": "C0y1TrAZREu_FDTAI8AXhA",
+  "Reference": "MNK2QdPPK0K6YXwZdTuPfA/C0y1TrAZREu_FDTAI8AXhA",
+  "Created": "2026-02-07T07:05:24.5868216Z",
+  "Updated": "2026-02-07T07:05:24.5868216Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

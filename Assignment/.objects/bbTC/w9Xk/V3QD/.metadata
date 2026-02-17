@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Sign In OpenSpan Training Finance Web Ap(1)",
+  "Type": "Screen",
+  "Id": "V3QDpSf-F0-7sXkXwRML0Q",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/V3QDpSf-F0-7sXkXwRML0Q",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/w9Xkz1Qq-E6bY1qW5jGDsg",
+  "Created": "2026-01-21T04:19:45.1270641Z",
+  "Updated": "2026-01-21T04:19:45.1270641Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

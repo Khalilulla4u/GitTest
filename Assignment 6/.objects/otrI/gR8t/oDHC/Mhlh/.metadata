@@ -1,0 +1,13 @@
+﻿{
+  "Name": "8.96%",
+  "Type": "Element",
+  "Id": "Mhlh4ryyKkiHxSB2X6EuMw",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/Mhlh4ryyKkiHxSB2X6EuMw",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/oDHCb8HODkGUR2vH3ZZdQA",
+  "Created": "2026-01-24T11:26:09.5410571Z",
+  "Updated": "2026-01-24T11:26:09.5410571Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Search for Products, Br…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "JpvS_dY__02fPcCp6HsuZA",
+  "Reference": "5JW1LlohLk-zf_nB8sMxiQ/JpvS_dY__02fPcCp6HsuZA",
+  "ParentRef": "5JW1LlohLk-zf_nB8sMxiQ/dZzTASbKm0CJyiNU50Zohw",
+  "Created": "2026-01-15T14:27:41.3181005Z",
+  "Updated": "2026-01-15T14:27:41.3181005Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="pus1xw1N4U6z6ZiKD10CuQ" Reference="phkfAf-E20OZYyXqLSlneQ/eitnpJkTSUOy_kF-w18YZQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="lex.infosysapps.com/web/en/viewer/pdf/lex_auth_013526247639785472194" CVScreenId="ab7957f8-1f3a-40ed-8bfb-27962fb1a282" DesignTimeRectangle="443, 541, 63, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;button&amp;gt;span' idx='3' isleaf='1' tag='SPAN' /&gt;" Guid="44a11355-bff5-4e9b-992d-80d6537244c1" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,342.75 (▲0.66%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="64106eff2d99cb9c361903f78186480d.png" xmlns="">0paJMtKsFwUic-oOABbw5ug</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Problem Statement of Assignment 10 - Vie",
+  "Type": "Screen",
+  "Id": "Ai-spiJdhkK80tdGouOnhw",
+  "Reference": "UBaS5MUs4UGDCXGEM8Oxww/Ai-spiJdhkK80tdGouOnhw",
+  "ParentRef": "UBaS5MUs4UGDCXGEM8Oxww/urKSymvwqk-6LxhE6HS2oQ",
+  "Created": "2026-02-08T14:41:51.5795622Z",
+  "Updated": "2026-02-08T14:41:51.5795622Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

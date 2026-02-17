@@ -1,0 +1,9 @@
+Company Name: INFY , Company Stock: +0.04
+
+Company Name: TSLA , Company Stock: +13.90
+
+Company Name: BHEL.NS , Company Stock: -2.30
+
+Company Name: MRNA , Company Stock: +0.14
+
+Company Name: QCOM , Company Stock: +1.04

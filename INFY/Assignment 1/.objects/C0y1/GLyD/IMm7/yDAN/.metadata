@@ -1,0 +1,14 @@
+﻿{
+  "Name": "BUTTON ybar-search",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "yDANJXFfwUau5o5WvagwDQ",
+  "Reference": "MNK2QdPPK0K6YXwZdTuPfA/yDANJXFfwUau5o5WvagwDQ",
+  "ParentRef": "MNK2QdPPK0K6YXwZdTuPfA/IMm7xQNGFkmSfuMJs4on7w",
+  "Created": "2026-02-07T09:44:19.1645486Z",
+  "Updated": "2026-02-07T09:44:19.1645486Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

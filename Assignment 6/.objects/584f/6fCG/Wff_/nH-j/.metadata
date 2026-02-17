@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Binance Coin to Indian …",
+  "Type": "Element",
+  "Id": "nH-jz1U4pEOV53OiJ4xNAQ",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/nH-jz1U4pEOV53OiJ4xNAQ",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/Wff_WZsoBkGHJUJKJ7wixw",
+  "Created": "2026-01-26T14:59:20.3481184Z",
+  "Updated": "2026-01-26T14:59:20.3481184Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

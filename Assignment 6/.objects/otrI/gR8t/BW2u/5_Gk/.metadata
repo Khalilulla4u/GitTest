@@ -1,0 +1,14 @@
+﻿{
+  "Name": "HomeKONMY • OTCMKTS",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "5_GkBdiCgEqrfDtP5_KfEA",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/5_GkBdiCgEqrfDtP5_KfEA",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/BW2uTDK9eEmElFnXfgHj4w",
+  "Created": "2026-01-23T15:43:44.8673929Z",
+  "Updated": "2026-01-23T15:43:44.8673929Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

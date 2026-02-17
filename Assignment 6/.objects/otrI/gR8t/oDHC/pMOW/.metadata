@@ -1,0 +1,13 @@
+﻿{
+  "Name": "MAX(1)",
+  "Type": "Element",
+  "Id": "pMOWcDod90C9f08accvkcg",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/pMOWcDod90C9f08accvkcg",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/oDHCb8HODkGUR2vH3ZZdQA",
+  "Created": "2026-01-24T12:56:07.5791534Z",
+  "Updated": "2026-01-24T12:56:07.5791534Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

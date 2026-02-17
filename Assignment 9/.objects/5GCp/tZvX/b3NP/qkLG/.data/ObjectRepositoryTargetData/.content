@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sTZfnQEQT0ORa-7yhIk2mQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com/search/all" DesignTimeRectangle="417, 672, 248, 23" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Dolo 650 Tablet' parentid='app' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='app' tag='DIV' type='' class='smallSemiBold textPrimary marginTop-4 VerticalProductTile__header__z1Knt VerticalProductTile__htmlNodeWrapper__YlJIR' /&gt;" Guid="df0d1858-eb08-4bf7-9ecd-24089950afff" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Online Pharmacy India | Buy Medicines from India&amp;apos;s Trusted Medicine Store: 1mg.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="417, 510, 248, 145" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl aaname='Dolo 650 Tablet' parentid='app' tag='IMG' type='' class='VerticalProductTile__image__AbpJ7  ImageLoader__img-loaded__nP9UD' /&gt;" Guid="5d91b1d3-84f0-4aca-b456-b72b5d240c05" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5da41511ec60b2a38d6072eba0480010.png" xmlns="">0Sq1r2tmnz0epQlcadlGoeQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

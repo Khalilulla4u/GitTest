@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Google(1)",
+  "Type": "App",
+  "Id": "pe818QMHQk6FyZ42OKCanQ",
+  "Reference": "Ase-LA-cgEahQcu8hef8kg/pe818QMHQk6FyZ42OKCanQ",
+  "Created": "2026-01-15T08:56:36.1039383Z",
+  "Updated": "2026-01-15T08:56:36.1039383Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

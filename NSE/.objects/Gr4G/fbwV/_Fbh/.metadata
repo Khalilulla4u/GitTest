@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge NSE - National Stock Exchange of India L",
+  "Type": "Screen",
+  "Id": "_FbhKF0AMkKdYwzsbwmojw",
+  "Reference": "pWctpvuqEkeK_SggkQWDug/_FbhKF0AMkKdYwzsbwmojw",
+  "ParentRef": "pWctpvuqEkeK_SggkQWDug/fbwVzfB5R0uu0zf0pzDjzA",
+  "Created": "2026-01-25T12:00:07.874845Z",
+  "Updated": "2026-01-25T12:00:07.874845Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

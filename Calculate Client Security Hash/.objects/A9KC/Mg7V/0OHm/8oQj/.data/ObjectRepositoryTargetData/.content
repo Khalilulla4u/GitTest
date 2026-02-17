@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kMCn5w3ayk2qPhaXtBsDYQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="md5hashgenerator.com/sha1-generator.php" DesignTimeRectangle="188, 265, 390, 21" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;strong' tag='STRONG' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' tag='STRONG' class='' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="5d407e2b-4189-42de-ae37-941fa0220900" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SHA1 Hash Generator' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="80, 244, 1297, 75" FuzzySelectorArgument="&lt;webctrl class='box-content' tag='DIV' type='' aaname=' Your Hash: ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Your Hash: 961a65e1b70b435c68eb14841e50706f0123859f' /&gt;" Guid="861b7274-fc3c-4c04-aad3-d1e4bda2ef6c" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5e4bad8304e637374abfa644edd400c4.jpg" xmlns="">0yYxzSNdCNkKajC1hbTZTJA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

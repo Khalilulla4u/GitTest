@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Invoice  OpenSpan Training",
+  "Type": "Screen",
+  "Id": "zc9zJgur-E6-lvgw-85qgw",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/zc9zJgur-E6-lvgw-85qgw",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/w9Xkz1Qq-E6bY1qW5jGDsg",
+  "Created": "2026-01-19T16:44:26.3370746Z",
+  "Updated": "2026-01-19T16:44:26.3370746Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

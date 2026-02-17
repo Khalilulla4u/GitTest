@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gtkOHfgQB0WsJ9F9BrGIjw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com/search/all" DesignTimeRectangle="44, 31, 555, 48" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Open link in new tab' role='menu item' /&gt;" Guid="1bac27c2-d892-4af7-80e4-5bd57ea436eb" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' idx='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="607beb2c16e605dd54000ed0e0c3971f.png" xmlns="">0dDLb9Q1LSEuQWUVL9Vyw6g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Account Number",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "I3C6pSky40OZxHPqUouO1g",
+  "Reference": "UBaS5MUs4UGDCXGEM8Oxww/I3C6pSky40OZxHPqUouO1g",
+  "ParentRef": "UBaS5MUs4UGDCXGEM8Oxww/mzfCLgQ-P0SazKcK-D0Xug",
+  "Created": "2026-02-04T14:26:14.0706647Z",
+  "Updated": "2026-02-04T14:26:14.0706647Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

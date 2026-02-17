@@ -1,0 +1,13 @@
+﻿{
+  "Name": "In Pain reliefDolo 650 …",
+  "Type": "Element",
+  "Id": "EZAK2_IxDEGKRzKAXE4c6g",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/EZAK2_IxDEGKRzKAXE4c6g",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-27T15:39:06.2984209Z",
+  "Updated": "2026-01-27T15:39:06.2984209Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

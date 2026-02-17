@@ -1,0 +1,13 @@
+﻿{
+  "Name": "HighLow",
+  "Type": "Element",
+  "Id": "8XSTpITmoU-KWZyv9u-dpA",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/8XSTpITmoU-KWZyv9u-dpA",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/Kic9Fn2-vkagGi2OwIlydA",
+  "Created": "2026-01-27T05:27:07.0384359Z",
+  "Updated": "2026-01-27T05:27:07.0384359Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

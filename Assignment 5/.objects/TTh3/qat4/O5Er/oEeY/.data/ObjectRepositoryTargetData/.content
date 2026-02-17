@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="skclpMdBX0m_5kLvpX3Ugw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/home" DesignTimeRectangle="17, 131, 0, 0" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='product_menu' tag='A' /&gt;" Guid="c40cfe75-8e82-4c63-909a-dc4bdec388ef" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Home | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="936, 218, 98, 33" Guid="7ef1a7f0-68a9-40b3-b942-40c7cf21cc0c" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAGIAAAAhCAYAAAAiaX7MAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAHASURBVGhD7ZbBlYMgEIapJZekF69JJx5zTQu5e7eBNJAGsjVsAdsA+9QAMowsPB0zb99/+A7CIDAfjJqv7x8LPo+hDeAzQIQSIEIJEKEEiFACRCihUERvG2Os4Tjd7COJ34qXbU/DPEfbPmnf/2K9CFEZgiKeN3sQW3c9lSIu9j5vHzYztgskakRIRHcRPkD1rBPhE2Vs08Vx7fX4vjFhzP0c36TD9UXmCe+b+nsiglvHgiyXbMe559v92tP17SlqnYjkRjAlbNxMnGA2QbmY5P1/iGCS7edi+gYRiYT5mCQf21MpYgF/ckJcdNr95mfJohLpMzuuREQQGtZAxjGlyYlwt2Nv1ouIToyLi8vE412maClymx/bXXKi99Ekl4jgYgiMiKWbkowVolJEZnOZuO1FzEXTNn4NEZwI2ufgYgTYRURaYphSRJ/ZceFm+tOaxORKE5krm2QqWJZ9ROQ+xFUf65IY5lQ7XOK99Immy7w3K2s7dhIxQf9MaKmiiU5/X+dz5GIYGVFC6TzTOuj6lvYhQaEIIA1EKAEilAARSoAIJUCEEiBCCRChBIhQAkQoASKUABFKgAglQIQSIEIJv5cwVF3V/S9jAAAAAElFTkSuQmCC" SearchSteps="Image" TargetType="ImageBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9c28ceed132fc65a3412be8bfcfa28ef.png" xmlns="">0iIwwnwpu5Uq0Qby4wW1w9Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

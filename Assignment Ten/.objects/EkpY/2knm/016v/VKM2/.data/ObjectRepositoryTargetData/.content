@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vJZ9l4LlkUiiFTq_3GYtTw" Reference="o_cUNwRF20ivaznhW4vkaA/VKM2D3bBp0CoBvIOkAdarg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/108831377" CVScreenId="7c3ce036-0da7-4d48-b64f-a0e7f2f14e0f" CvTextArea="926, 617, 88, 18" CvTextArgument="108831377" CvType="Text" DesignTimeRectangle="926, 617, 88, 16" DesignTimeScaleFactor="1.5" ElementType="Text" Guid="db4425df-bbcf-4c76-b9b5-d935366e6b4b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7c3ce036-0da7-4d48-b64f-a0e7f2f14e0f" CvTextArea="875, 618, 46, 16" CvTextArgument="WIID:" CvType="Text" DesignTimeRectangle="877, 617, 45, 20" FuzzySelectorArgument="&lt;webctrl type='' tag='B' class='' aaname='WIID:' check:innerText='WIID:' /&gt;" Guid="e4d8042f-2f1a-4948-a29c-a8ae7dd12fb7" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6b3107168d02b6d480f54e544a87d563.png" xmlns="">0zjeA0jZ77UC_yeV_0ObgzA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

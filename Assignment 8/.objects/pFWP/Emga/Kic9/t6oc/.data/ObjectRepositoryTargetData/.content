@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HJeW2EzrXU-SAsFi_VszFw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" DesignTimeRectangle="761, 214, 287, 28" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl class='SearchedLocations--shortName--BBFCA' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl class='SearchedLocations--shortName--BBFCA' tag='SPAN' type='' aaname='New Delhi' check:innerText='New Delhi' /&gt;" Guid="3d7adfd1-fd16-46a5-b3d4-3ec448cd2295" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="706, 146, 520, 60" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='headerSearch_LocationSearch_input' tag='INPUT' type='text' class='SearchInput--InputField--KQ3i+ Search--inputClass--XYtnA HeaderLargeScreen--searchInputClass--wjW3e' placeholder='Search City or Postcode' aaname='Search City or Postcode' /&gt;" Guid="95c0f76d-8be9-4ed4-ae72-66cca8525498" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="02f1bdf6290fc5efca9c127b866b930d.png" xmlns="">0Ja2IlTKCsUCq0GpG-1-0lA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

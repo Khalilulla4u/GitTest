@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="c5oeSsT0GE6ZQ2ubclbuJw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/home" DesignTimeRectangle="1481, 215, 38, 20" DesignTimeScaleFactor="1.2499949932098389" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='profile_menu' tag='IMG' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='profile_menu' tag='IMG' type='' class='' aaname='Settings' /&gt;" Guid="f3dadf7e-7d67-4139-a41c-33d4a79597a9" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Home | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="488aa487563b357c91752398989ab172.png" xmlns="">0A68HpX7F4EKYRhzxLxgJhg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Hover</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

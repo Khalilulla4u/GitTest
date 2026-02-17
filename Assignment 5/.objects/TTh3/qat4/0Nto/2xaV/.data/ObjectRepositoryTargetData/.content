@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lO9RRLPo-0OsbHQB2eTzkw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/detail/1/1" DesignTimeRectangle="409, 297, 1124, 602" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl class='content' parentid='load_content' tag='DIV' /&gt;" Guid="ac66dd95-32d1-48c0-8ff0-31bf8408f6fa" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Product Detail | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4dff942f9c0aebb87a6c8aa9683461bc.png" xmlns="">0biTl0gh-I0Ou7bHhNBzvPg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

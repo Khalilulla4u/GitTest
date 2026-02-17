@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sXPDErWGIkukLu6vNK_g5g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance" CVScreenId="54f67783-ef53-4627-95e7-25c36d4596b0" DesignTimeRectangle="683, 358, 620, 75" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" FuzzyAccuracy="0.9" FuzzySelectorArgument="&lt;webctrl aria-label='Search for stocks, ETFs and more' class='Ax4B8 ZAGvjd' aaname='' tag='INPUT' type='text' /&gt;" Guid="5662c55f-8bba-4dd9-a08e-5d2b53cf768b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Google Finance – Stock-market prices, real-time quotes and business news' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="54f67783-ef53-4627-95e7-25c36d4596b0" DesignTimeRectangle="641, 380, 30, 30" ElementType="Icon" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl type='' class=' NMm5M' tag='svg' aaname='' /&gt;" Guid="3b055f8a-f88f-4d7d-9c62-2b9694b64fce" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d334214f83b665ad01a5ca938f5e0f7b.png" xmlns="">0GVGQ-o39kUiWVEfUDMdjCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Infosys Limited (INFY)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "NCYQAF12QECuZ_kRg0u8Lg",
+  "Reference": "Ase-LA-cgEahQcu8hef8kg/NCYQAF12QECuZ_kRg0u8Lg",
+  "ParentRef": "Ase-LA-cgEahQcu8hef8kg/34Hez7mOlUCVHfKuqrQoGg",
+  "Created": "2026-01-13T04:58:05.9908158Z",
+  "Updated": "2026-01-13T04:58:05.9908158Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

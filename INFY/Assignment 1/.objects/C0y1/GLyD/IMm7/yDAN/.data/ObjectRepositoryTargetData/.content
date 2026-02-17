@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1WtKaPOvyECGuCnUk-Pf3Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="finance.yahoo.com/markets/stocks/most-active" CVScreenId="fefaac4f-ce9f-4007-98a1-e12809a0770e" DesignTimeRectangle="934, 518, 90, 50" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ybar-search' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ybar-search' tag='BUTTON' type='submit' class='rapid-noclick-resp _yb_xm1rg8 finsrch-btn' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="87fa83ff-d8fb-412b-ac3b-0735f9499f87" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Most Active Stocks: US stocks with the highest trading volume today - Yahoo Finance' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fefaac4f-ce9f-4007-98a1-e12809a0770e" DesignTimeRectangle="249, 518, 775, 50" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='ybar-sbq' tag='INPUT' /&gt;" Guid="15e362e7-ba4d-47aa-9705-ec2cd1725c09" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="040a1b20c0e4af4fbc02a7c1a6a93421.png" xmlns="">0VjtGuPqbvEOTF__p1ABahQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

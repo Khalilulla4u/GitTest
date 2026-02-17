@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nPHnpLeCKkSjNkrGU1GCag" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" DesignTimeRectangle="431, 466, 333, 33" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl class='CurrentConditions--phraseValue---VS-k' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl class='CurrentConditions--phraseValue---VS-k' tag='DIV' type='' /&gt;" Guid="fe33f28a-d626-4f13-bb12-d18333e870ab" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="431, 505, 333, 33" FuzzySelectorArgument="&lt;webctrl aaname='Day  • Night ' tag='DIV' type='' class='CurrentConditions--tempHiLoValue--Og9IG' check:innerText='Day 17° • Night 8°' /&gt;" Guid="04db6872-e7c5-4fa2-9432-3707f9937017" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7f402a48c00ea7ffa8151621d4a501ae.png" xmlns="">0zVWsWzVeDUaid8RVqCxoKQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

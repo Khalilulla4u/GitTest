@@ -1,0 +1,433 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Google_Crypto" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="Google_Crypto_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Reflection</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Google_Crypto" sap:VirtualizedContainerService.HintSize="1192,4867.333333333333" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="740,4844.666666666667" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+      <ueab:ExcelProcessScopeX.Body>
+        <ActivityAction x:TypeArguments="ui:IExcelProcess">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="706,4734.666666666667" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="StockPrice" />
+              <Variable x:TypeArguments="x:String" Name="CompanyList" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="672,4674.666666666667" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="Google Finance\ExtractFinancialData1750963302277.xlsx">
+              <ueab:ExcelApplicationCard.Body>
+                <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="638,4371.333333333333" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ueab:ExcelForEachRowX DisplayName="For Each Excel Row" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="604,4311.333333333333" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_1" Range="[Excel.Sheet(&quot;Crypto&quot;)]" SaveAfterEachRow="False">
+                      <ueab:ExcelForEachRowX.Body>
+                        <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                          <ActivityAction.Argument1>
+                            <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow" />
+                          </ActivityAction.Argument1>
+                          <ActivityAction.Argument2>
+                            <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                          </ActivityAction.Argument2>
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="570,4090.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                            <Sequence.Variables>
+                              <Variable x:TypeArguments="x:String" Name="CryptoName" />
+                              <Variable x:TypeArguments="x:String" Name="Currency" />
+                            </Sequence.Variables>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Assign sap:VirtualizedContainerService.HintSize="536,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_1">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:String">[CryptoName]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:String">[CurrentRow("Name").ToString()]</InArgument>
+                              </Assign.Value>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </Assign>
+                            <Assign sap:VirtualizedContainerService.HintSize="536,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_2">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:String">[Currency]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:String">[CurrentRow("Conversion Currency").tostring]</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                            <Sequence sap:VirtualizedContainerService.HintSize="536,3796" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge Google Finance – Stock-market prices, re(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="502,3713.3333333333335" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="932e79f8-5017-4642-8da2-4b56d34124db" Version="V2" WindowResize="Maximize">
+                                <uix:NApplicationCard.Body>
+                                  <ActivityAction x:TypeArguments="x:Object">
+                                    <ActivityAction.Argument>
+                                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                    </ActivityAction.Argument>
+                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,3506.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                                      <Sequence.Variables>
+                                        <Variable x:TypeArguments="x:String" Name="CryptoFullName" />
+                                        <Variable x:TypeArguments="x:String" Name="OneD" />
+                                        <Variable x:TypeArguments="x:String" Name="OneM" />
+                                        <Variable x:TypeArguments="x:String" Name="OneY" />
+                                      </Sequence.Variables>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,244" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" Text="[CryptoName+&quot; &quot;+Currency +&quot;[k(Enter)][k(Enter)]&quot;]" Version="V4">
+                                        <uix:NTypeInto.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/finance/markets/cryptocurrencies" CVScreenId="d2b5bfc4-fdd1-46f4-bf8b-c1d0bff8c3d1" ContentHash="kJpJAOQEAEKS-2FE9keULw" DesignTimeRectangle="629, 209, 670, 57" DesignTimeScaleFactor="1.2499949932098389" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' type='text' /&gt;" Guid="d0e7861b-3b3c-4ddf-82d8-02babba705a4" InformativeScreenshot="1922f86b9249b84603b24eceba5878f9.png" Reference="phkfAf-E20OZYyXqLSlneQ/tp9m43el70aRJ8oj53j3-A" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Cryptocurrency – Google Finance' /&gt;" SearchSteps="Selector" Version="V4">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target DesignTimeRectangle="569, 213, 50, 50" ElementType="Icon" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;button&amp;gt;svg' idx='3' tag='svg' /&gt;" Guid="4212b224-8cd3-432a-a67b-b0b05bf7fd6d" SearchSteps="Selector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NTypeInto.Target>
+                                        <uix:NTypeInto.VerifyOptions>
+                                          <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                            <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                              <InArgument x:TypeArguments="x:Boolean" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          </uix:VerifyExecutionTypeIntoOptions>
+                                        </uix:NTypeInto.VerifyOptions>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NTypeInto>
+                                      <uix:NGetText DisplayName="Get Text 'HomeINFY • NSE'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" TextString="[CryptoFullName]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/finance/quote/BTC-INR" CVScreenId="49babddc-d6dc-4896-a0d9-5969b43a2867" ContentHash="6KTubwo_gU6SD6tfh5OvLA" DesignTimeRectangle="320, 449, 309, 43" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' /&gt;" Guid="8f1f96a9-5a73-47ba-acd7-0b8b493ab014" ImageBase64="" InformativeScreenshot="16b1ff1ee3e273c960b461c90bef0c7b.png" Reference="phkfAf-E20OZYyXqLSlneQ/UG9z4CmB2E2-X38ZojARvg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BTC/INR 8,203,279.79 (▲0.053%) | Google Finance' /&gt;" SearchSteps="Selector" Version="V4">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target CVScreenId="49babddc-d6dc-4896-a0d9-5969b43a2867" DesignTimeRectangle="320, 427, 309, 22" FullSelectorArgument="&lt;webctrl aria-role='heading' class='PdOqHc' tag='DIV' /&gt;" Guid="aaceea1c-9522-4595-b9b0-8c1ff92af24c" SearchSteps="Selector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <uix:NGetText DisplayName="Get Text 'Infosys Ltd'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,57.333333333333336" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" TextString="[StockPrice]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/finance/quote/BTC-INR" ContentHash="xPoraXZkm0KgZB4bUdbeJA" DesignTimeRectangle="320, 523, 275, 55" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' tag='DIV' /&gt;" Guid="ec5b7022-b8f4-4749-9ae9-2cd2bbf20211" ImageBase64="" InformativeScreenshot="ca9a84dada3cf534ba0aed54f2a4b8b7.png" Reference="phkfAf-E20OZYyXqLSlneQ/xqz0hAKpNEWeItkWOv4bbQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BTC/INR 8,206,728.83 (▲0.095%) | Google Finance' /&gt;" SearchSteps="Selector" Version="V4">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target DesignTimeRectangle="320, 449, 309, 43" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' /&gt;" Guid="b81c9c8f-db34-4413-90a4-ab6351b48042" ImageBase64="" SearchSteps="Selector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <uix:NGetText DisplayName="Get Text 'Bitcoin to Indian Rupee'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,139.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_9" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" TextString="[OneD]" Version="V5">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/finance/quote/NIFTY_50:INDEXNSE" CVScreenId="ba2663a0-c355-48db-b750-23a6380a9523" ContentHash="7PoeTaP2OE2r2WytvOCNYw" DesignTimeRectangle="530, 528, 95, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='* by *.*%' css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span' tag='SPAN' /&gt;" Guid="1a993ee1-a405-4d91-994f-42619e4890dc" InformativeScreenshot="69df3e6266d9479238a6cb4170aab224.png" Reference="phkfAf-E20OZYyXqLSlneQ/MEy0mnEdmUauQ4pQ5e2Piw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,175.40 (▲0.51%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target CVScreenId="ba2663a0-c355-48db-b750-23a6380a9523" DesignTimeRectangle="320, 449, 197, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' type='' aaname='NIFTY 50' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='NIFTY 50' /&gt;" Guid="b22d2132-aeac-4e22-9746-93725504ae8d" SearchSteps="FuzzySelector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NGetText.Target>
+                                      </uix:NGetText>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '1 M(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,307.3333333333333" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" Version="V4">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="lex.infosysapps.com/web/en/viewer/pdf/lex_auth_013526247639785472194" CVScreenId="ab7957f8-1f3a-40ed-8bfb-27962fb1a282" ContentHash="pus1xw1N4U6z6ZiKD10CuQ" DesignTimeRectangle="443, 541, 63, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;button&amp;gt;span' idx='3' isleaf='1' tag='SPAN' /&gt;" Guid="44a11355-bff5-4e9b-992d-80d6537244c1" InformativeScreenshot="64106eff2d99cb9c361903f78186480d.png" Reference="phkfAf-E20OZYyXqLSlneQ/eitnpJkTSUOy_kF-w18YZQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,342.75 (▲0.66%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                        <uix:NClick.VerifyOptions>
+                                          <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                            <uix:VerifyExecutionOptions.Retry>
+                                              <InArgument x:TypeArguments="x:Boolean" />
+                                            </uix:VerifyExecutionOptions.Retry>
+                                            <uix:VerifyExecutionOptions.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:VerifyExecutionOptions.Timeout>
+                                          </uix:VerifyExecutionOptions>
+                                        </uix:NClick.VerifyOptions>
+                                      </uix:NClick>
+                                      <uix:NGetText DisplayName="Get Text '4.87%'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,139.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_7" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" TextString="[OneM]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/finance/quote/NIFTY_50:INDEXNSE" ContentHash="rI2M_bH78kajXw0mDmm9ig" DesignTimeRectangle="533, 461, 92, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='* by *.*%' tag='SPAN' idx='17' /&gt;" Guid="3fa4bf30-e119-4c99-9e22-771c2ee58395" InformativeScreenshot="10bc96615b51007d4bcb730f7ea7cd3b.png" Reference="phkfAf-E20OZYyXqLSlneQ/5u7M_3DmSE26QOZCrmBUDg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,175.40 (▲0.51%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None" />
+                                        </uix:NGetText.Target>
+                                      </uix:NGetText>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '1 Y(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,307.3333333333333" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" Version="V4">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/finance/quote/NIFTY_50:INDEXNSE" ContentHash="-yun9dfkqkqkzWzby1v-Zw" DesignTimeRectangle="646, 541, 59, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;button&amp;gt;span' idx='6' isleaf='1' tag='SPAN' /&gt;" Guid="ac7c449f-ad1b-4cd8-ae63-ba9b9afcb7fe" InformativeScreenshot="20dc8744bdcc1d54442a6588c4fa0a66.png" Reference="phkfAf-E20OZYyXqLSlneQ/DFmiVyfPZUS4U1ugHca8gg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,342.75 (▲0.66%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                        <uix:NClick.VerifyOptions>
+                                          <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                            <uix:VerifyExecutionOptions.Retry>
+                                              <InArgument x:TypeArguments="x:Boolean" />
+                                            </uix:VerifyExecutionOptions.Retry>
+                                            <uix:VerifyExecutionOptions.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:VerifyExecutionOptions.Timeout>
+                                          </uix:VerifyExecutionOptions>
+                                        </uix:NClick.VerifyOptions>
+                                      </uix:NClick>
+                                      <uix:NGetText DisplayName="Get Text '8.96%'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,139.33333333333334" sap2010:WorkflowViewState.IdRef="NGetText_8" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" TextString="[OneY]" Version="V4">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/finance/quote/NIFTY_50:INDEXNSE" ContentHash="vlHW6WJHCE-U-H6fwQv2Aw" DesignTimeRectangle="533, 461, 106, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='* by *.*%' tag='SPAN' idx='17' /&gt;" Guid="902042b4-7773-4c14-ab99-1addc4759431" InformativeScreenshot="b4420f46c64b648a1806e39eb4c2bcd5.png" Reference="phkfAf-E20OZYyXqLSlneQ/Mhlh4ryyKkiHxSB2X6EuMw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,175.40 (▲0.51%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None" />
+                                        </uix:NGetText.Target>
+                                      </uix:NGetText>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'MAX'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,307.3333333333333" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" Version="V4">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/finance/quote/BTC-INR" ContentHash="4kItHvPPkk6cr6ZmVeikwg" DesignTimeRectangle="811, 496, 40, 30" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='maxTab' tag='SPAN' /&gt;" Guid="b31d0d3a-0133-4562-94f4-72cd919fad08" ImageBase64="" InformativeScreenshot="70e66a54ee0441b78513a0166eae3d5f.png" Reference="phkfAf-E20OZYyXqLSlneQ/qCMPlmg_cUK1-NZuXLf1vA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BTC/INR 8,204,279.23 (▲0.065%) | Google Finance' /&gt;" SearchSteps="Selector" Version="V4">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target DesignTimeRectangle="811, 502, 40, 18" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='MAX' parentid='maxTab' tag='SPAN' /&gt;" Guid="d4ef4d65-15dc-44a2-ad62-c04549ed878f" ImageBase64="" SearchSteps="Selector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NClick.Target>
+                                        <uix:NClick.VerifyOptions>
+                                          <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                            <uix:VerifyExecutionOptions.Retry>
+                                              <InArgument x:TypeArguments="x:Boolean" />
+                                            </uix:VerifyExecutionOptions.Retry>
+                                            <uix:VerifyExecutionOptions.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:VerifyExecutionOptions.Timeout>
+                                          </uix:VerifyExecutionOptions>
+                                        </uix:NClick.VerifyOptions>
+                                      </uix:NClick>
+                                      <uix:NTakeScreenshot DisplayName="Take Screenshot 'MAX'" FileName="[CurrentRow(&quot;Name&quot;).ToString() &amp; &quot; Max Performance.png&quot;]" FileNameMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,400.6666666666667" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_5" ScopeIdentifier="932e79f8-5017-4642-8da2-4b56d34124db" Version="V4">
+                                        <uix:NTakeScreenshot.SavedTo>
+                                          <OutArgument x:TypeArguments="ue:ExcelValue">[CurrentRow.ByField("Max Performace Graph")]</OutArgument>
+                                        </uix:NTakeScreenshot.SavedTo>
+                                        <uix:NTakeScreenshot.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/finance/quote/BNB-INR" ContentHash="aVUcHfVnM0GvxTFaebvP0Q" DesignTimeRectangle="396, 673, 768, 280" DesignTimeScaleFactor="1.2499949932098389" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' class='' tag='rect' aaname='' /&gt;" Guid="272d385a-c525-4994-9064-73d90e726416" ImageBase64="" InformativeScreenshot="4035f45e25e0a5b5dcd3dff5bfaa796f.png" Reference="phkfAf-E20OZYyXqLSlneQ/pMOWcDod90C9f08accvkcg" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BNB/INR 81,684.0998 (▲0.12%) | Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target DesignTimeRectangle="811, 614, 40, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='MAX' type='' parentid='maxTab' tag='SPAN' class='VfPpkd-jY41G-V67aGc' check:innerText='MAX' /&gt;" Guid="fb5f6b77-4f90-4e1f-86ad-b2268788b8ab" SearchSteps="FuzzySelector" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NTakeScreenshot.Target>
+                                      </uix:NTakeScreenshot>
+                                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="434,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[CryptoFullName+&quot; &quot;+StockPrice]">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </ui:LogMessage>
+                                      <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Conversion Name on Web&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="434,196.66666666666666" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[CryptoFullName]">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </ueab:WriteCellX>
+                                      <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Current Value&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="434,196.66666666666666" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[StockPrice]">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </ueab:WriteCellX>
+                                      <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;1D Gain/Loss&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="434,196.66666666666666" sap2010:WorkflowViewState.IdRef="WriteCellX_3" Value="[OneD]" />
+                                      <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;1M Gain/Loss&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="434,196.66666666666666" sap2010:WorkflowViewState.IdRef="WriteCellX_4" Value="[OneM]" />
+                                      <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;1Y Gain/Loss&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="434,196.66666666666666" sap2010:WorkflowViewState.IdRef="WriteCellX_5" Value="[OneY]" />
+                                      <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Max Performace Graph&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="434,187.33333333333334" sap2010:WorkflowViewState.IdRef="WriteCellX_6" Value="[CurrentRow(&quot;Name&quot;).ToString() &amp; &quot; Max Performance.png&quot;]" />
+                                    </Sequence>
+                                  </ActivityAction>
+                                </uix:NApplicationCard.Body>
+                                <uix:NApplicationCard.OCREngine>
+                                  <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                                    <ActivityFunc.Argument>
+                                      <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                                    </ActivityFunc.Argument>
+                                  </ActivityFunc>
+                                </uix:NApplicationCard.OCREngine>
+                                <uix:NApplicationCard.TargetApp>
+                                  <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="JhZzkRRTOUq7AAq1joV8pg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAKBSURBVFhH7ZbPa9NgGMcrtDmoTN3BQ1KLiCdhpzUdDBShm1Nk82CynQaePAt5YztEzFAn/gd689hksIu7CGl1Dqvz58mzMBDzptvUwy4u8sqT7W3TJ+ma/aiX9Qtf2r7vk+fzTd43aRKJrvYgxtgh2Ry/kCspKnfWUsdGn988jGs7ItlSi9nSdYYtm0oV13ZEsqnMYfhWAA/XdkTdAAcnwN9yknjllBU0jP2XAMxOnt+wkyzKV6yrCxi+7wG8sqBiMPe12ctLGL7/ASrCOAYfsAAvhQkMjhsgo62ek3RXjTLmtNReApw1Vnskjb4VNYdhY07CHZZnann5j5uXWcO5H+tGZhqD4wYAQQhRc761DRCGb3ptom8hCPXs1FPPTi1vFyBrKou8r6hTguGRATC4HkDte1MPUBGmoZZVe3o9OzkfGcBUFi9a6lGoS+v0NgbvPkBZuB+sh5eRkdnRW3C565e+pLxuwN0ihkqEfuF7ItjLFwY3BagID6Fma1PZku7e4MfBG1G2pHyXTeXVpReTR2BMIu5UCK7Rz2njdy/fmEG2LwzmXhnrn4J5vKMlQp/1G8x/9RqcmzzZgDt3MFwk9BPAOQt6BdCbwmBwLS/7a+7DCa2GGztf4V7nPSRC74ZqNPoxU/x1ogkWJQxfGRrw1xyfecjEWYclEQm9F5qLCwc1w3MPYKwtfDsT58Np4+dxzGmpeoBheQZ+t4JLhD6RNGcZjzfXOO93BAf58KGBR/C9FTxNqAHzsKEk4szjeR+uOUtnCmvHcP+2quVzj+GzHZwLngMiobpI6EbgzN/tCs4VFx6UWKCDsCRwXOTttRNF/X2eKtARXIfFHzB4vKs4+ge8BOaKK67rFQAAAABJRU5ErkJggg==" InformativeScreenshot="249e40790219c5bab85cbc9db64cf404.jpg" Reference="phkfAf-E20OZYyXqLSlneQ/oDHCb8HODkGUR2vH3ZZdQA" Selector="&lt;html app='msedge.exe' title='Cryptocurrency – Google Finance' /&gt;" Url="https://www.google.com/finance/markets/cryptocurrencies" Version="V1">
+                                    <uix:TargetApp.Arguments>
+                                      <InArgument x:TypeArguments="x:String" />
+                                    </uix:TargetApp.Arguments>
+                                    <uix:TargetApp.WorkingDirectory>
+                                      <InArgument x:TypeArguments="x:String" />
+                                    </uix:TargetApp.WorkingDirectory>
+                                  </uix:TargetApp>
+                                </uix:NApplicationCard.TargetApp>
+                              </uix:NApplicationCard>
+                            </Sequence>
+                          </Sequence>
+                        </ActivityAction>
+                      </ueab:ExcelForEachRowX.Body>
+                    </ueab:ExcelForEachRowX>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelApplicationCard.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ueab:ExcelApplicationCard>
+          </Sequence>
+        </ActivityAction>
+      </ueab:ExcelProcessScopeX.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ueab:ExcelProcessScopeX>
+  </Sequence>
+</Activity>

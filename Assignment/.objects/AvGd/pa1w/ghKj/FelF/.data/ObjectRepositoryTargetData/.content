@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="w2JKmyOJGkyyScjcv5OLJg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" DesignTimeRectangle="272, 480, 408, 75" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='wob_wc' tag='DIV' /&gt;" Guid="cbfb496f-7ba5-4750-b258-a4dc621ba05b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in Hyderabad - Google Search' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="301ac661967cb70b8b416ce2ce55e836.png" xmlns="">04IP6uYDxDkC7pTpyUPDjgQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

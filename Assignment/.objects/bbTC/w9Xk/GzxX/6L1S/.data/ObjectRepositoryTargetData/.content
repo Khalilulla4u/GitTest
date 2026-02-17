@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TOvXpxfFJkaELcWih8GgTA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/customers" CVScreenId="7402d396-7095-45f2-aecb-d38bc832e229" CvElementArea="747, 653, 327, 36" CvType="InputBox" DesignTimeRectangle="748, 654, 326, 42" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='crm_account' tag='INPUT' type='text' class='input_long_size' aaname='CRM Account' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="5053a13d-4cc5-46ec-8f27-af8b3f9c9323" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Customers | OpenSpan Training' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7402d396-7095-45f2-aecb-d38bc832e229" CvTextArea="746, 636, 94, 15" CvTextArgument="CRM Account" CvType="Text" DesignTimeRectangle="748, 637, 685, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='CRM Account' parentid='form1' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='CRM Account' /&gt;" Guid="fefea9d3-33f2-4649-8de5-8caca4e4df68" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0ae2b4fab333345586e0274a7f8a09e4.png" xmlns="">03H3j1YAmqkWmGYUEpwrocw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

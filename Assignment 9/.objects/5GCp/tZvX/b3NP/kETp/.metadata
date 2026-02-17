@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Take this medicine in t…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kETpCc5k-keTI_ezYtZ7uQ",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/kETpCc5k-keTI_ezYtZ7uQ",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-27T15:44:51.8081808Z",
+  "Updated": "2026-01-27T15:44:51.8081808Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

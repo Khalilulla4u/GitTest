@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Customers  OpenSpan Training(1)",
+  "Type": "Screen",
+  "Id": "NBmqUhTm_EGUc27ekLXJWg",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/NBmqUhTm_EGUc27ekLXJWg",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/YipeAfYCvECZNL0zb5FCeA",
+  "Created": "2026-01-19T06:21:15.1477255Z",
+  "Updated": "2026-01-19T06:21:15.1477255Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

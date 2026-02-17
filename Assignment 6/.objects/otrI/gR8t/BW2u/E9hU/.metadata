@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Konami Group ADR",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "E9hUwJgFx0quvr1Sb1Fu1Q",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/E9hUwJgFx0quvr1Sb1Fu1Q",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/BW2uTDK9eEmElFnXfgHj4w",
+  "Created": "2026-01-23T16:27:06.2150457Z",
+  "Updated": "2026-01-23T16:27:06.2150457Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

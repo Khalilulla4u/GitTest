@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge ACME System 1 - Work Items(2)",
+  "Type": "Screen",
+  "Id": "0oSpP0_t8kK9ukULClu2rw",
+  "Reference": "UBaS5MUs4UGDCXGEM8Oxww/0oSpP0_t8kK9ukULClu2rw",
+  "ParentRef": "UBaS5MUs4UGDCXGEM8Oxww/V9DcOLcjRUqMfUEZLpnREg",
+  "Created": "2026-02-08T11:52:46.4230403Z",
+  "Updated": "2026-02-08T11:52:46.4230403Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

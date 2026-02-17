@@ -1,0 +1,14 @@
+﻿{
+  "Name": "HomeBNB  INR • Cryptoc…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "NkO7q-p49ESYdIMMGBJWxA",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/NkO7q-p49ESYdIMMGBJWxA",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/Wff_WZsoBkGHJUJKJ7wixw",
+  "Created": "2026-01-26T14:58:13.7568662Z",
+  "Updated": "2026-01-26T14:58:13.7568662Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

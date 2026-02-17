@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uiiLyG0DY0WW0QeipcGQdw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/detail/1/1" CVScreenId="a7618c41-91fd-468b-ac10-21db757c3da8" CvTextArea="498, 434, 66, 27" CvTextArgument="Chai" CvType="Text" DesignTimeRectangle="500, 432, 515, 34" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='title_and_home_link' tag='TABLE' /&gt;&lt;webctrl type='' tag='H1' class='' aaname='Chai' check:innerText='Chai' /&gt;" Guid="9f064c56-80fd-4f82-b91b-045f9349ef30" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Product Detail | Pega Studio Training Web Application' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f48189966c55f5936e072850d11a5af2.png" xmlns="">0rShGINL8zEStb2tKe_2HDA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

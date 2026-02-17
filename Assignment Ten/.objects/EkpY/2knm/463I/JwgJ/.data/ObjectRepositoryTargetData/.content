@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FuEWnHpaXEWbWA46CkC1RA" Reference="o_cUNwRF20ivaznhW4vkaA/JwgJjZR6Lk22GjAxnWhIRw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="6ac215b7-8cea-402f-9c65-2a98f79b5994" DesignTimeRectangle="1544, 817, 39, 28" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='page-item' tag='LI' /&gt;" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl class='page-item' tag='LI' type='' aaname='                                      ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="165e1107-5694-4f54-b437-0b8cd7854e4c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1505, 817, 27, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='11' class='page-numbers' tag='A' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="9e5cdd8f-7bb3-4d70-83de-d11527adc4b7" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="92fb9f1980609bdaf0041b4f5ef7baf8.png" xmlns="">0NdCt82GMgUWOFJS83yg4Hw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

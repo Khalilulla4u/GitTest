@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Price $ 0.00",
+  "Type": "Element",
+  "Id": "OOOrJC3GNk2oQ6Z7-Ep-NA",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/OOOrJC3GNk2oQ6Z7-Ep-NA",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/0NtoOH5p9kaesJ_n_ehs3w",
+  "Created": "2026-01-21T12:02:18.7393153Z",
+  "Updated": "2026-01-21T12:02:18.7393153Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

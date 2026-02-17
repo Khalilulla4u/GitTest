@@ -1,0 +1,13 @@
+﻿{
+  "Name": "--21°",
+  "Type": "Element",
+  "Id": "90Tzn3Sz5E6P4-7CFpzWTg",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/90Tzn3Sz5E6P4-7CFpzWTg",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/Kic9Fn2-vkagGi2OwIlydA",
+  "Created": "2026-01-27T09:55:11.1284117Z",
+  "Updated": "2026-01-27T09:55:11.1284117Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

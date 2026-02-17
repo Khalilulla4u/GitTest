@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BOBvw6-rlEGKDwL6h6Ejvw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" CVScreenId="0a9f53df-270e-4c3d-b369-caecd2c3333f" CvElementArea="320, 624, 27, 26" CvTextArea="39, 629, 165, 15" CvTextArgument="OPERATING SYSTEM" CvType="ArrowButton" DesignTimeRectangle="21, 606, 337, 63" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl type='' class='iCspr8 AF1m2F' parentid='container' tag='DIV' aaname='' check:innerText='OPERATING SYSTEM' /&gt;" Guid="9ced9565-0caf-4d8e-acb8-cdc64e57658c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Laptops- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0bd097378a04ba48669782151b7327da.png" xmlns="">0-fbFpvWVxEOnWwwvSRlToQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

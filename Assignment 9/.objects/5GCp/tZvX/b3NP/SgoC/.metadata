@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Side effects of Dolo 65…",
+  "Type": "Element",
+  "Id": "SgoCfZEZIESwkDG94mHSLw",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/SgoCfZEZIESwkDG94mHSLw",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/b3NPX38HmkqAbB5HovdQrA",
+  "Created": "2026-01-27T15:43:26.9070757Z",
+  "Updated": "2026-01-27T15:43:26.9070757Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge ACME System 1 - Work Items",
+  "Type": "App",
+  "Id": "l8HsnNFLQUuGlw8HYrZy-A",
+  "Reference": "KnSwSwa1NkOX6PhGZIHGeA/l8HsnNFLQUuGlw8HYrZy-A",
+  "Created": "2026-02-10T16:49:35.9466466Z",
+  "Updated": "2026-02-10T16:49:35.9466466Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

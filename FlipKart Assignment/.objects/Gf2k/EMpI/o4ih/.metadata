@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Online Shopping India Mobile, Cameras, L",
+  "Type": "Screen",
+  "Id": "o4ihauhHREe54UZDR_Uj4Q",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/o4ihauhHREe54UZDR_Uj4Q",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/EMpIrhGda06exuveuAOrgw",
+  "Created": "2026-01-16T11:46:29.7934968Z",
+  "Updated": "2026-01-16T11:46:29.7934968Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

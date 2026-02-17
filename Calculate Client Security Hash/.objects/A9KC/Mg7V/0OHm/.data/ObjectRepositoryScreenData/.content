@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="RTLYTRqIRU2lpbkIfHH17Q" Reference="KnSwSwa1NkOX6PhGZIHGeA/0OHmoP4h9k-O--Ad36Ib3g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-11, -11, 1942, 1030" BrowserType="Edge" ContentHash="nx0ICbwmIEuYxh-on5q6hw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAABiSURBVDhPpVGBCcAwCPP/px2sy8zUFp1CCIkaihUR1RH0KRhcFX1baHT484Js4MSobQAPeAZebeP5QsaoFeav2kYwughGF8FoYnecTPOi9ciosJ8fBSzvZ4DBJfJCRY9/4QJBFaV3M7nDIwAAAABJRU5ErkJggg==" Reference="KnSwSwa1NkOX6PhGZIHGeA/0OHmoP4h9k-O--Ad36Ib3g" Selector="&lt;html app='msedge.exe' title='SHA1 Hash Generator' /&gt;" Url="https://www.md5hashgenerator.com/sha1-generator.php" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="cf1fa0eae67363199bc15b265f9a6caa.jpg" xmlns="">0jmS6ZB1P00S4B5h-CUTahg</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

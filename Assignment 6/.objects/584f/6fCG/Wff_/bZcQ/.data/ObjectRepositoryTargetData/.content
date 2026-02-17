@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FiFYUyDwrEuu6HLJ_udBlA" Reference="phkfAf-E20OZYyXqLSlneQ/bZcQ0PmGW0GoBiA6vdPiJQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/NIFTY_50:INDEXNSE" DesignTimeRectangle="541, 528, 98, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Down by 0.95%' css-selector='body&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;c-wiz&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Down by 0.95%' type='' tag='SPAN' class='NydbP VOXKNe tnNmPe' aaname='' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="72b00c92-4065-41d1-b74d-d04bc71a73ee" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NIFTY_50 25,048.65 (▼0.95%) NIFTY 50 | Google Finance' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="320, 449, 197, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='NIFTY 50' aria-role='heading' class='zzDege' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='NIFTY 50' /&gt;" Guid="4c27932f-693a-4453-81f3-06b40e4576d5" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b61900723578bb7aff8a265b7becd718.png" xmlns="">06D5FwF7D5UK4gNAvtbFD-Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

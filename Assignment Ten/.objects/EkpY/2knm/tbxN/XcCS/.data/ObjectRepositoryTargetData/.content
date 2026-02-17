@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="a75-Ere-E0eyIeXrEMRhxQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/login" DesignTimeRectangle="258, 243, 1426, 62" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='page-header' aaname='                                                                                                                                                                                     Login                                                         ' check:innerText='Login' /&gt;" Guid="31949e86-a7ff-4458-bada-7d446f563675" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="346, 471, 606, 279" ElementType="Container" FuzzySelectorArgument="&lt;webctrl tag='FORM' type='' class='' aaname='                                                                                                                                                                                                                                                                                                                 ' check:innerText='Email:&amp;#xA;Password:&amp;#xA; Remember Me&amp;#xA;Login Forgot Your Password? Register' /&gt;" Guid="47b10ce9-d108-44c3-a534-1a117f3e7e1d" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b881b705ba185505f51e2c6f6142d19f.png" xmlns="">0-UVi55PRJ0ulv87QiN_yDg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Invoice Memo",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "GeDk8-vgiU6D17zDk5K25A",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/GeDk8-vgiU6D17zDk5K25A",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/zc9zJgur-E6-lvgw-85qgw",
+  "Created": "2026-01-19T16:58:57.7214893Z",
+  "Updated": "2026-01-19T16:58:57.7214893Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

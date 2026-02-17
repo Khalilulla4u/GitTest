@@ -1,0 +1,6 @@
+{
+  "Name": "State machine",
+  "ProjectType": "Process",
+  "Description": "State machine  sample",
+  "MainFile": "Main.xaml"
+}

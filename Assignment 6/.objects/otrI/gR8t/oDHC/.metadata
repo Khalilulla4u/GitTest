@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Google Finance – Stock-market prices, re(1)",
+  "Type": "Screen",
+  "Id": "oDHCb8HODkGUR2vH3ZZdQA",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/oDHCb8HODkGUR2vH3ZZdQA",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/gR8tASh0v0m4takLp7MVPw",
+  "Created": "2026-01-24T07:03:35.6826851Z",
+  "Updated": "2026-01-24T07:03:35.6826851Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

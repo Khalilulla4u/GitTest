@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Eg5twdKFYU-b8T00ULEw_g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="timeanddate.com/weather/india" DesignTimeRectangle="222, 232, 1265, 33" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Weather in India (387 Locations)' tag='TABLE' /&gt;&lt;webctrl type='' tag='H3' class='' /&gt;" Guid="8520e0f9-7367-4e2e-b011-46c9d766663b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in India' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="210, 272, 217, 61" FuzzySelectorArgument="&lt;webctrl aaname='Weather in India (387 Locations)' tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='' aaname='' check:innerText='Achalpur' /&gt;" Guid="34c5ecc8-acba-4549-8167-625d48cff6ed" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="273bd83b3f77ea44ee6c66cf390945f2.png" xmlns="">0wzEKVdvQEEWvLOt7d9NfDQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

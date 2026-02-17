@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Back",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Jjvb6uH-_UOQOvPGtfSTQw",
+  "Reference": "UBaS5MUs4UGDCXGEM8Oxww/Jjvb6uH-_UOQOvPGtfSTQw",
+  "ParentRef": "UBaS5MUs4UGDCXGEM8Oxww/mzfCLgQ-P0SazKcK-D0Xug",
+  "Created": "2026-02-06T17:31:52.1105849Z",
+  "Updated": "2026-02-06T17:31:52.1105849Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

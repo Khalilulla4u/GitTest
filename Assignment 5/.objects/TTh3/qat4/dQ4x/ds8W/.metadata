@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Icon 'IMG'",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "ds8W9AXwz0CANAZQtr5A1g",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/ds8W9AXwz0CANAZQtr5A1g",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/dQ4xuZTh5kKtb_MKdL386w",
+  "Created": "2026-01-22T13:27:20.9862754Z",
+  "Updated": "2026-01-22T13:27:20.9862754Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

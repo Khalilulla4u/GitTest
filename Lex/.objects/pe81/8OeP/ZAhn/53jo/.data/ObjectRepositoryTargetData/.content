@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="o0UY56FSx0iDKFS1hvyfZw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.google.com/search?q=Weather+in+Chennai+today&amp;sca_esv=abc312427dca8f12&amp;sxsrf=ANbL-n446EnXuOLrSEO9ySW0LQLgWhFaag%3A1768455413782&amp;source=hp&amp;ei=9XxoaanZLZDgseMPh7HEEQ&amp;iflsig=AFdpzrgAAAAAaWiLBaeVIoL-ZSkTYh1A-XIeWxDEsmzo&amp;ved=0ahUKEwjpp_Pl6YySAxUQcGwGHYcYMQIQ4dUDCCA&amp;uact=5&amp;oq=Weather+in+Chennai+today&amp;gs_lp=Egdnd3Mtd2l6IhhXZWF0aGVyIGluIENoZW5uYWkgdG9kYXkyBxAjGOoCGCcyBxAjGOoCGCcyBxAjGOoCGCcyBxAjGOoCGCcyChAAGAMYjwEY6gIyChAAGAMYjwEY6gIyChAAGAMYjwEY6gIyChAAGAMYjwEY6gIyChAAGAMYjwEY6gIyChAAGAMYjwEY6gJI8WVQyWRY7GVwAXgAkAEAmAEAoAEAqgEAuAEDyAEA-AEBmAIBoAIKqAIKmAMK8QUA9ij53LjRFJIHATGgBwCyBwC4BwDCBwMyLTHIBweACAE&amp;sclient=gws-wiz" DesignTimeRectangle="272, 355, 815, 2804" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl id='rso' tag='DIV' /&gt;" Guid="2e6794f2-8aac-497b-8bfc-0ca9c86292fb" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather in Chennai today - Google Search' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7e4777cb58064d5c2281c59ec59fdf88.png" xmlns="">0rQiCQW5JTkuIUu1maaIMQQ</imageRef>
+    </TargetAnchorable>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='New column 0'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+&lt;/Table&gt;</p:InArgument>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

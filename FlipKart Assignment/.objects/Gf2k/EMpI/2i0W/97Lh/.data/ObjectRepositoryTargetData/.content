@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="B4otXEDYMkKR_4fYySffmA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com/search" CVScreenId="be8574c1-12ca-441a-bf2d-50505a27de3e" CvElementArea="38, 488, 22, 22" CvType="CheckBox" DesignTimeRectangle="41, 491, 17, 17" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl class='ybaCDx' type='' parentid='container' tag='DIV' aaname='' /&gt;" Guid="86f7b952-e7d2-4e23-8fff-8610fe6c6ae1" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mobiles- Buy Products Online at Best Price in India - All Categories | Flipkart.com' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="be8574c1-12ca-441a-bf2d-50505a27de3e" CvTextArea="71, 489, 100, 16" CvTextArgument="10% or more" CvType="Text" DesignTimeRectangle="58, 491, 267, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='10% or more' class='buvtMR' parentid='container' tag='DIV' type='' check:innerText='10% or more' /&gt;" Guid="08f1cb4b-e5b7-402d-aa7f-d75afb6c7a32" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="44735fbbb64f0ec29cdfb19a9a7e91ab.png" xmlns="">0WHHNyvAfYUCQQaXwEHSEhg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

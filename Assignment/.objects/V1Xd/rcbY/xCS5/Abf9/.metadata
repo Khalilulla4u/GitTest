@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Precipitation 0%",
+  "Type": "Element",
+  "Id": "Abf95otqsEiaxoKnfvqOjA",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/Abf95otqsEiaxoKnfvqOjA",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/xCS5bdGMMUSreXv25awyMg",
+  "Created": "2026-01-21T05:41:27.6796507Z",
+  "Updated": "2026-01-21T05:41:27.6796507Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

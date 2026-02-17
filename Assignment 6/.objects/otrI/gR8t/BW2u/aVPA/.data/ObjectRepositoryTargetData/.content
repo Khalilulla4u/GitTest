@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MGO15uB2fkaqPE8n6-Oztw" Reference="phkfAf-E20OZYyXqLSlneQ/aVPArG0MrESj3igb_j6G1g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/RBLX:NYSE" CVScreenId="2c3d4916-3bda-4449-b6f2-04106af3646e" DesignTimeRectangle="320, 456, 135, 55" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FuzzyAccuracy="0.9" FuzzySelectorArgument="&lt;webctrl type='' tag='DIV' class='YMlKec fxKbKc' /&gt;" Guid="89c7be2e-45f6-4a11-846b-baa35abffbf8" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='RBLX $73.99 (▼0.91%) Roblox Corp | Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2c3d4916-3bda-4449-b6f2-04106af3646e" DesignTimeRectangle="320, 382, 165, 43" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' /&gt;" Guid="0557a092-b44b-4f06-8ee7-30ab3cb78053" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3dfd28068e1be462d67804349832646f.png" xmlns="">0uAqnH8y9pUiF7kQb1ecXtQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

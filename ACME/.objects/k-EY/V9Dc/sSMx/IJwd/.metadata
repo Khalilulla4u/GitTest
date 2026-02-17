@@ -1,0 +1,14 @@
+﻿{
+  "Name": "BUTTON(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "IJwdmPa2eU-uHoqusKbYQQ",
+  "Reference": "UBaS5MUs4UGDCXGEM8Oxww/IJwdmPa2eU-uHoqusKbYQQ",
+  "ParentRef": "UBaS5MUs4UGDCXGEM8Oxww/sSMx-ZV6HUWAD_H3FRO07w",
+  "Created": "2026-02-08T11:18:05.1530917Z",
+  "Updated": "2026-02-08T11:18:05.1530917Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

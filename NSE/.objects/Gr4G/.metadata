@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge NSE - National Stock Exchange of India Ltd Live ShareStock Market News &amp; Upd",
+  "Type": "App",
+  "Id": "Gr4GLnRSkkOdy6cflNn8wQ",
+  "Reference": "pWctpvuqEkeK_SggkQWDug/Gr4GLnRSkkOdy6cflNn8wQ",
+  "Created": "2026-01-25T12:00:07.6607678Z",
+  "Updated": "2026-01-25T12:00:07.6607678Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

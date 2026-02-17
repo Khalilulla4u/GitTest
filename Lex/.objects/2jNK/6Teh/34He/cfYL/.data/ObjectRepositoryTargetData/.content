@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QtkjF1UmKE6Y7yzpPvMtZA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="finance.yahoo.com" CVScreenId="46bd254a-b824-44fa-b0a6-4947221752b6" CvElementArea="936, 577, 96, 56" CvType="Button" DesignTimeRectangle="940, 581, 90, 50" DesignTimeScaleFactor="1.2499949932098389" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='ybar-search' tag='BUTTON' type='submit' class='rapid-noclick-resp _yb_xm1rg8 finsrch-btn' aaname='' /&gt;" Guid="a24df6e5-7467-4291-8417-07cca4bcea70" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Yahoo Finance - Stock Market Live, Quotes, Business &amp;amp; Finance News' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e2b9676f411bcde801a29164090c2e40.png" xmlns="">0ZvB6xvI3MUiblWRonuCC1g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

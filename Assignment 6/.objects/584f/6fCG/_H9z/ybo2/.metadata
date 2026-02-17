@@ -1,0 +1,13 @@
+﻿{
+  "Name": "8,195,125.80",
+  "Type": "Element",
+  "Id": "ybo21Fx3Ik6bb2Vz_M1a0Q",
+  "Reference": "phkfAf-E20OZYyXqLSlneQ/ybo21Fx3Ik6bb2Vz_M1a0Q",
+  "ParentRef": "phkfAf-E20OZYyXqLSlneQ/_H9zPqWiwEeG_PswTNcPNw",
+  "Created": "2026-01-24T13:14:50.1050427Z",
+  "Updated": "2026-01-24T13:14:50.1050427Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

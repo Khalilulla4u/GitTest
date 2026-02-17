@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Element 'RAM Capacity'",
+  "Type": "Element",
+  "Id": "QZowTW03-UuOrpK2vY3Oow",
+  "Reference": "UgB3gFa0b0mhAaCWyqTgmQ/QZowTW03-UuOrpK2vY3Oow",
+  "ParentRef": "UgB3gFa0b0mhAaCWyqTgmQ/vy8-HDOa_kiziTEW8v258Q",
+  "Created": "2026-01-19T04:06:29.0873231Z",
+  "Updated": "2026-01-19T04:06:29.0873231Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

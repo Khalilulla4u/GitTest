@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Chai is a delicious ble…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "RqpigF4V3EC1bPtWfYI5ew",
+  "Reference": "carBMYLIrk2eDpU0hcn68g/RqpigF4V3EC1bPtWfYI5ew",
+  "ParentRef": "carBMYLIrk2eDpU0hcn68g/O5ErW0Q76UutqeGiTLfRdQ",
+  "Created": "2026-01-21T10:59:13.3015067Z",
+  "Updated": "2026-01-21T10:59:13.3015067Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

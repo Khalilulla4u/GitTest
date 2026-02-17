@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aVUcHfVnM0GvxTFaebvP0Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/BNB-INR" DesignTimeRectangle="396, 673, 768, 280" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl type='' class='' tag='rect' aaname='' /&gt;" Guid="272d385a-c525-4994-9064-73d90e726416" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BNB/INR 81,684.0998 (▲0.12%) | Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="811, 614, 40, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='MAX' type='' parentid='maxTab' tag='SPAN' class='VfPpkd-jY41G-V67aGc' check:innerText='MAX' /&gt;" Guid="fb5f6b77-4f90-4e1f-86ad-b2268788b8ab" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4035f45e25e0a5b5dcd3dff5bfaa796f.png" xmlns="">0hiHhSTP2i0an5tRlpLHEHg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TakeScreenshot</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

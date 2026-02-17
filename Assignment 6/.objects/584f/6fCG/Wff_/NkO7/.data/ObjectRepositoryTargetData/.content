@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Evt-YgqW-0iAiXLPaEZ9KA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/BNB-INR" CVScreenId="b8cdd67a-4342-46cd-8124-cf75563e2bcd" CvTextArea="318, 390, 395, 31" CvType="AnyWordGroup" DesignTimeRectangle="320, 382, 393, 43" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' type='' /&gt;" Guid="ebc7d5f9-9913-4826-9cff-6055f359dd4d" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BNB/INR 79,989.8663 (▲1.07%) | Google Finance' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b8cdd67a-4342-46cd-8124-cf75563e2bcd" CvElementArea="365, 357, 20, 23" CvTextArea="317, 362, 295, 15" CvTextArgument="HOME BNB / INR . CRYPTOCURRENCY" CvType="ArrowButton" DesignTimeRectangle="320, 360, 393, 22" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='PdOqHc' tag='DIV' type='' aaname='BNB / INR • Cryptocurrency' check:innerText='HOME&amp;#xA;BNB / INR • CRYPTOCURRENCY' /&gt;" Guid="20bdfe93-f39b-4d9c-9218-dc55d0c8a0dc" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0145ed4e4da7478f9295f4416345ca12.png" xmlns="">0IOrTkMPRQEa5kndk8y1N8g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

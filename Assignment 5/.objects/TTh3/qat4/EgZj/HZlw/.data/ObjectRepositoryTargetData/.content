@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="R7Tnsgigv0GAB6AckRwjfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/home" CVScreenId="f7abbbd0-7459-4427-884c-81bf26d37ca5" CvTextArea="944, 335, 78, 18" CvTextArgument="Beverages" CvType="Text" DesignTimeRectangle="17, 200, 0, 0" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='product_menu' tag='A' /&gt;" Guid="882369f5-9489-4d4e-8c95-1a3ce1b4f607" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Home | Pega Studio Training Web Application' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f7abbbd0-7459-4427-884c-81bf26d37ca5" CvTextArea="944, 335, 78, 18" CvTextArgument="Beverages" CvType="Text" DesignTimeRectangle="946, 325, 76, 37" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='product_menu' tag='A' type='' class='' aaname='Beverages' check:innerText='Beverages' /&gt;" Guid="183ec88b-ce3b-42be-a39a-76445401ce40" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ff4151c9243b967e569985b38595a43f.png" xmlns="">0gv6purnUkUe4_zU77XGfOA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VLZAMQaViEeSPBX-lVe0rQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/KONMY:OTCMKTS" CVScreenId="1fda9a6e-2665-4601-8951-78bdee20c1d3" DesignTimeRectangle="320, 382, 258, 43" DesignTimeScaleFactor="1.2499949932098389" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' /&gt;" Guid="a4268210-0465-4f00-aabb-6d2bc174dd85" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='KONMY $67.15 (0.00%) Konami Group ADR | Google Finance' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1fda9a6e-2665-4601-8951-78bdee20c1d3" DesignTimeRectangle="320, 360, 258, 22" FullSelectorArgument="&lt;webctrl aria-role='heading' class='PdOqHc' tag='DIV' /&gt;" Guid="606350bd-5af2-44f3-8f13-167cc8309bd1" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="89b44320f03166313943234c4b101b73.png" xmlns="">0xc1_PLkZQk2fsLieS1ARlg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

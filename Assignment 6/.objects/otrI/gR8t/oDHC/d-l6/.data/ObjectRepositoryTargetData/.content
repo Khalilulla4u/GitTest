@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uxoj6MtMqk2AAXKo5H8Fww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/markets/cryptocurrencies" DesignTimeRectangle="569, 213, 50, 50" DesignTimeScaleFactor="1.2499949932098389" ElementType="Icon" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;header&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;button&amp;gt;svg' idx='3' parentid='gb' tag='svg' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' class='' parentid='gb' tag='svg' aaname='' /&gt;" Guid="76e98e4c-a605-411f-9c1b-7737d962ec9c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Cryptocurrency – Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a069d2181a016f3312235a59139c023c.png" xmlns="">0flaTH9TfIkqVXl6vmjtkRA</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

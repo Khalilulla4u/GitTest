@@ -1,0 +1,10 @@
+Name: Zeta Global Holdings Corp.		Stock Price 24.40
+Name: Full Truck Alliance Co. Ltd.		Stock Price 10.47
+Name: DENTSPLY SIRONA Inc.		Stock Price 12.78
+Name: XPeng Inc.		Stock Price 20.02
+Name: XP Inc.		Stock Price 17.10
+Name: Exxon Mobil Corporation		Stock Price 124.61
+Name: Weyerhaeuser Company		Stock Price 25.73
+Name: TeraWulf Inc.		Stock Price 13.10
+Name: The Western Union Company		Stock Price 9.69
+Name: Walmart Inc.		Stock Price 114.53

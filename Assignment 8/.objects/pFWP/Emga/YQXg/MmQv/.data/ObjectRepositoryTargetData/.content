@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HY-jO8HUdkOuJms-5DeNqQ" Reference="obaPjFl3_kiZzZutx3NJ5Q/MmQvfJJEoka_cRZV4v617w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" DesignTimeRectangle="790, 786, 71, 30" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='14' parentid='todayDetails' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' class='WeatherDetailsListItem--wxData--lW-7H' parentid='todayDetails' tag='DIV' aaname='' check:innerText='4.51 km' /&gt;" Guid="e0d2a420-99ce-48d5-9fbd-4f99858b5af5" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="486, 786, 304, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Visibility' class='WeatherDetailsListItem--label--U+Wrx' parentid='todayDetails' tag='DIV' type='' check:innerText='Visibility' /&gt;" Guid="24c46760-ccdf-44a7-b4fb-28df9a43ccb2" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5fcd4dbfdffc8d07d8d425caf9907937.png" xmlns="">08mzip8k0CkaAtXhCh9DgLA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

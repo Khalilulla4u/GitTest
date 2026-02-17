@@ -1,0 +1,13 @@
+﻿{
+  "Name": "13°",
+  "Type": "Element",
+  "Id": "oeoCUNc6TUCvK6ElTUfBsw",
+  "Reference": "obaPjFl3_kiZzZutx3NJ5Q/oeoCUNc6TUCvK6ElTUfBsw",
+  "ParentRef": "obaPjFl3_kiZzZutx3NJ5Q/YQXg_HxH5kucRsNodPJcXw",
+  "Created": "2026-01-23T06:18:51.9927229Z",
+  "Updated": "2026-01-23T06:18:51.9927229Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

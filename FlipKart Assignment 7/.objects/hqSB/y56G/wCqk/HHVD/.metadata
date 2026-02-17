@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Customer Ratings",
+  "Type": "Element",
+  "Id": "HHVDPI6cQUytjqWmANIbCQ",
+  "Reference": "Qbn14s3rwEmBT1yevf426w/HHVDPI6cQUytjqWmANIbCQ",
+  "ParentRef": "Qbn14s3rwEmBT1yevf426w/wCqkMaSaLEukyUQyVRERIQ",
+  "Created": "2026-01-19T05:45:47.5570477Z",
+  "Updated": "2026-01-19T05:45:47.5570477Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

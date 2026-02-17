@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="pKE9xNMPD0G9yDwSA5knpA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/108831391" DesignTimeRectangle="897, 505, 420, 90" DesignTimeScaleFactor="1.125" ElementType="Text" FuzzyAccuracy="0.8" FuzzySelectorArgument="&lt;webctrl type='' tag='P' class='' aaname='                              108831391                              Process Vendor Invoice                              Open                              2018-11-11                         ' /&gt;" Guid="1febe47b-89b0-4eb4-884e-a372bb78927f" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="897, 471, 420, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' tag='H4' class='' aaname='Work Item Details' check:innerText='Work Item Details' /&gt;" Guid="7d8f8795-16f2-49d3-b3c3-e67acc434fcc" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8ee2e9534ebe98509f15bdcf826c5804.png" xmlns="">0nbPH-l8q9UCj8-0kXZiV3A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

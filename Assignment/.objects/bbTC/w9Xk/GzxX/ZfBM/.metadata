@@ -1,0 +1,14 @@
+﻿{
+  "Name": "State",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "ZfBMpdkkg02Rs9z3zilT2Q",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/ZfBMpdkkg02Rs9z3zilT2Q",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/GzxXqn0X_U6Wh2P4mCHLQg",
+  "Created": "2026-01-21T04:34:31.5122877Z",
+  "Updated": "2026-01-21T04:34:31.5122877Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

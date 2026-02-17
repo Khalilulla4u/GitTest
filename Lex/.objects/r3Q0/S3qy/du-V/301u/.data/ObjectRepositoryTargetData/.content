@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="s0rxUgidY0KzOp0IkHhOzw" Reference="Ase-LA-cgEahQcu8hef8kg/301uZX4dQUenPEg7oeOZhA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" DesignTimeRectangle="286, 814, 770, 90" DesignTimeScaleFactor="1.2499949932098389" ElementType="ListItem" FuzzySelectorArgument="&lt;webctrl type='' class='' tag='LI' aaname='' /&gt;" Guid="050d1393-0157-4f2f-aa89-a911b0040a7c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather report in {&amp;quot;Delhi&amp;quot;,&amp;quot;London&amp;quot;,&amp;quot;Tokyo&amp;quot;,&amp;quot;Miami&amp;quot;,&amp;quot;Singapore&amp;quot;} - Google Search' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="78c7f65d3eb8c5f805961f05c53389a2.png" xmlns="">0S7igeWWGNkCyC-u-SjQezA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

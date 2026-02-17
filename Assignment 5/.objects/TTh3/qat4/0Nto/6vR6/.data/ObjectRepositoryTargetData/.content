@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Ug8xxe0mzkCaL5P_iRpRwQ" Reference="carBMYLIrk2eDpU0hcn68g/6vR6fYPJLEiPTUbTnP9-lw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/product/beverages" CVScreenId="eaf6d8d6-0692-493e-bb61-f2a67aaf7aac" CvTextArea="509, 543, 114, 15" CvTextArgument="Chartreuse verte" CvType="Text" DesignTimeRectangle="497, 531, 315, 42" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl id='shopping_seasoning_products' tag='TABLE' /&gt;&lt;webctrl type='' tag='TD' class='product' aaname='{0}' check:innerText='Chartreuse verte' /&gt;&quot;, varProduct)]" Guid="a76c447c-89ef-4792-bc2f-596f93cfd2cc" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Beverages | Pega Studio Training Web Application' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="eaf6d8d6-0692-493e-bb61-f2a67aaf7aac" CvTextArea="509, 543, 114, 15" CvTextArgument="Chartreuse verte" CvType="Text" DesignTimeRectangle="510, 543, 112, 17" ElementType="Text" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl id='shopping_seasoning_products' tag='TABLE' /&gt;&lt;webctrl type='' tag='A' class='product_detail_text' aaname='{0}' check:innerText='Chartreuse verte' /&gt;&quot;, varProduct)]" Guid="b4493097-374c-4dca-9698-bcc288f1ad6d" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="fdfc4896b2507e73262122502253a49b.png" xmlns="">0TO03EXm-FUWsHXYWvzavGQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="*" Name="varProduct" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

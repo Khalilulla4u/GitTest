@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Dolo 650 Tablet View U…",
+  "Type": "Element",
+  "Id": "IkMnc0x77Eaj-Eqw0qegzg",
+  "Reference": "FqGCRgIf7ECLWzVLh1H6lQ/IkMnc0x77Eaj-Eqw0qegzg",
+  "ParentRef": "FqGCRgIf7ECLWzVLh1H6lQ/wAXMbEJlIU6lzpfdNTL3qw",
+  "Created": "2026-01-30T11:22:30.1896246Z",
+  "Updated": "2026-01-30T11:22:30.1896246Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

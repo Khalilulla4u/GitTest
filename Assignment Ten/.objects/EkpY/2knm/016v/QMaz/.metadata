@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Account Amount",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "QMaz-QWWpUCF7u5sL6FR8Q",
+  "Reference": "o_cUNwRF20ivaznhW4vkaA/QMaz-QWWpUCF7u5sL6FR8Q",
+  "ParentRef": "o_cUNwRF20ivaznhW4vkaA/016vmG1XR0O7O60V9VAFqA",
+  "Created": "2026-01-29T11:32:11.6676338Z",
+  "Updated": "2026-01-29T11:32:11.6676338Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

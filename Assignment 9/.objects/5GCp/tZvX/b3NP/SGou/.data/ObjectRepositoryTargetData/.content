@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KaBcROkc6UScedi79yo4Rg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="1mg.com/drugs/dolo-650-tablet-74467" DesignTimeRectangle="897, 401, 387, 225" DesignTimeScaleFactor="1.2499949932098389" ElementType="Icon" FullSelectorArgument="&lt;webctrl aaname='Dolo 650 Tablet' parentid='drug_header' tag='IMG' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Dolo 650 Tablet' parentid='drug_header' tag='IMG' type='' class='style__image___Ny-Sa style__loaded___22epL' /&gt;" Guid="7618db18-094b-41b6-bd6f-41daa77e7931" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dolo 650 Tablet: View Uses, Side Effects, Price and Substitutes | 1mg' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="424, 341, 441, 55" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='DrugHeader__title-content___2ZaPo' aaname='Dolo 650 Tablet' check:innerText='Dolo 650 Tablet' /&gt;" Guid="f44d7d98-4bff-434d-992b-bc74a2162c7b" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6bf4f83a9719729e6c899949bbb6d268.png" xmlns="">0NRfitvBsUEWvB0trNxIEBg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TakeScreenshot</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

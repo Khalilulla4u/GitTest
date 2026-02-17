@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="cA_nNnWHlkCPxJLn77g6aQ" Reference="phkfAf-E20OZYyXqLSlneQ/SHfHaeaBW02tpxtP6Lft9A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/finance/quote/BTC-INR" DesignTimeRectangle="568, 461, 94, 40" DesignTimeScaleFactor="1.2499949932098389" FuzzySelectorArgument="&lt;webctrl aria-label='Down by 0.13%' type='' tag='SPAN' class='NydbP VOXKNe tnNmPe' aaname='' /&gt;" Guid="3fb76399-0242-4302-8872-aa3718ce918c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='BTC/INR 8,188,261.86 (▼0.13%) | Google Finance' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="320, 382, 309, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' class='zzDege' tag='DIV' type='' aaname='Bitcoin to Indian Rupee' check:innerText='Bitcoin to Indian Rupee' /&gt;" Guid="93c5cda1-062c-44e4-ade3-afb1012aa6fa" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e715fcc230aca582e289002b94d5cf4d.png" xmlns="">0kiFaUuzgqE-PWkP0tPay3Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="64vTo1w9mEmEv3F9w6tZEA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="weather.com/en-IN/weather/today/l/7d67733d29d6a86f79bd6a172edd760e933c9f65987b7cc68362088d1e4afeec" DesignTimeRectangle="795, 613, 66, 30" DesignTimeScaleFactor="1.2499949932098389" FullSelectorArgument="&lt;webctrl aaname='/' parentid='todayDetails' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='todayDetails' tag='DIV' type='' class='WeatherDetailsListItem--wxData--lW-7H' /&gt;" Guid="0f1174f5-001d-4841-8437-d695fd3efcb7" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Weather forecast and conditions for New Delhi, Delhi - The Weather Channel | weather.com' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="486, 613, 309, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='WeatherDetailsListItem--label--U+Wrx' parentid='todayDetails' tag='DIV' type='' aaname='High/Low' check:innerText='High/Low' /&gt;" Guid="19968687-bbed-4435-8130-5964640f5316" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2a1a518999577bbbe9468c5e5d4dcc81.png" xmlns="">0B1L2a6Do7UuZrY6wfW41tQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

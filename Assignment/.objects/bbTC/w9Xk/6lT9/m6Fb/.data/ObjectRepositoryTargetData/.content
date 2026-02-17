@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PYuYoYvTMk2I2IAS8HqYvg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="training.openspan.com/finance/login" DesignTimeRectangle="471, 258, 1000, 494" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='inline1' tag='DIV' /&gt;" Guid="49062164-97b8-4518-8736-c5bdb5cf32d8" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sign In OpenSpan Training Finance Web Application' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9542197c4da9fe16761c7e3250b4ac08.png" xmlns="">0gJGEJrMi1EWnMpws7_y2nA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

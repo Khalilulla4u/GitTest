@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Icon",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "0ujMxjFJZE6mYvvIrAyMYQ",
+  "Reference": "S4ABiO9aeky05CB6EfBz8g/0ujMxjFJZE6mYvvIrAyMYQ",
+  "ParentRef": "S4ABiO9aeky05CB6EfBz8g/ENpUVBp_j0qVvlcePzwB2A",
+  "Created": "2026-01-18T08:57:45.810371Z",
+  "Updated": "2026-01-18T08:57:45.810371Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
