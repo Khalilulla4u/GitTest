@@ -4,6 +4,7 @@
   "description": "Open Weather API",
   "main": "Main.xaml",
   "dependencies": {
+    "UiPath.Excel.Activities": "[3.4.0-preview]",
     "UiPath.System.Activities": "[25.12.1]",
     "UiPath.WebAPI.Activities": "[2.3.2]"
   },
